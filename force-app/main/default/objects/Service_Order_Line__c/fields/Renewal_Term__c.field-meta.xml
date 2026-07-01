@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Renewal_Term__c</fullName>
+    <description>Used for commissions in CaptivateIQ</description>
+    <externalId>false</externalId>
+    <formula>IF(
+  NOT(CONTAINS(TEXT(Opportunity__r.Post_Install_Change_Type__c), &quot;Renewal&quot;)),
+  0,
+  IF(
+    ISBLANK(Previous_Expiration_Date__c),
+    0,
+    IF(
+      ISBLANK(Commissions_Start_Date__c),
+      0,
+      IF(
+        ISBLANK(End_Date__c),
+        0,
+        IF(
+          (Previous_Expiration_Date__c - Order_Date__c) &lt; 180,
+          (Contract_Term__c / 12),
+          IF(
+            Commissions_Start_Date__c &gt;= Previous_Expiration_Date__c,
+            FLOOR((End_Date__c - Commissions_Start_Date__c) / 365),
+            FLOOR((End_Date__c - Previous_Expiration_Date__c) / 365)
+          )
+        )
+      )
+    )
+  )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The term in years that applies to the Renewal MRC. If new sale then it is 0. If not a new sale, then it is the # days added on, calculated as follows:
+EXPIRED CONTRACT = ( expiration date - commissions-start date) rounded down in years
+ACTIVE CONTRACT = (expiration date - previous expiration date) rounded down in years</inlineHelpText>
+    <label>Renewal Term</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

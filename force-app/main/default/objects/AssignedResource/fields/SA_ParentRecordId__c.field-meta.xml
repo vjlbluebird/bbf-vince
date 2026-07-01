@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SA_ParentRecordId__c</fullName>
+    <description>This field is created to use in a flow which runs to prevent to assign same resource the same service appointment.(Prevent Duplication)</description>
+    <externalId>false</externalId>
+    <label>SA_ParentRecordId</label>
+    <length>55</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

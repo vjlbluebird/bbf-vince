@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sales_Market__c</fullName>
+    <label>Sales Market</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Kansas City</fullName>
+                <default>false</default>
+                <label>Kansas City</label>
+            </value>
+            <value>
+                <fullName>St. Louis</fullName>
+                <default>false</default>
+                <label>St. Louis</label>
+            </value>
+            <value>
+                <fullName>Iowa &amp; Illinois</fullName>
+                <default>false</default>
+                <label>Iowa &amp; Illinois</label>
+            </value>
+            <value>
+                <fullName>Indianapolis</fullName>
+                <default>false</default>
+                <label>Indianapolis</label>
+            </value>
+            <value>
+                <fullName>Milwaukee</fullName>
+                <default>false</default>
+                <label>Milwaukee</label>
+            </value>
+            <value>
+                <fullName>Cleveland SAE</fullName>
+                <default>false</default>
+                <label>Cleveland SAE</label>
+            </value>
+            <value>
+                <fullName>Cleveland EAE</fullName>
+                <default>false</default>
+                <label>Cleveland EAE</label>
+            </value>
+            <value>
+                <fullName>Columbus</fullName>
+                <default>false</default>
+                <label>Columbus</label>
+            </value>
+            <value>
+                <fullName>Detroit</fullName>
+                <default>false</default>
+                <label>Detroit</label>
+            </value>
+            <value>
+                <fullName>Western Michigan</fullName>
+                <default>false</default>
+                <label>Western Michigan</label>
+            </value>
+            <value>
+                <fullName>Carrier Wireline</fullName>
+                <default>false</default>
+                <label>Carrier Wireline</label>
+            </value>
+            <value>
+                <fullName>Carrier Wireless</fullName>
+                <default>false</default>
+                <label>Carrier Wireless</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

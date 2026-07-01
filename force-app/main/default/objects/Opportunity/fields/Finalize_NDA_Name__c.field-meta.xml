@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Finalize_NDA_Name__c</fullName>
+    <externalId>false</externalId>
+    <formula>Account.Name &amp; &quot;-&quot; &amp; &quot;NDA&quot; &amp; &quot;-&quot; &amp; TEXT(DATEVALUE (NOW()))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Finalize NDA Name</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

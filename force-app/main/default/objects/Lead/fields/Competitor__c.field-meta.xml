@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Competitor__c</fullName>
+    <label>Competitor</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>CCG Fiber</fullName>
+                <default>false</default>
+                <label>CCG Fiber</label>
+            </value>
+            <value>
+                <fullName>Comcast</fullName>
+                <default>false</default>
+                <label>Comcast</label>
+            </value>
+            <value>
+                <fullName>Consolidated Communications</fullName>
+                <default>false</default>
+                <label>Consolidated Communications</label>
+            </value>
+            <value>
+                <fullName>Geneseo Communication</fullName>
+                <default>false</default>
+                <label>Geneseo Communication</label>
+            </value>
+            <value>
+                <fullName>i3 Fiber</fullName>
+                <default>false</default>
+                <label>i3 Fiber</label>
+            </value>
+            <value>
+                <fullName>Mediacom</fullName>
+                <default>false</default>
+                <label>Mediacom</label>
+            </value>
+            <value>
+                <fullName>MetroNet</fullName>
+                <default>false</default>
+                <label>MetroNet</label>
+            </value>
+            <value>
+                <fullName>Pavlov Media</fullName>
+                <default>false</default>
+                <label>Pavlov Media</label>
+            </value>
+            <value>
+                <fullName>Segra</fullName>
+                <default>false</default>
+                <label>Segra</label>
+            </value>
+            <value>
+                <fullName>Stratus</fullName>
+                <default>false</default>
+                <label>Stratus</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

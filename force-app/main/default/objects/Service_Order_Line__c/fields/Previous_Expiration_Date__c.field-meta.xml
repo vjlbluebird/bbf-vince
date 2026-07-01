@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Previous_Expiration_Date__c</fullName>
+    <inlineHelpText>If this is for a renewal based opportunity (Renewal or &apos;Upgrade/Downgrade and Renewal&apos;), then it is the current expiration date from the current contract before it is getting changed (the current contract expiration date from the service is copied into this field). If this is for a non-renewal based opportunity, then it will be blank (as no contract changes are occurring).</inlineHelpText>
+    <label>Previous Expiration Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

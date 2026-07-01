@@ -1,0 +1,331 @@
+<template>
+    <div>
+        <h1 class="pageTitle">Billing Account Information</h1>
+        <br />
+    </div>
+
+    <template if:true={isLoading}>
+        <div class="slds-spinner_container">
+            <lightning-spinner alternative-text="Loading" size="large" variant="brand"></lightning-spinner>
+        </div>
+    </template>
+
+    <template if:true={isAdminTestMode}>
+        <div class="admin-banner">{adminMessage}</div>
+    </template>
+
+    <template if:true={account}>
+        <lightning-card>
+            <div class="slds-grid slds-wrap">
+                <div class="slds-col slds-size_4-of-12 left-panel">
+                    <div class="slds-grid slds-grid_vertical">
+                        <div class="cardTitle">
+                            <h1>{account.billingAccountName}</h1>
+                        </div>
+
+                        <div class="slds-col slds-align_absolute-center">
+                            <h2>
+                                Account Balance:
+                                <lightning-formatted-number
+                                    value={account.balance}
+                                    format-style="currency"
+                                    currency-code="USD">
+                                </lightning-formatted-number>
+                            </h2>
+                        </div>
+
+                        <template if:true={account.paymentTerms}>
+                            <div class="slds-col slds-align_absolute-center">
+                                <h4>Payment Terms: {account.paymentTerms}</h4>
+                            </div>
+                        </template>
+
+                        <template if:true={showMakePayment}>
+                            <div class="slds-col slds-align_absolute-center">
+                                <div class="paymentButton">
+                                    <a href={account.paymentLink} class="paymentButtonLink">Make a Payment</a>
+                                </div>
+                            </div>
+                        </template>
+                    
+                        <template if:false={showMakePayment}>
+                            <div class="slds-col slds-align_absolute-center">
+                                <div class="paymentButton">
+                                    <div class="noPaymentButton">No Payment Necessary</div>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+
+                    <hr class="section-divider" />
+
+                    <div class="slds-grid slds-grid_vertical auto-pay-section">
+                        <div class="cardTitle">
+                            <h2 class="auto-pay-title">Automatic Payments</h2>
+                        </div>
+
+                        <template if:false={account.automaticPaymentEnabled}>
+                            <div class="slds-col slds-align_absolute-center">
+                                <lightning-button
+                                    label="Enroll in Automatic Payments"
+                                    title="Enroll in Automatic Payments"
+                                    onclick={openModal}>
+                                </lightning-button>
+                            </div>
+                        </template>
+
+                        <template if:true={account.automaticPaymentEnabled}>
+                            <div class="current-profile">
+                                <b>Current Automatic Payment Profile</b><br />
+                                {account.automaticPaymentProfileName}
+                            </div>
+
+                            <div class="slds-col slds-align_absolute-center">
+                                <lightning-button
+                                    label="Update Automatic Payments"
+                                    title="Update Automatic Payments"
+                                    onclick={openModal}>
+                                </lightning-button>
+                            </div>
+                           <div class="slds-col slds-align_absolute-center slds-m-top_small">
+                                <lightning-button
+                                    label="Unenroll In Automatic Payments"
+                                    title="Unenroll In Automatic Payments"
+                                    variant="destructive"
+                                    onclick={handleUnenrollAutoPay}>
+                                </lightning-button>
+                            </div> 
+                        </template>
+                    </div>
+
+                    <hr class="section-divider lower-divider" />
+
+                    <div class="contactInfo">
+                        If you have any billing-related questions, please contact Customer Care at
+                        <a href="tel:8552583247">855-258-3247</a>.
+                    </div>
+                </div>
+
+                <div class="slds-col slds-size_8-of-12 right-panel">
+                    <div class="empty-tab-message">No Invoice Information Found</div>
+                </div>
+            </div>
+        </lightning-card>
+    </template>
+
+    <template if:true={showModal}>
+        <section role="dialog" tabindex="-1" aria-modal="true" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+                <header class="slds-modal__header">
+                    <lightning-button-icon
+                        icon-name="utility:close"
+                        class="slds-button slds-button_icon slds-modal__close"
+                        onclick={closeModal}
+                        alternative-text="close"
+                        variant="bare">
+                    </lightning-button-icon>
+
+                    <h2 class="slds-text-heading_medium slds-hyphenate">{modalTitle}</h2>
+                </header>
+
+                <div class="slds-modal__content slds-p-around_medium">
+                    <lightning-combobox
+                        name="selectedPaymentProfile"
+                        label="Select Payment Profile"
+                        value={selectedPaymentProfile}
+                        options={paymentProfileOptions}
+                        onchange={handleFieldChange}>
+                    </lightning-combobox>
+
+                    <template if:true={showNewPaymentProfile}>
+                        <div class="slds-m-top_medium">
+                            <lightning-radio-group
+                                name="paymentType"
+                                label="Payment Type"
+                                value={paymentType}
+                                options={paymentTypeOptions}
+                                type="button"
+                                onchange={handleFieldChange}>
+                            </lightning-radio-group>
+                        </div>
+
+                        <div class="slds-grid slds-wrap slds-gutters slds-m-top_small">
+                            <div class="slds-col slds-size_1-of-2">
+                                <lightning-input
+                                    name="cardHolderFirstName"
+                                    label="First Name"
+                                    value={cardHolderFirstName}
+                                    onchange={handleFieldChange}>
+                                </lightning-input>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-2">
+                                <lightning-input
+                                    name="cardHolderLastName"
+                                    label="Last Name"
+                                    value={cardHolderLastName}
+                                    onchange={handleFieldChange}>
+                                </lightning-input>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-2">
+                                <lightning-input
+                                    type="email"
+                                    name="email"
+                                    label="Email Address"
+                                    value={email}
+                                    onchange={handleFieldChange}>
+                                </lightning-input>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-2">
+                                <lightning-input
+                                    type="tel"
+                                    name="phone"
+                                    label="Phone Number"
+                                    value={phone}
+                                    onchange={handleFieldChange}>
+                                </lightning-input>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-1">
+                                <lightning-input
+                                    name="street"
+                                    label="Street"
+                                    value={street}
+                                    onchange={handleFieldChange}>
+                                </lightning-input>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-2">
+                                <lightning-input
+                                    name="city"
+                                    label="City"
+                                    value={city}
+                                    onchange={handleFieldChange}>
+                                </lightning-input>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-2">
+                                <lightning-input
+                                    name="province"
+                                    label="State/Province"
+                                    value={province}
+                                    onchange={handleFieldChange}>
+                                </lightning-input>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-2">
+                                <lightning-input
+                                    name="postalCode"
+                                    label="Postal Code"
+                                    value={postalCode}
+                                    onchange={handleFieldChange}>
+                                </lightning-input>
+                            </div>
+                        </div>
+
+                        <template if:true={isEcheck}>
+                            <div class="slds-grid slds-wrap slds-gutters slds-m-top_small">
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input
+                                        name="accountNumber"
+                                        label="Bank Account Number"
+                                        value={accountNumber}
+                                        onchange={handleFieldChange}>
+                                    </lightning-input>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input
+                                        name="routingNumber"
+                                        label="Routing Number"
+                                        value={routingNumber}
+                                        onchange={handleFieldChange}>
+                                    </lightning-input>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-1">
+                                    <lightning-input
+                                        type="checkbox"
+                                        name="businessChecking"
+                                        label="Business Checking"
+                                        checked={businessChecking}
+                                        onchange={handleFieldChange}>
+                                    </lightning-input>
+                                </div>
+                            </div>
+                        </template>
+
+                        <template if:false={isEcheck}>
+                            <div class="slds-grid slds-wrap slds-gutters slds-m-top_small">
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-combobox
+                                        name="cardType"
+                                        label="Card Type"
+                                        value={cardType}
+                                        options={cardTypeOptions}
+                                        onchange={handleFieldChange}>
+                                    </lightning-combobox>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input
+                                        name="cardNumber"
+                                        label="Card Number"
+                                        value={cardNumber}
+                                        onchange={handleFieldChange}>
+                                    </lightning-input>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-input
+                                        name="expirationMonth"
+                                        label="Expiration Month"
+                                        value={expirationMonth}
+                                        onchange={handleFieldChange}>
+                                    </lightning-input>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-input
+                                        name="expirationYear"
+                                        label="Expiration Year"
+                                        value={expirationYear}
+                                        onchange={handleFieldChange}>
+                                    </lightning-input>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-input
+                                        name="cvv"
+                                        label="CVV"
+                                        value={cvv}
+                                        onchange={handleFieldChange}>
+                                    </lightning-input>
+                                </div>
+                            </div>
+                        </template>
+                    </template>
+                </div>
+
+                <footer class="slds-modal__footer">
+                    <lightning-button
+                        variant="neutral"
+                        label="Cancel"
+                        onclick={closeModal}>
+                    </lightning-button>
+
+                    <lightning-button
+                        variant="brand"
+                        label="Save"
+                        class="slds-m-left_small"
+                        onclick={saveAutoPay}>
+                    </lightning-button>
+                </footer>
+            </div>
+        </section>
+
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+</template>

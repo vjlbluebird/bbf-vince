@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TMO_PA_NY_Services</fullName>
+    <columns>Status__c</columns>
+    <columns>Company_Class__c</columns>
+    <columns>Account__c</columns>
+    <columns>NAME</columns>
+    <columns>Circuit_Code__c</columns>
+    <columns>Page_Label__c</columns>
+    <columns>Contract_Term__c</columns>
+    <columns>Contract_Effective_Date__c</columns>
+    <columns>Contract_Expiration_Date__c</columns>
+    <columns>A_Location__c</columns>
+    <columns>Z_Location__c</columns>
+    <columns>FA_Code__c</columns>
+    <columns>Z_LOC_COGS_Provider__c</columns>
+    <columns>MRC_COGS__c</columns>
+    <columns>NRC_COGS__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>contains</operation>
+        <value>Active</value>
+    </filters>
+    <filters>
+        <field>Service_Access_Build__c</field>
+        <operation>notEqual</operation>
+        <value>On-Net</value>
+    </filters>
+    <filters>
+        <field>Account__c</field>
+        <operation>contains</operation>
+        <value>T-Mobile,Andover Bank</value>
+    </filters>
+    <filters>
+        <field>Z_Location__c</field>
+        <operation>contains</operation>
+        <value>PA 1,NY 1</value>
+    </filters>
+    <filters>
+        <field>Circuit_Code__c</field>
+        <operation>notEqual</operation>
+        <value>EV-ETHS-OF-02610</value>
+    </filters>
+    <label>TMO PA and NY Services</label>
+</ListView>

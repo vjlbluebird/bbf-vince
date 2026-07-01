@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resolution__c</fullName>
+    <description>How the ticket was resolved.</description>
+    <label>Resolution</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Root_Cause__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AA/IVR Update</fullName>
+                <default>false</default>
+                <label>AA/IVR Update</label>
+            </value>
+            <value>
+                <fullName>Add/Move/Remove Phone</fullName>
+                <default>false</default>
+                <label>Add/Move/Remove Phone</label>
+            </value>
+            <value>
+                <fullName>Add Account Code</fullName>
+                <default>false</default>
+                <label>Add Account Code</label>
+            </value>
+            <value>
+                <fullName>Added Device to Monitoring</fullName>
+                <default>false</default>
+                <label>Added Device to Monitoring</label>
+            </value>
+            <value>
+                <fullName>Badge Decommed</fullName>
+                <default>false</default>
+                <label>Badge Decommed</label>
+            </value>
+            <value>
+                <fullName>Badge Printed</fullName>
+                <default>false</default>
+                <label>Badge Printed</label>
+            </value>
+            <value>
+                <fullName>Call Queue Update</fullName>
+                <default>false</default>
+                <label>Call Queue Update</label>
+            </value>
+            <value>
+                <fullName>Change Hardware</fullName>
+                <default>false</default>
+                <label>Change Hardware</label>
+            </value>
+            <value>
+                <fullName>Circuit Issue (NON Everstream)</fullName>
+                <default>false</default>
+                <label>Circuit Issue (NON Everstream)</label>
+            </value>
+            <value>
+                <fullName>Closed Spam</fullName>
+                <default>false</default>
+                <label>Closed Spam</label>
+            </value>
+            <value>
+                <fullName>Configuration Change</fullName>
+                <default>false</default>
+                <label>Configuration Change</label>
+            </value>
+            <value>
+                <fullName>Configuration Change on Core</fullName>
+                <default>false</default>
+                <label>Configuration Change on Core</label>
+            </value>
+            <value>
+                <fullName>Configuration Change on CPE</fullName>
+                <default>false</default>
+                <label>Configuration Change on CPE</label>
+            </value>
+            <value>
+                <fullName>Configuration Change on Transport</fullName>
+                <default>false</default>
+                <label>Configuration Change on Transport</label>
+            </value>
+            <value>
+                <fullName>Configuration Change on Type II</fullName>
+                <default>false</default>
+                <label>Configuration Change on Type II</label>
+            </value>
+            <value>
+                <fullName>Configuration Change Request</fullName>
+                <default>false</default>
+                <label>Configuration Change Request</label>
+            </value>
+            <value>
+                <fullName>Correct Light Levels</fullName>
+                <default>false</default>
+                <label>Correct Light Levels</label>
+            </value>
+            <value>
+                <fullName>Credit Approved</fullName>
+                <default>false</default>
+                <label>Credit Approved</label>
+            </value>
+            <value>
+                <fullName>Credit Denied</fullName>
+                <default>false</default>
+                <label>Credit Denied</label>
+            </value>
+            <value>
+                <fullName>Customer Education</fullName>
+                <default>false</default>
+                <label>Customer Education</label>
+            </value>
+            <value>
+                <fullName>Customer IT Issue</fullName>
+                <default>false</default>
+                <label>Customer IT Issue</label>
+            </value>
+            <value>
+                <fullName>Dispatch</fullName>
+                <default>false</default>
+                <label>Dispatch</label>
+            </value>
+            <value>
+                <fullName>Dispatch - No Trouble Found</fullName>
+                <default>false</default>
+                <label>Dispatch - No Trouble Found</label>
+            </value>
+            <value>
+                <fullName>Document Sent</fullName>
+                <default>false</default>
+                <label>Document Sent</label>
+            </value>
+            <value>
+                <fullName>Door Opened</fullName>
+                <default>false</default>
+                <label>Door Opened</label>
+            </value>
+            <value>
+                <fullName>Fiber Repair</fullName>
+                <default>false</default>
+                <label>Fiber Repair</label>
+            </value>
+            <value>
+                <fullName>Forgot Password / PIN</fullName>
+                <default>false</default>
+                <label>Forgot Password / PIN</label>
+            </value>
+            <value>
+                <fullName>Generator / PSU Test Complete</fullName>
+                <default>false</default>
+                <label>Generator / PSU Test Complete</label>
+            </value>
+            <value>
+                <fullName>Hardware Replacement</fullName>
+                <default>false</default>
+                <label>Hardware Replacement</label>
+            </value>
+            <value>
+                <fullName>Hardware Upgrade</fullName>
+                <default>false</default>
+                <label>Hardware Upgrade</label>
+            </value>
+            <value>
+                <fullName>Internal Handoff</fullName>
+                <default>false</default>
+                <label>Internal Handoff</label>
+            </value>
+            <value>
+                <fullName>International Dialing</fullName>
+                <default>false</default>
+                <label>International Dialing</label>
+            </value>
+            <value>
+                <fullName>Notified OSP</fullName>
+                <default>false</default>
+                <label>Notified OSP</label>
+            </value>
+            <value>
+                <fullName>No Trouble Found - Charge</fullName>
+                <default>false</default>
+                <label>No Trouble Found - Charge</label>
+            </value>
+            <value>
+                <fullName>No Trouble Found - No Charge</fullName>
+                <default>false</default>
+                <label>No Trouble Found - No Charge</label>
+            </value>
+            <value>
+                <fullName>Outage</fullName>
+                <default>false</default>
+                <label>Outage</label>
+            </value>
+            <value>
+                <fullName>Outbound call completed</fullName>
+                <default>false</default>
+                <label>Outbound call completed</label>
+            </value>
+            <value>
+                <fullName>Password Change / Reset</fullName>
+                <default>false</default>
+                <label>Password Change / Reset</label>
+            </value>
+            <value>
+                <fullName>PDU / UPS Repair / Replace</fullName>
+                <default>false</default>
+                <label>PDU / UPS Repair / Replace</label>
+            </value>
+            <value>
+                <fullName>Phone / Hardware Issues</fullName>
+                <default>false</default>
+                <label>Phone / Hardware Issues</label>
+            </value>
+            <value>
+                <fullName>Power</fullName>
+                <default>false</default>
+                <label>Power</label>
+            </value>
+            <value>
+                <fullName>Power Restored</fullName>
+                <default>false</default>
+                <label>Power Restored</label>
+            </value>
+            <value>
+                <fullName>Project Completed</fullName>
+                <default>false</default>
+                <label>Project Completed</label>
+            </value>
+            <value>
+                <fullName>Provided Customer Information</fullName>
+                <default>false</default>
+                <label>Provided Customer Information</label>
+            </value>
+            <value>
+                <fullName>Provided Information</fullName>
+                <default>false</default>
+                <label>Provided Information</label>
+            </value>
+            <value>
+                <fullName>Question Answered</fullName>
+                <default>false</default>
+                <label>Question Answered</label>
+            </value>
+            <value>
+                <fullName>Reboot</fullName>
+                <default>false</default>
+                <label>Reboot</label>
+            </value>
+            <value>
+                <fullName>Repair</fullName>
+                <default>false</default>
+                <label>Repair</label>
+            </value>
+            <value>
+                <fullName>Replace</fullName>
+                <default>false</default>
+                <label>Replace</label>
+            </value>
+            <value>
+                <fullName>Request Completed</fullName>
+                <default>false</default>
+                <label>Request Completed</label>
+            </value>
+            <value>
+                <fullName>Service Redesign as a Project</fullName>
+                <default>false</default>
+                <label>Service Redesign as a Project</label>
+            </value>
+            <value>
+                <fullName>SIP Binding</fullName>
+                <default>false</default>
+                <label>SIP Binding</label>
+            </value>
+            <value>
+                <fullName>Software Upgrade</fullName>
+                <default>false</default>
+                <label>Software Upgrade</label>
+            </value>
+            <value>
+                <fullName>Test &amp; Turn Up</fullName>
+                <default>false</default>
+                <label>Test &amp; Turn Up</label>
+            </value>
+            <value>
+                <fullName>Unable to Make / Receive Calls</fullName>
+                <default>false</default>
+                <label>Unable to Make / Receive Calls</label>
+            </value>
+            <value>
+                <fullName>Upstream Carrier Issue</fullName>
+                <default>false</default>
+                <label>Upstream Carrier Issue</label>
+            </value>
+            <value>
+                <fullName>User Profile Update</fullName>
+                <default>false</default>
+                <label>User Profile Update</label>
+            </value>
+            <value>
+                <fullName>Vendor Outage</fullName>
+                <default>false</default>
+                <label>Vendor Outage</label>
+            </value>
+            <value>
+                <fullName>Vendor Reboot</fullName>
+                <default>false</default>
+                <label>Vendor Reboot</label>
+            </value>
+            <value>
+                <fullName>Vendor Repair</fullName>
+                <default>false</default>
+                <label>Vendor Repair</label>
+            </value>
+            <value>
+                <fullName>Vendor Replace</fullName>
+                <default>false</default>
+                <label>Vendor Replace</label>
+            </value>
+            <value>
+                <fullName>Interface Shutdown</fullName>
+                <default>false</default>
+                <label>Interface Shutdown</label>
+            </value>
+            <value>
+                <fullName>Transferred Call</fullName>
+                <default>false</default>
+                <label>Transferred Call</label>
+            </value>
+            <value>
+                <fullName>Change Order Created</fullName>
+                <default>false</default>
+                <label>Change Order Created</label>
+            </value>
+            <value>
+                <fullName>Tracker Created</fullName>
+                <default>false</default>
+                <label>Tracker Created</label>
+            </value>
+            <value>
+                <fullName>Payment Processed</fullName>
+                <default>false</default>
+                <label>Payment Processed</label>
+            </value>
+            <value>
+                <fullName>Email Sent</fullName>
+                <default>false</default>
+                <label>Email Sent</label>
+            </value>
+            <value>
+                <fullName>Customer Portal Added</fullName>
+                <default>false</default>
+                <label>Customer Portal Added</label>
+            </value>
+            <value>
+                <fullName>One time mitigation Approved</fullName>
+                <default>false</default>
+                <label>One time mitigation Approved</label>
+            </value>
+            <value>
+                <fullName>One time mitigation Declined</fullName>
+                <default>false</default>
+                <label>One time mitigation Declined</label>
+            </value>
+            <value>
+                <fullName>Customer Follow-up Required</fullName>
+                <default>false</default>
+                <label>Customer Follow-up Required</label>
+            </value>
+            <value>
+                <fullName>Issue found - Resolved</fullName>
+                <default>false</default>
+                <label>Issue found - Resolved</label>
+            </value>
+            <value>
+                <fullName>DDoS Attack not present</fullName>
+                <default>false</default>
+                <label>DDoS Attack not present</label>
+            </value>
+            <value>
+                <fullName>Ticket opened with Vendor</fullName>
+                <default>false</default>
+                <label>Ticket opened with Vendor</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <controllingFieldValue>Service Delivery</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>Provisioning</controllingFieldValue>
+            <valueName>Credit Approved</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <controllingFieldValue>Service Delivery</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>Provisioning</controllingFieldValue>
+            <valueName>Credit Denied</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <controllingFieldValue>Service Delivery</controllingFieldValue>
+            <controllingFieldValue>Transferred Call</controllingFieldValue>
+            <controllingFieldValue>Accounts</controllingFieldValue>
+            <controllingFieldValue>Circuit Support</controllingFieldValue>
+            <controllingFieldValue>Data Input Error</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>General Question</controllingFieldValue>
+            <controllingFieldValue>Invoice</controllingFieldValue>
+            <controllingFieldValue>OSP</controllingFieldValue>
+            <controllingFieldValue>Outbound Call</controllingFieldValue>
+            <controllingFieldValue>Provisioning</controllingFieldValue>
+            <valueName>Document Sent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <controllingFieldValue>Service Delivery</controllingFieldValue>
+            <controllingFieldValue>Transferred Call</controllingFieldValue>
+            <controllingFieldValue>Accounts</controllingFieldValue>
+            <controllingFieldValue>Circuit Support</controllingFieldValue>
+            <controllingFieldValue>Data Input Error</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>General Question</controllingFieldValue>
+            <controllingFieldValue>Invoice</controllingFieldValue>
+            <controllingFieldValue>OSP</controllingFieldValue>
+            <controllingFieldValue>Outbound Call</controllingFieldValue>
+            <controllingFieldValue>Provisioning</controllingFieldValue>
+            <valueName>Internal Handoff</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <controllingFieldValue>Service Delivery</controllingFieldValue>
+            <controllingFieldValue>Transferred Call</controllingFieldValue>
+            <controllingFieldValue>Accounts</controllingFieldValue>
+            <controllingFieldValue>Data Input Error</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>OSP</controllingFieldValue>
+            <controllingFieldValue>Outbound Call</controllingFieldValue>
+            <controllingFieldValue>Provisioning</controllingFieldValue>
+            <valueName>Outbound call completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <controllingFieldValue>Service Delivery</controllingFieldValue>
+            <controllingFieldValue>Circuit Support</controllingFieldValue>
+            <controllingFieldValue>Data Input Error</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>General Question</controllingFieldValue>
+            <controllingFieldValue>Invoice</controllingFieldValue>
+            <controllingFieldValue>Provisioning</controllingFieldValue>
+            <valueName>Question Answered</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales</controllingFieldValue>
+            <controllingFieldValue>Service Delivery</controllingFieldValue>
+            <controllingFieldValue>Accounts</controllingFieldValue>
+            <controllingFieldValue>Data Input Error</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>Provisioning</controllingFieldValue>
+            <valueName>Request Completed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts</controllingFieldValue>
+            <valueName>Change Order Created</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts</controllingFieldValue>
+            <valueName>Tracker Created</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <valueName>Payment Processed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Circuit Support</controllingFieldValue>
+            <controllingFieldValue>General Question</controllingFieldValue>
+            <controllingFieldValue>Invoice</controllingFieldValue>
+            <valueName>Transferred Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Outbound Call</controllingFieldValue>
+            <valueName>Email Sent</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Lead_Source_Change</fullName>
+    <active>false</active>
+    <errorConditionFormula>NOT(ISBLANK(TEXT(PRIORVALUE(LeadSource)))) &amp;&amp;
+ISCHANGED(LeadSource) &amp;&amp;
+TEXT(PRIORVALUE(LeadSource)) != TEXT(LeadSource)</errorConditionFormula>
+    <errorDisplayField>LeadSource</errorDisplayField>
+    <errorMessage>Cannot change Lead Source.</errorMessage>
+</ValidationRule>

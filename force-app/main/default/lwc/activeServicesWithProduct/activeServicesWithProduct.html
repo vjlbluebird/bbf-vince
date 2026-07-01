@@ -1,0 +1,55 @@
+<template>
+    <lightning-card title="Active Services with Products">
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading"></lightning-spinner>
+        </template>
+
+        <template if:true={hasServices}>
+            <div style="overflow-x:auto;">
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped">
+                    <thead>
+                        <tr>
+                            <th>Service</th>
+                            <th>A Location</th>
+                            <th>Z Location</th>
+                            <th>Circuit Code</th>
+                            <th>PO Number</th>
+                            <th>Due Date</th>
+                            <th>Product</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template for:each={services} for:item="service">
+                            <tr key={service.id}>
+                                <td>
+                                    <a href={service.recordUrl} target="_blank">{service.name}</a>
+                                </td>
+                                <td>{service.Aaddress}</td>
+                                <td>{service.Zaddress}</td>
+                                <td>{service.circuitCode}</td>
+                                <td>{service.poNumber}</td>
+                                <td>{service.dueDateString}</td>
+                                <td>
+                                    <template if:true={service.pageLabel}>
+                                        {service.pageLabel}
+                                    </template>
+                                    <template if:false={service.pageLabel}>
+                                        <em>None</em>
+                                    </template>
+                                </td>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+        </template>
+
+        <template if:false={hasServices}>
+            <template if:false={isLoading}>
+                <div class="slds-p-around_medium slds-text-align_center slds-text-title_bold">
+                    No Active Services Were Found
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+</template>

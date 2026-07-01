@@ -1,0 +1,61 @@
+.centeredSection {
+    text-align: center;
+}
+
+.socialSection {
+    margin-bottom: 1rem;
+}
+
+.socialIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    margin: 0 4px;
+    border-radius: 50%;
+    color: #ffffff;
+    text-decoration: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.socialIcon:hover {
+    transform: translateY(-1px);
+}
+
+.iconSvg {
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
+.facebook {
+    background-color: #3b5998;
+}
+
+.twitter {
+    background-color: #55acee;
+}
+
+.linkedin {
+    background-color: #0077b5;
+}
+
+.youtube {
+    background-color: #cc0000;
+}
+
+.disclaimerSection {
+    margin: 1rem auto;
+    max-width: 1450px;
+    padding: 0 1rem;
+}
+
+.disclaimerSection p {
+    margin: 0;
+}
+
+.footerLinkSection {
+    padding-top: 10px;
+}

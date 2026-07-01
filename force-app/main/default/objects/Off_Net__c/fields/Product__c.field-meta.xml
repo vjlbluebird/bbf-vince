@@ -1,0 +1,2370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product__c</fullName>
+    <label>Product</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>/24 Static IP</fullName>
+                <default>false</default>
+                <label>/24 Static IP</label>
+            </value>
+            <value>
+                <fullName>/25 Static IP</fullName>
+                <default>false</default>
+                <label>/25 Static IP</label>
+            </value>
+            <value>
+                <fullName>/26 Static IP</fullName>
+                <default>false</default>
+                <label>/26 Static IP</label>
+            </value>
+            <value>
+                <fullName>/27 Static IP</fullName>
+                <default>false</default>
+                <label>/27 Static IP</label>
+            </value>
+            <value>
+                <fullName>/28 Static IP</fullName>
+                <default>false</default>
+                <label>/28 Static IP</label>
+            </value>
+            <value>
+                <fullName>/29 Static IP</fullName>
+                <default>false</default>
+                <label>/29 Static IP</label>
+            </value>
+            <value>
+                <fullName>/30 Static IP</fullName>
+                <default>false</default>
+                <label>/30 Static IP</label>
+            </value>
+            <value>
+                <fullName>/31 Static IP</fullName>
+                <default>false</default>
+                <label>/31 Static IP</label>
+            </value>
+            <value>
+                <fullName>/48 Static IP</fullName>
+                <default>false</default>
+                <label>/48 Static IP</label>
+            </value>
+            <value>
+                <fullName>/56 Static IP</fullName>
+                <default>false</default>
+                <label>/56 Static IP</label>
+            </value>
+            <value>
+                <fullName>/64 Static IP</fullName>
+                <default>false</default>
+                <label>/64 Static IP</label>
+            </value>
+            <value>
+                <fullName>100 Gbps</fullName>
+                <default>false</default>
+                <label>100 Gbps</label>
+            </value>
+            <value>
+                <fullName>100 Mbps</fullName>
+                <default>false</default>
+                <label>100 Mbps</label>
+            </value>
+            <value>
+                <fullName>10 Gbps</fullName>
+                <default>false</default>
+                <label>10 Gbps</label>
+            </value>
+            <value>
+                <fullName>10 Mbps</fullName>
+                <default>false</default>
+                <label>10 Mbps</label>
+            </value>
+            <value>
+                <fullName>120v - 20 amp - A/B Tail</fullName>
+                <default>false</default>
+                <label>120v - 20 amp - A/B Tail</label>
+            </value>
+            <value>
+                <fullName>120v - 20 amp - A Tail</fullName>
+                <default>false</default>
+                <label>120v - 20 amp - A Tail</label>
+            </value>
+            <value>
+                <fullName>120V - 30 amp - A/B Tail</fullName>
+                <default>false</default>
+                <label>120V - 30 amp - A/B Tail</label>
+            </value>
+            <value>
+                <fullName>120v - 30 amp - A Tail</fullName>
+                <default>false</default>
+                <label>120v - 30 amp - A Tail</label>
+            </value>
+            <value>
+                <fullName>12 port 10Gbps IMM</fullName>
+                <default>false</default>
+                <label>12 port 10Gbps IMM</label>
+            </value>
+            <value>
+                <fullName>1 GB DIA</fullName>
+                <default>false</default>
+                <label>1 GB DIA</label>
+            </value>
+            <value>
+                <fullName>1 Gbps</fullName>
+                <default>false</default>
+                <label>1 Gbps</label>
+            </value>
+            <value>
+                <fullName>1 kw</fullName>
+                <default>false</default>
+                <label>1 kw</label>
+            </value>
+            <value>
+                <fullName>200 Gbps</fullName>
+                <default>false</default>
+                <label>200 Gbps</label>
+            </value>
+            <value>
+                <fullName>200 Mbps</fullName>
+                <default>false</default>
+                <label>200 Mbps</label>
+            </value>
+            <value>
+                <fullName>208v 1 ph - 20 amp - A/B Tail</fullName>
+                <default>false</default>
+                <label>208v 1 ph - 20 amp - A/B Tail</label>
+            </value>
+            <value>
+                <fullName>208v 1ph - 20 amp - A Tail</fullName>
+                <default>false</default>
+                <label>208v 1ph - 20 amp - A Tail</label>
+            </value>
+            <value>
+                <fullName>208v 1 ph - 30 amp - A/B Tail</fullName>
+                <default>false</default>
+                <label>208v 1 ph - 30 amp - A/B Tail</label>
+            </value>
+            <value>
+                <fullName>208v 1 ph - 30 amp - A Tail</fullName>
+                <default>false</default>
+                <label>208v 1 ph - 30 amp - A Tail</label>
+            </value>
+            <value>
+                <fullName>208v 1 ph - 60 amp - A/B Tail</fullName>
+                <default>false</default>
+                <label>208v 1 ph - 60 amp - A/B Tail</label>
+            </value>
+            <value>
+                <fullName>208v 1 ph - 60 amp - A Tail</fullName>
+                <default>false</default>
+                <label>208v 1 ph - 60 amp - A Tail</label>
+            </value>
+            <value>
+                <fullName>208v 3 ph - 30 amp - A/B Tail</fullName>
+                <default>false</default>
+                <label>208v 3 ph - 30 amp - A/B Tail</label>
+            </value>
+            <value>
+                <fullName>208v 3 ph - 30 amp - A Tail</fullName>
+                <default>false</default>
+                <label>208v 3 ph - 30 amp - A Tail</label>
+            </value>
+            <value>
+                <fullName>208v 3 ph - 60 amp - A/B Tail</fullName>
+                <default>false</default>
+                <label>208v 3 ph - 60 amp - A/B Tail</label>
+            </value>
+            <value>
+                <fullName>208v 3 ph - 60 amp - A Tail</fullName>
+                <default>false</default>
+                <label>208v 3 ph - 60 amp - A Tail</label>
+            </value>
+            <value>
+                <fullName>20 Gbps</fullName>
+                <default>false</default>
+                <label>20 Gbps</label>
+            </value>
+            <value>
+                <fullName>20 Mbps</fullName>
+                <default>false</default>
+                <label>20 Mbps</label>
+            </value>
+            <value>
+                <fullName>250 Mbps</fullName>
+                <default>false</default>
+                <label>250 Mbps</label>
+            </value>
+            <value>
+                <fullName>25 Gbps</fullName>
+                <default>false</default>
+                <label>25 Gbps</label>
+            </value>
+            <value>
+                <fullName>25 Hours</fullName>
+                <default>false</default>
+                <label>25 Hours</label>
+            </value>
+            <value>
+                <fullName>2 Gbps</fullName>
+                <default>false</default>
+                <label>2 Gbps</label>
+            </value>
+            <value>
+                <fullName>300 Gbps</fullName>
+                <default>false</default>
+                <label>300 Gbps</label>
+            </value>
+            <value>
+                <fullName>300 Mbps</fullName>
+                <default>false</default>
+                <label>300 Mbps</label>
+            </value>
+            <value>
+                <fullName>30 Gbps</fullName>
+                <default>false</default>
+                <label>30 Gbps</label>
+            </value>
+            <value>
+                <fullName>3 Gbps</fullName>
+                <default>false</default>
+                <label>3 Gbps</label>
+            </value>
+            <value>
+                <fullName>3 kw</fullName>
+                <default>false</default>
+                <label>3 kw</label>
+            </value>
+            <value>
+                <fullName>400 Gbps</fullName>
+                <default>false</default>
+                <label>400 Gbps</label>
+            </value>
+            <value>
+                <fullName>400 Mbps</fullName>
+                <default>false</default>
+                <label>400 Mbps</label>
+            </value>
+            <value>
+                <fullName>40 Gbps</fullName>
+                <default>false</default>
+                <label>40 Gbps</label>
+            </value>
+            <value>
+                <fullName>4 Gbps</fullName>
+                <default>false</default>
+                <label>4 Gbps</label>
+            </value>
+            <value>
+                <fullName>500 Mbps</fullName>
+                <default>false</default>
+                <label>500 Mbps</label>
+            </value>
+            <value>
+                <fullName>50 Gbps</fullName>
+                <default>false</default>
+                <label>50 Gbps</label>
+            </value>
+            <value>
+                <fullName>50 Hours</fullName>
+                <default>false</default>
+                <label>50 Hours</label>
+            </value>
+            <value>
+                <fullName>50 Mbps</fullName>
+                <default>false</default>
+                <label>50 Mbps</label>
+            </value>
+            <value>
+                <fullName>5 Gbps</fullName>
+                <default>false</default>
+                <label>5 Gbps</label>
+            </value>
+            <value>
+                <fullName>5 Hours Monthly</fullName>
+                <default>false</default>
+                <label>5 Hours Monthly</label>
+            </value>
+            <value>
+                <fullName>5 kw</fullName>
+                <default>false</default>
+                <label>5 kw</label>
+            </value>
+            <value>
+                <fullName>5 Mbps</fullName>
+                <default>false</default>
+                <label>5 Mbps</label>
+            </value>
+            <value>
+                <fullName>600 Mbps</fullName>
+                <default>false</default>
+                <label>600 Mbps</label>
+            </value>
+            <value>
+                <fullName>60 Gbps</fullName>
+                <default>false</default>
+                <label>60 Gbps</label>
+            </value>
+            <value>
+                <fullName>6 Gbps</fullName>
+                <default>false</default>
+                <label>6 Gbps</label>
+            </value>
+            <value>
+                <fullName>700 Mbps</fullName>
+                <default>false</default>
+                <label>700 Mbps</label>
+            </value>
+            <value>
+                <fullName>70 Gbps</fullName>
+                <default>false</default>
+                <label>70 Gbps</label>
+            </value>
+            <value>
+                <fullName>750 Mbps</fullName>
+                <default>false</default>
+                <label>750 Mbps</label>
+            </value>
+            <value>
+                <fullName>7 Gbps</fullName>
+                <default>false</default>
+                <label>7 Gbps</label>
+            </value>
+            <value>
+                <fullName>800 Gbps</fullName>
+                <default>false</default>
+                <label>800 Gbps</label>
+            </value>
+            <value>
+                <fullName>800 Mbps</fullName>
+                <default>false</default>
+                <label>800 Mbps</label>
+            </value>
+            <value>
+                <fullName>80 Gbps</fullName>
+                <default>false</default>
+                <label>80 Gbps</label>
+            </value>
+            <value>
+                <fullName>8 Gbps</fullName>
+                <default>false</default>
+                <label>8 Gbps</label>
+            </value>
+            <value>
+                <fullName>900 Mbps</fullName>
+                <default>false</default>
+                <label>900 Mbps</label>
+            </value>
+            <value>
+                <fullName>90 Gbps</fullName>
+                <default>false</default>
+                <label>90 Gbps</label>
+            </value>
+            <value>
+                <fullName>9 Gbps</fullName>
+                <default>false</default>
+                <label>9 Gbps</label>
+            </value>
+            <value>
+                <fullName>ACCES10</fullName>
+                <default>false</default>
+                <label>ACCES10</label>
+            </value>
+            <value>
+                <fullName>ACCES100</fullName>
+                <default>false</default>
+                <label>ACCES100</label>
+            </value>
+            <value>
+                <fullName>ACCES200</fullName>
+                <default>false</default>
+                <label>ACCES200</label>
+            </value>
+            <value>
+                <fullName>ACCES50</fullName>
+                <default>false</default>
+                <label>ACCES50</label>
+            </value>
+            <value>
+                <fullName>ACCESS1G</fullName>
+                <default>false</default>
+                <label>ACCESS1G</label>
+            </value>
+            <value>
+                <fullName>AC Power</fullName>
+                <default>false</default>
+                <label>AC Power</label>
+            </value>
+            <value>
+                <fullName>ADD-BAND</fullName>
+                <default>false</default>
+                <label>ADD-BAND</label>
+            </value>
+            <value>
+                <fullName>Add-Drop</fullName>
+                <default>false</default>
+                <label>Add-Drop</label>
+            </value>
+            <value>
+                <fullName>ADD-ENG</fullName>
+                <default>false</default>
+                <label>ADD-ENG</label>
+            </value>
+            <value>
+                <fullName>ADD-EQUI</fullName>
+                <default>false</default>
+                <label>ADD-EQUI</label>
+            </value>
+            <value>
+                <fullName>ADD-EVC</fullName>
+                <default>false</default>
+                <label>ADD-EVC</label>
+            </value>
+            <value>
+                <fullName>ADD-FPR</fullName>
+                <default>false</default>
+                <label>ADD-FPR</label>
+            </value>
+            <value>
+                <fullName>ADD-PWR</fullName>
+                <default>false</default>
+                <label>ADD-PWR</label>
+            </value>
+            <value>
+                <fullName>ANNUAL</fullName>
+                <default>false</default>
+                <label>ANNUAL</label>
+            </value>
+            <value>
+                <fullName>ANNUAL2</fullName>
+                <default>false</default>
+                <label>ANNUAL2</label>
+            </value>
+            <value>
+                <fullName>ANNUAL3</fullName>
+                <default>false</default>
+                <label>ANNUAL3</label>
+            </value>
+            <value>
+                <fullName>ANNUAL4</fullName>
+                <default>false</default>
+                <label>ANNUAL4</label>
+            </value>
+            <value>
+                <fullName>ANNUAL5</fullName>
+                <default>false</default>
+                <label>ANNUAL5</label>
+            </value>
+            <value>
+                <fullName>AnnualUP</fullName>
+                <default>false</default>
+                <label>AnnualUP</label>
+            </value>
+            <value>
+                <fullName>ARUSF</fullName>
+                <default>false</default>
+                <label>ARUSF</label>
+            </value>
+            <value>
+                <fullName>BADGE</fullName>
+                <default>false</default>
+                <label>BADGE</label>
+            </value>
+            <value>
+                <fullName>BBQC IX</fullName>
+                <default>false</default>
+                <label>BBQC IX</label>
+            </value>
+            <value>
+                <fullName>BBU IX.</fullName>
+                <default>false</default>
+                <label>BBU IX.</label>
+            </value>
+            <value>
+                <fullName>BICP L1</fullName>
+                <default>false</default>
+                <label>BICP L1</label>
+            </value>
+            <value>
+                <fullName>BICP L11</fullName>
+                <default>false</default>
+                <label>BICP L11</label>
+            </value>
+            <value>
+                <fullName>BICP L20</fullName>
+                <default>false</default>
+                <label>BICP L20</label>
+            </value>
+            <value>
+                <fullName>BICP L7</fullName>
+                <default>false</default>
+                <label>BICP L7</label>
+            </value>
+            <value>
+                <fullName>BICP-PRT</fullName>
+                <default>false</default>
+                <label>BICP-PRT</label>
+            </value>
+            <value>
+                <fullName>Breaker size (amperage)</fullName>
+                <default>false</default>
+                <label>Breaker size (amperage)</label>
+            </value>
+            <value>
+                <fullName>BURST-RT</fullName>
+                <default>false</default>
+                <label>BURST-RT</label>
+            </value>
+            <value>
+                <fullName>BURST-VI</fullName>
+                <default>false</default>
+                <label>BURST-VI</label>
+            </value>
+            <value>
+                <fullName>BURST-VL</fullName>
+                <default>false</default>
+                <label>BURST-VL</label>
+            </value>
+            <value>
+                <fullName>CAB-HLF1</fullName>
+                <default>false</default>
+                <label>CAB-HLF1</label>
+            </value>
+            <value>
+                <fullName>Cabling</fullName>
+                <default>false</default>
+                <label>Cabling</label>
+            </value>
+            <value>
+                <fullName>CABNET1</fullName>
+                <default>false</default>
+                <label>CABNET1</label>
+            </value>
+            <value>
+                <fullName>CABNET2</fullName>
+                <default>false</default>
+                <label>CABNET2</label>
+            </value>
+            <value>
+                <fullName>CALEA</fullName>
+                <default>false</default>
+                <label>CALEA</label>
+            </value>
+            <value>
+                <fullName>CALEA Custom</fullName>
+                <default>false</default>
+                <label>CALEA Custom</label>
+            </value>
+            <value>
+                <fullName>CANCEL</fullName>
+                <default>false</default>
+                <label>CANCEL</label>
+            </value>
+            <value>
+                <fullName>Cancellation Fee</fullName>
+                <default>false</default>
+                <label>Cancellation Fee</label>
+            </value>
+            <value>
+                <fullName>CHANGE</fullName>
+                <default>false</default>
+                <label>CHANGE</label>
+            </value>
+            <value>
+                <fullName>CLOUD</fullName>
+                <default>false</default>
+                <label>CLOUD</label>
+            </value>
+            <value>
+                <fullName>Cloud Connect</fullName>
+                <default>false</default>
+                <label>Cloud Connect</label>
+            </value>
+            <value>
+                <fullName>COLLO</fullName>
+                <default>false</default>
+                <label>COLLO</label>
+            </value>
+            <value>
+                <fullName>COLO</fullName>
+                <default>false</default>
+                <label>COLO</label>
+            </value>
+            <value>
+                <fullName>COVID</fullName>
+                <default>false</default>
+                <label>COVID</label>
+            </value>
+            <value>
+                <fullName>CRD2PLE1</fullName>
+                <default>false</default>
+                <label>CRD2PLE1</label>
+            </value>
+            <value>
+                <fullName>CRD2PLE2</fullName>
+                <default>false</default>
+                <label>CRD2PLE2</label>
+            </value>
+            <value>
+                <fullName>CRDCON1</fullName>
+                <default>false</default>
+                <label>CRDCON1</label>
+            </value>
+            <value>
+                <fullName>CRDOUT1</fullName>
+                <default>false</default>
+                <label>CRDOUT1</label>
+            </value>
+            <value>
+                <fullName>CRDOUT10</fullName>
+                <default>false</default>
+                <label>CRDOUT10</label>
+            </value>
+            <value>
+                <fullName>CRDOUT13</fullName>
+                <default>false</default>
+                <label>CRDOUT13</label>
+            </value>
+            <value>
+                <fullName>CRDOUT2</fullName>
+                <default>false</default>
+                <label>CRDOUT2</label>
+            </value>
+            <value>
+                <fullName>CRDOUT3</fullName>
+                <default>false</default>
+                <label>CRDOUT3</label>
+            </value>
+            <value>
+                <fullName>CRDOUT4</fullName>
+                <default>false</default>
+                <label>CRDOUT4</label>
+            </value>
+            <value>
+                <fullName>CRDSLA1</fullName>
+                <default>false</default>
+                <label>CRDSLA1</label>
+            </value>
+            <value>
+                <fullName>CRDSLA10</fullName>
+                <default>false</default>
+                <label>CRDSLA10</label>
+            </value>
+            <value>
+                <fullName>CRDSLA11</fullName>
+                <default>false</default>
+                <label>CRDSLA11</label>
+            </value>
+            <value>
+                <fullName>CRDSLA12</fullName>
+                <default>false</default>
+                <label>CRDSLA12</label>
+            </value>
+            <value>
+                <fullName>CRDSLA13</fullName>
+                <default>false</default>
+                <label>CRDSLA13</label>
+            </value>
+            <value>
+                <fullName>CRDSLA2</fullName>
+                <default>false</default>
+                <label>CRDSLA2</label>
+            </value>
+            <value>
+                <fullName>CRDSLA3</fullName>
+                <default>false</default>
+                <label>CRDSLA3</label>
+            </value>
+            <value>
+                <fullName>CRDSLA4</fullName>
+                <default>false</default>
+                <label>CRDSLA4</label>
+            </value>
+            <value>
+                <fullName>CRDSLA5</fullName>
+                <default>false</default>
+                <label>CRDSLA5</label>
+            </value>
+            <value>
+                <fullName>CRDSLA6</fullName>
+                <default>false</default>
+                <label>CRDSLA6</label>
+            </value>
+            <value>
+                <fullName>CRDSLA7</fullName>
+                <default>false</default>
+                <label>CRDSLA7</label>
+            </value>
+            <value>
+                <fullName>CRDSLA8</fullName>
+                <default>false</default>
+                <label>CRDSLA8</label>
+            </value>
+            <value>
+                <fullName>CRDSLA9</fullName>
+                <default>false</default>
+                <label>CRDSLA9</label>
+            </value>
+            <value>
+                <fullName>Credit</fullName>
+                <default>false</default>
+                <label>Credit</label>
+            </value>
+            <value>
+                <fullName>CREDIT1</fullName>
+                <default>false</default>
+                <label>CREDIT1</label>
+            </value>
+            <value>
+                <fullName>CREDIT2</fullName>
+                <default>false</default>
+                <label>CREDIT2</label>
+            </value>
+            <value>
+                <fullName>CREDIT3</fullName>
+                <default>false</default>
+                <label>CREDIT3</label>
+            </value>
+            <value>
+                <fullName>CREDIT4</fullName>
+                <default>false</default>
+                <label>CREDIT4</label>
+            </value>
+            <value>
+                <fullName>CREDIT7</fullName>
+                <default>false</default>
+                <label>CREDIT7</label>
+            </value>
+            <value>
+                <fullName>Cross Connect</fullName>
+                <default>false</default>
+                <label>Cross Connect</label>
+            </value>
+            <value>
+                <fullName>Cross Connect - 100M</fullName>
+                <default>false</default>
+                <label>Cross Connect - 100M</label>
+            </value>
+            <value>
+                <fullName>Cross Connect - 10G</fullName>
+                <default>false</default>
+                <label>Cross Connect - 10G</label>
+            </value>
+            <value>
+                <fullName>Cross Connect - 1G</fullName>
+                <default>false</default>
+                <label>Cross Connect - 1G</label>
+            </value>
+            <value>
+                <fullName>Cross Connect - DF</fullName>
+                <default>false</default>
+                <label>Cross Connect - DF</label>
+            </value>
+            <value>
+                <fullName>Cross Connect - DS0</fullName>
+                <default>false</default>
+                <label>Cross Connect - DS0</label>
+            </value>
+            <value>
+                <fullName>Cross Connect - DS1</fullName>
+                <default>false</default>
+                <label>Cross Connect - DS1</label>
+            </value>
+            <value>
+                <fullName>Cross Connect - DS3</fullName>
+                <default>false</default>
+                <label>Cross Connect - DS3</label>
+            </value>
+            <value>
+                <fullName>Cross Connect - OC-3</fullName>
+                <default>false</default>
+                <label>Cross Connect - OC-3</label>
+            </value>
+            <value>
+                <fullName>CR-REGUL</fullName>
+                <default>false</default>
+                <label>CR-REGUL</label>
+            </value>
+            <value>
+                <fullName>CT1</fullName>
+                <default>false</default>
+                <label>CT1</label>
+            </value>
+            <value>
+                <fullName>CT2</fullName>
+                <default>false</default>
+                <label>CT2</label>
+            </value>
+            <value>
+                <fullName>CT3</fullName>
+                <default>false</default>
+                <label>CT3</label>
+            </value>
+            <value>
+                <fullName>CTE</fullName>
+                <default>false</default>
+                <label>CTE</label>
+            </value>
+            <value>
+                <fullName>CTVLAN</fullName>
+                <default>false</default>
+                <label>CTVLAN</label>
+            </value>
+            <value>
+                <fullName>Custom COLO</fullName>
+                <default>false</default>
+                <label>Custom COLO</label>
+            </value>
+            <value>
+                <fullName>Custom COLO Infrastructure</fullName>
+                <default>false</default>
+                <label>Custom COLO Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Custom DIA</fullName>
+                <default>false</default>
+                <label>Custom DIA</label>
+            </value>
+            <value>
+                <fullName>Custom ELAN</fullName>
+                <default>false</default>
+                <label>Custom ELAN</label>
+            </value>
+            <value>
+                <fullName>Custom EPL</fullName>
+                <default>false</default>
+                <label>Custom EPL</label>
+            </value>
+            <value>
+                <fullName>Custom EVPL</fullName>
+                <default>false</default>
+                <label>Custom EVPL</label>
+            </value>
+            <value>
+                <fullName>Custom L3VPN</fullName>
+                <default>false</default>
+                <label>Custom L3VPN</label>
+            </value>
+            <value>
+                <fullName>Custom Power</fullName>
+                <default>false</default>
+                <label>Custom Power</label>
+            </value>
+            <value>
+                <fullName>Custom Space (Sq. Ft)</fullName>
+                <default>false</default>
+                <label>Custom Space (Sq. Ft)</label>
+            </value>
+            <value>
+                <fullName>Custom VLAN</fullName>
+                <default>false</default>
+                <label>Custom VLAN</label>
+            </value>
+            <value>
+                <fullName>Custom Wavelength</fullName>
+                <default>false</default>
+                <label>Custom Wavelength</label>
+            </value>
+            <value>
+                <fullName>Dark Fiber</fullName>
+                <default>false</default>
+                <label>Dark Fiber</label>
+            </value>
+            <value>
+                <fullName>DC Power</fullName>
+                <default>false</default>
+                <label>DC Power</label>
+            </value>
+            <value>
+                <fullName>DDOS</fullName>
+                <default>false</default>
+                <label>DDOS</label>
+            </value>
+            <value>
+                <fullName>Dedicated Internet</fullName>
+                <default>false</default>
+                <label>Dedicated Internet</label>
+            </value>
+            <value>
+                <fullName>DF</fullName>
+                <default>false</default>
+                <label>DF</label>
+            </value>
+            <value>
+                <fullName>DIA</fullName>
+                <default>false</default>
+                <label>DIA</label>
+            </value>
+            <value>
+                <fullName>DID</fullName>
+                <default>false</default>
+                <label>DID</label>
+            </value>
+            <value>
+                <fullName>DISCOUNT</fullName>
+                <default>false</default>
+                <label>DISCOUNT</label>
+            </value>
+            <value>
+                <fullName>Dispatch Fee</fullName>
+                <default>false</default>
+                <label>Dispatch Fee</label>
+            </value>
+            <value>
+                <fullName>DK-FBR</fullName>
+                <default>false</default>
+                <label>DK-FBR</label>
+            </value>
+            <value>
+                <fullName>DS1 Transport</fullName>
+                <default>false</default>
+                <label>DS1 Transport</label>
+            </value>
+            <value>
+                <fullName>DS3 Transport</fullName>
+                <default>false</default>
+                <label>DS3 Transport</label>
+            </value>
+            <value>
+                <fullName>ENT-FAC</fullName>
+                <default>false</default>
+                <label>ENT-FAC</label>
+            </value>
+            <value>
+                <fullName>EqpLease</fullName>
+                <default>false</default>
+                <label>EqpLease</label>
+            </value>
+            <value>
+                <fullName>Equipment Cabinet</fullName>
+                <default>false</default>
+                <label>Equipment Cabinet</label>
+            </value>
+            <value>
+                <fullName>Equipment PDU</fullName>
+                <default>false</default>
+                <label>Equipment PDU</label>
+            </value>
+            <value>
+                <fullName>ERLYTERM</fullName>
+                <default>false</default>
+                <label>ERLYTERM</label>
+            </value>
+            <value>
+                <fullName>Ethernet client optics (10Gbps)</fullName>
+                <default>false</default>
+                <label>Ethernet client optics (10Gbps)</label>
+            </value>
+            <value>
+                <fullName>Ethernet client optics (1Gbps)</fullName>
+                <default>false</default>
+                <label>Ethernet client optics (1Gbps)</label>
+            </value>
+            <value>
+                <fullName>Ethernet network optics (10Gbps)</fullName>
+                <default>false</default>
+                <label>Ethernet network optics (10Gbps)</label>
+            </value>
+            <value>
+                <fullName>Ethernet network optics (1Gbps)</fullName>
+                <default>false</default>
+                <label>Ethernet network optics (1Gbps)</label>
+            </value>
+            <value>
+                <fullName>Ethernet Transport</fullName>
+                <default>false</default>
+                <label>Ethernet Transport</label>
+            </value>
+            <value>
+                <fullName>ETHLOOP</fullName>
+                <default>false</default>
+                <label>ETHLOOP</label>
+            </value>
+            <value>
+                <fullName>ETH-TRNS</fullName>
+                <default>false</default>
+                <label>ETH-TRNS</label>
+            </value>
+            <value>
+                <fullName>EVC</fullName>
+                <default>false</default>
+                <label>EVC</label>
+            </value>
+            <value>
+                <fullName>Expedite</fullName>
+                <default>false</default>
+                <label>Expedite</label>
+            </value>
+            <value>
+                <fullName>FCM1</fullName>
+                <default>false</default>
+                <label>FCM1</label>
+            </value>
+            <value>
+                <fullName>FCM2</fullName>
+                <default>false</default>
+                <label>FCM2</label>
+            </value>
+            <value>
+                <fullName>FCM3</fullName>
+                <default>false</default>
+                <label>FCM3</label>
+            </value>
+            <value>
+                <fullName>FCME</fullName>
+                <default>false</default>
+                <label>FCME</label>
+            </value>
+            <value>
+                <fullName>Fiber Repair Reimbursement</fullName>
+                <default>false</default>
+                <label>Fiber Repair Reimbursement</label>
+            </value>
+            <value>
+                <fullName>FIBER-RP</fullName>
+                <default>false</default>
+                <label>FIBER-RP</label>
+            </value>
+            <value>
+                <fullName>Floor Space</fullName>
+                <default>false</default>
+                <label>Floor Space</label>
+            </value>
+            <value>
+                <fullName>FM1</fullName>
+                <default>false</default>
+                <label>FM1</label>
+            </value>
+            <value>
+                <fullName>FM2</fullName>
+                <default>false</default>
+                <label>FM2</label>
+            </value>
+            <value>
+                <fullName>FM3</fullName>
+                <default>false</default>
+                <label>FM3</label>
+            </value>
+            <value>
+                <fullName>Full Cabinet</fullName>
+                <default>false</default>
+                <label>Full Cabinet</label>
+            </value>
+            <value>
+                <fullName>FUSC</fullName>
+                <default>false</default>
+                <label>FUSC</label>
+            </value>
+            <value>
+                <fullName>Half Cabinet</fullName>
+                <default>false</default>
+                <label>Half Cabinet</label>
+            </value>
+            <value>
+                <fullName>IAUSF</fullName>
+                <default>false</default>
+                <label>IAUSF</label>
+            </value>
+            <value>
+                <fullName>ICB</fullName>
+                <default>false</default>
+                <label>ICB</label>
+            </value>
+            <value>
+                <fullName>ILALED</fullName>
+                <default>false</default>
+                <label>ILALED</label>
+            </value>
+            <value>
+                <fullName>ILBALD</fullName>
+                <default>false</default>
+                <label>ILBALD</label>
+            </value>
+            <value>
+                <fullName>ILBLOM</fullName>
+                <default>false</default>
+                <label>ILBLOM</label>
+            </value>
+            <value>
+                <fullName>ILCARB</fullName>
+                <default>false</default>
+                <label>ILCARB</label>
+            </value>
+            <value>
+                <fullName>ILCARLVL</fullName>
+                <default>false</default>
+                <label>ILCARLVL</label>
+            </value>
+            <value>
+                <fullName>ILCHCGCK</fullName>
+                <default>false</default>
+                <label>ILCHCGCK</label>
+            </value>
+            <value>
+                <fullName>ILCHMP</fullName>
+                <default>false</default>
+                <label>ILCHMP</label>
+            </value>
+            <value>
+                <fullName>ILCLAYCY</fullName>
+                <default>false</default>
+                <label>ILCLAYCY</label>
+            </value>
+            <value>
+                <fullName>ILCLNT</fullName>
+                <default>false</default>
+                <label>ILCLNT</label>
+            </value>
+            <value>
+                <fullName>ILCOLF</fullName>
+                <default>false</default>
+                <label>ILCOLF</label>
+            </value>
+            <value>
+                <fullName>ILCOLMB</fullName>
+                <default>false</default>
+                <label>ILCOLMB</label>
+            </value>
+            <value>
+                <fullName>ILDAHK</fullName>
+                <default>false</default>
+                <label>ILDAHK</label>
+            </value>
+            <value>
+                <fullName>ILELKG</fullName>
+                <default>false</default>
+                <label>ILELKG</label>
+            </value>
+            <value>
+                <fullName>ILELMWD</fullName>
+                <default>false</default>
+                <label>ILELMWD</label>
+            </value>
+            <value>
+                <fullName>ILELVS</fullName>
+                <default>false</default>
+                <label>ILELVS</label>
+            </value>
+            <value>
+                <fullName>ILEMOLNE</fullName>
+                <default>false</default>
+                <label>ILEMOLNE</label>
+            </value>
+            <value>
+                <fullName>ILEPEORA</fullName>
+                <default>false</default>
+                <label>ILEPEORA</label>
+            </value>
+            <value>
+                <fullName>ILFLORA</fullName>
+                <default>false</default>
+                <label>ILFLORA</label>
+            </value>
+            <value>
+                <fullName>ILFRNK</fullName>
+                <default>false</default>
+                <label>ILFRNK</label>
+            </value>
+            <value>
+                <fullName>ILGALS</fullName>
+                <default>false</default>
+                <label>ILGALS</label>
+            </value>
+            <value>
+                <fullName>ILGENS</fullName>
+                <default>false</default>
+                <label>ILGENS</label>
+            </value>
+            <value>
+                <fullName>ILHIGHLD</fullName>
+                <default>false</default>
+                <label>ILHIGHLD</label>
+            </value>
+            <value>
+                <fullName>ILINFRA</fullName>
+                <default>false</default>
+                <label>ILINFRA</label>
+            </value>
+            <value>
+                <fullName>ILIPAVA</fullName>
+                <default>false</default>
+                <label>ILIPAVA</label>
+            </value>
+            <value>
+                <fullName>ILJACK</fullName>
+                <default>false</default>
+                <label>ILJACK</label>
+            </value>
+            <value>
+                <fullName>ILKEWN</fullName>
+                <default>false</default>
+                <label>ILKEWN</label>
+            </value>
+            <value>
+                <fullName>ILLOCAL</fullName>
+                <default>false</default>
+                <label>ILLOCAL</label>
+            </value>
+            <value>
+                <fullName>ILLOUIS</fullName>
+                <default>false</default>
+                <label>ILLOUIS</label>
+            </value>
+            <value>
+                <fullName>ILMATN</fullName>
+                <default>false</default>
+                <label>ILMATN</label>
+            </value>
+            <value>
+                <fullName>ILMILN</fullName>
+                <default>false</default>
+                <label>ILMILN</label>
+            </value>
+            <value>
+                <fullName>ILMOLN</fullName>
+                <default>false</default>
+                <label>ILMOLN</label>
+            </value>
+            <value>
+                <fullName>ILMORTN</fullName>
+                <default>false</default>
+                <label>ILMORTN</label>
+            </value>
+            <value>
+                <fullName>ILNASHVL</fullName>
+                <default>false</default>
+                <label>ILNASHVL</label>
+            </value>
+            <value>
+                <fullName>ILOBLNG</fullName>
+                <default>false</default>
+                <label>ILOBLNG</label>
+            </value>
+            <value>
+                <fullName>ILORIN</fullName>
+                <default>false</default>
+                <label>ILORIN</label>
+            </value>
+            <value>
+                <fullName>ILPALEST</fullName>
+                <default>false</default>
+                <label>ILPALEST</label>
+            </value>
+            <value>
+                <fullName>ILPAVA</fullName>
+                <default>false</default>
+                <label>ILPAVA</label>
+            </value>
+            <value>
+                <fullName>ILPEKP</fullName>
+                <default>false</default>
+                <label>ILPEKP</label>
+            </value>
+            <value>
+                <fullName>ILPEKTAZ</fullName>
+                <default>false</default>
+                <label>ILPEKTAZ</label>
+            </value>
+            <value>
+                <fullName>ILPEORIA</fullName>
+                <default>false</default>
+                <label>ILPEORIA</label>
+            </value>
+            <value>
+                <fullName>ILQNCY</fullName>
+                <default>false</default>
+                <label>ILQNCY</label>
+            </value>
+            <value>
+                <fullName>ILROBIN</fullName>
+                <default>false</default>
+                <label>ILROBIN</label>
+            </value>
+            <value>
+                <fullName>ILROCK</fullName>
+                <default>false</default>
+                <label>ILROCK</label>
+            </value>
+            <value>
+                <fullName>ILROCKWN</fullName>
+                <default>false</default>
+                <label>ILROCKWN</label>
+            </value>
+            <value>
+                <fullName>ILSALEM</fullName>
+                <default>false</default>
+                <label>ILSALEM</label>
+            </value>
+            <value>
+                <fullName>ILTBLG</fullName>
+                <default>false</default>
+                <label>ILTBLG</label>
+            </value>
+            <value>
+                <fullName>ILTELEX</fullName>
+                <default>false</default>
+                <label>ILTELEX</label>
+            </value>
+            <value>
+                <fullName>ILURBN</fullName>
+                <default>false</default>
+                <label>ILURBN</label>
+            </value>
+            <value>
+                <fullName>ILUSF</fullName>
+                <default>false</default>
+                <label>ILUSF</label>
+            </value>
+            <value>
+                <fullName>ILVALMYR</fullName>
+                <default>false</default>
+                <label>ILVALMYR</label>
+            </value>
+            <value>
+                <fullName>ILVARN</fullName>
+                <default>false</default>
+                <label>ILVARN</label>
+            </value>
+            <value>
+                <fullName>ILWASHTN</fullName>
+                <default>false</default>
+                <label>ILWASHTN</label>
+            </value>
+            <value>
+                <fullName>ILWTRLOO</fullName>
+                <default>false</default>
+                <label>ILWTRLOO</label>
+            </value>
+            <value>
+                <fullName>INA Trpt</fullName>
+                <default>false</default>
+                <label>INA Trpt</label>
+            </value>
+            <value>
+                <fullName>INET-1</fullName>
+                <default>false</default>
+                <label>INET-1</label>
+            </value>
+            <value>
+                <fullName>INET-2</fullName>
+                <default>false</default>
+                <label>INET-2</label>
+            </value>
+            <value>
+                <fullName>INET-MGT</fullName>
+                <default>false</default>
+                <label>INET-MGT</label>
+            </value>
+            <value>
+                <fullName>INFM201</fullName>
+                <default>false</default>
+                <label>INFM201</label>
+            </value>
+            <value>
+                <fullName>INFM201X</fullName>
+                <default>false</default>
+                <label>INFM201X</label>
+            </value>
+            <value>
+                <fullName>INFM202</fullName>
+                <default>false</default>
+                <label>INFM202</label>
+            </value>
+            <value>
+                <fullName>INFM202X</fullName>
+                <default>false</default>
+                <label>INFM202X</label>
+            </value>
+            <value>
+                <fullName>INFM203</fullName>
+                <default>false</default>
+                <label>INFM203</label>
+            </value>
+            <value>
+                <fullName>INFM203X</fullName>
+                <default>false</default>
+                <label>INFM203X</label>
+            </value>
+            <value>
+                <fullName>INFM301</fullName>
+                <default>false</default>
+                <label>INFM301</label>
+            </value>
+            <value>
+                <fullName>INFM301X</fullName>
+                <default>false</default>
+                <label>INFM301X</label>
+            </value>
+            <value>
+                <fullName>INFM302</fullName>
+                <default>false</default>
+                <label>INFM302</label>
+            </value>
+            <value>
+                <fullName>INFM302X</fullName>
+                <default>false</default>
+                <label>INFM302X</label>
+            </value>
+            <value>
+                <fullName>INFM303</fullName>
+                <default>false</default>
+                <label>INFM303</label>
+            </value>
+            <value>
+                <fullName>INFM303X</fullName>
+                <default>false</default>
+                <label>INFM303X</label>
+            </value>
+            <value>
+                <fullName>INFM503</fullName>
+                <default>false</default>
+                <label>INFM503</label>
+            </value>
+            <value>
+                <fullName>INFM503X</fullName>
+                <default>false</default>
+                <label>INFM503X</label>
+            </value>
+            <value>
+                <fullName>INFM602</fullName>
+                <default>false</default>
+                <label>INFM602</label>
+            </value>
+            <value>
+                <fullName>INFM602X</fullName>
+                <default>false</default>
+                <label>INFM602X</label>
+            </value>
+            <value>
+                <fullName>INFM603</fullName>
+                <default>false</default>
+                <label>INFM603</label>
+            </value>
+            <value>
+                <fullName>INFM603X</fullName>
+                <default>false</default>
+                <label>INFM603X</label>
+            </value>
+            <value>
+                <fullName>INFRBBQ</fullName>
+                <default>false</default>
+                <label>INFRBBQ</label>
+            </value>
+            <value>
+                <fullName>INFR-KWX</fullName>
+                <default>false</default>
+                <label>INFR-KWX</label>
+            </value>
+            <value>
+                <fullName>INFRSTR</fullName>
+                <default>false</default>
+                <label>INFRSTR</label>
+            </value>
+            <value>
+                <fullName>INFRST-X</fullName>
+                <default>false</default>
+                <label>INFRST-X</label>
+            </value>
+            <value>
+                <fullName>INFR-T1</fullName>
+                <default>false</default>
+                <label>INFR-T1</label>
+            </value>
+            <value>
+                <fullName>INFR-T2</fullName>
+                <default>false</default>
+                <label>INFR-T2</label>
+            </value>
+            <value>
+                <fullName>INFR-T3</fullName>
+                <default>false</default>
+                <label>INFR-T3</label>
+            </value>
+            <value>
+                <fullName>INFR-T4</fullName>
+                <default>false</default>
+                <label>INFR-T4</label>
+            </value>
+            <value>
+                <fullName>INFR-WH</fullName>
+                <default>false</default>
+                <label>INFR-WH</label>
+            </value>
+            <value>
+                <fullName>Inst2MNA</fullName>
+                <default>false</default>
+                <label>Inst2MNA</label>
+            </value>
+            <value>
+                <fullName>INSTAL1</fullName>
+                <default>false</default>
+                <label>INSTAL1</label>
+            </value>
+            <value>
+                <fullName>INSTAL2</fullName>
+                <default>false</default>
+                <label>INSTAL2</label>
+            </value>
+            <value>
+                <fullName>INSTAL3</fullName>
+                <default>false</default>
+                <label>INSTAL3</label>
+            </value>
+            <value>
+                <fullName>INSTAL4</fullName>
+                <default>false</default>
+                <label>INSTAL4</label>
+            </value>
+            <value>
+                <fullName>INSTAL5</fullName>
+                <default>false</default>
+                <label>INSTAL5</label>
+            </value>
+            <value>
+                <fullName>INSTAL6</fullName>
+                <default>false</default>
+                <label>INSTAL6</label>
+            </value>
+            <value>
+                <fullName>INSTAL7</fullName>
+                <default>false</default>
+                <label>INSTAL7</label>
+            </value>
+            <value>
+                <fullName>INSTAL8</fullName>
+                <default>false</default>
+                <label>INSTAL8</label>
+            </value>
+            <value>
+                <fullName>INSTAL9</fullName>
+                <default>false</default>
+                <label>INSTAL9</label>
+            </value>
+            <value>
+                <fullName>Install</fullName>
+                <default>false</default>
+                <label>Install</label>
+            </value>
+            <value>
+                <fullName>INSTCOL1</fullName>
+                <default>false</default>
+                <label>INSTCOL1</label>
+            </value>
+            <value>
+                <fullName>InstCOLO</fullName>
+                <default>false</default>
+                <label>InstCOLO</label>
+            </value>
+            <value>
+                <fullName>InstFibr</fullName>
+                <default>false</default>
+                <label>InstFibr</label>
+            </value>
+            <value>
+                <fullName>InstISUP</fullName>
+                <default>false</default>
+                <label>InstISUP</label>
+            </value>
+            <value>
+                <fullName>INSTLDDS</fullName>
+                <default>false</default>
+                <label>INSTLDDS</label>
+            </value>
+            <value>
+                <fullName>InstMNA</fullName>
+                <default>false</default>
+                <label>InstMNA</label>
+            </value>
+            <value>
+                <fullName>InstOFF</fullName>
+                <default>false</default>
+                <label>InstOFF</label>
+            </value>
+            <value>
+                <fullName>InstPwr</fullName>
+                <default>false</default>
+                <label>InstPwr</label>
+            </value>
+            <value>
+                <fullName>INSTXCN1</fullName>
+                <default>false</default>
+                <label>INSTXCN1</label>
+            </value>
+            <value>
+                <fullName>INT-4</fullName>
+                <default>false</default>
+                <label>INT-4</label>
+            </value>
+            <value>
+                <fullName>INTER-CR</fullName>
+                <default>false</default>
+                <label>INTER-CR</label>
+            </value>
+            <value>
+                <fullName>International</fullName>
+                <default>false</default>
+                <label>International</label>
+            </value>
+            <value>
+                <fullName>INT-MGT</fullName>
+                <default>false</default>
+                <label>INT-MGT</label>
+            </value>
+            <value>
+                <fullName>INTRA-CR</fullName>
+                <default>false</default>
+                <label>INTRA-CR</label>
+            </value>
+            <value>
+                <fullName>INV-ERR1</fullName>
+                <default>false</default>
+                <label>INV-ERR1</label>
+            </value>
+            <value>
+                <fullName>InvERR2</fullName>
+                <default>false</default>
+                <label>InvERR2</label>
+            </value>
+            <value>
+                <fullName>INV-ERR2</fullName>
+                <default>false</default>
+                <label>INV-ERR2</label>
+            </value>
+            <value>
+                <fullName>INV-ERR3</fullName>
+                <default>false</default>
+                <label>INV-ERR3</label>
+            </value>
+            <value>
+                <fullName>INvErr1</fullName>
+                <default>false</default>
+                <label>INvErr1</label>
+            </value>
+            <value>
+                <fullName>IP44ADDR</fullName>
+                <default>false</default>
+                <label>IP44ADDR</label>
+            </value>
+            <value>
+                <fullName>IP6 ADDR</fullName>
+                <default>false</default>
+                <label>IP6 ADDR</label>
+            </value>
+            <value>
+                <fullName>IP ADDR</fullName>
+                <default>false</default>
+                <label>IP ADDR</label>
+            </value>
+            <value>
+                <fullName>IPAddres</fullName>
+                <default>false</default>
+                <label>IPAddres</label>
+            </value>
+            <value>
+                <fullName>IProtect</fullName>
+                <default>false</default>
+                <label>IProtect</label>
+            </value>
+            <value>
+                <fullName>IProtect-HA</fullName>
+                <default>false</default>
+                <label>IProtect-HA</label>
+            </value>
+            <value>
+                <fullName>IP Space</fullName>
+                <default>false</default>
+                <label>IP Space</label>
+            </value>
+            <value>
+                <fullName>IP TRANS</fullName>
+                <default>false</default>
+                <label>IP TRANS</label>
+            </value>
+            <value>
+                <fullName>ISUP-Add</fullName>
+                <default>false</default>
+                <label>ISUP-Add</label>
+            </value>
+            <value>
+                <fullName>ISUPadd1</fullName>
+                <default>false</default>
+                <label>ISUPadd1</label>
+            </value>
+            <value>
+                <fullName>ISUPadd2</fullName>
+                <default>false</default>
+                <label>ISUPadd2</label>
+            </value>
+            <value>
+                <fullName>ISUPadd3</fullName>
+                <default>false</default>
+                <label>ISUPadd3</label>
+            </value>
+            <value>
+                <fullName>ISUPadd4</fullName>
+                <default>false</default>
+                <label>ISUPadd4</label>
+            </value>
+            <value>
+                <fullName>ISUPadd5</fullName>
+                <default>false</default>
+                <label>ISUPadd5</label>
+            </value>
+            <value>
+                <fullName>ISUPadd6</fullName>
+                <default>false</default>
+                <label>ISUPadd6</label>
+            </value>
+            <value>
+                <fullName>ISUPadd7</fullName>
+                <default>false</default>
+                <label>ISUPadd7</label>
+            </value>
+            <value>
+                <fullName>ISUPadd8</fullName>
+                <default>false</default>
+                <label>ISUPadd8</label>
+            </value>
+            <value>
+                <fullName>ISUP DIS</fullName>
+                <default>false</default>
+                <label>ISUP DIS</label>
+            </value>
+            <value>
+                <fullName>ISUPdis1</fullName>
+                <default>false</default>
+                <label>ISUPdis1</label>
+            </value>
+            <value>
+                <fullName>ISUPdis2</fullName>
+                <default>false</default>
+                <label>ISUPdis2</label>
+            </value>
+            <value>
+                <fullName>ISUPdis3</fullName>
+                <default>false</default>
+                <label>ISUPdis3</label>
+            </value>
+            <value>
+                <fullName>Kilowatt(s)</fullName>
+                <default>false</default>
+                <label>Kilowatt(s)</label>
+            </value>
+            <value>
+                <fullName>KSUSF</fullName>
+                <default>false</default>
+                <label>KSUSF</label>
+            </value>
+            <value>
+                <fullName>KYUSF</fullName>
+                <default>false</default>
+                <label>KYUSF</label>
+            </value>
+            <value>
+                <fullName>LOW-SPD</fullName>
+                <default>false</default>
+                <label>LOW-SPD</label>
+            </value>
+            <value>
+                <fullName>LWEP-1</fullName>
+                <default>false</default>
+                <label>LWEP-1</label>
+            </value>
+            <value>
+                <fullName>M13MUX</fullName>
+                <default>false</default>
+                <label>M13MUX</label>
+            </value>
+            <value>
+                <fullName>Materials (POP site &amp; customer prem)</fullName>
+                <default>false</default>
+                <label>Materials (POP site &amp; customer prem)</label>
+            </value>
+            <value>
+                <fullName>MDA-e 8-port 10/25GE SFP+/28</fullName>
+                <default>false</default>
+                <label>MDA-e 8-port 10/25GE SFP+/28</label>
+            </value>
+            <value>
+                <fullName>Mileage</fullName>
+                <default>false</default>
+                <label>Mileage</label>
+            </value>
+            <value>
+                <fullName>MISC-R</fullName>
+                <default>false</default>
+                <label>MISC-R</label>
+            </value>
+            <value>
+                <fullName>MNA Trpt</fullName>
+                <default>false</default>
+                <label>MNA Trpt</label>
+            </value>
+            <value>
+                <fullName>MOCAMN</fullName>
+                <default>false</default>
+                <label>MOCAMN</label>
+            </value>
+            <value>
+                <fullName>MOCOLB</fullName>
+                <default>false</default>
+                <label>MOCOLB</label>
+            </value>
+            <value>
+                <fullName>MOJPLN</fullName>
+                <default>false</default>
+                <label>MOJPLN</label>
+            </value>
+            <value>
+                <fullName>MOSTLS</fullName>
+                <default>false</default>
+                <label>MOSTLS</label>
+            </value>
+            <value>
+                <fullName>MoUSF</fullName>
+                <default>false</default>
+                <label>MoUSF</label>
+            </value>
+            <value>
+                <fullName>MTU</fullName>
+                <default>false</default>
+                <label>MTU</label>
+            </value>
+            <value>
+                <fullName>Mux1</fullName>
+                <default>false</default>
+                <label>Mux1</label>
+            </value>
+            <value>
+                <fullName>Mux2</fullName>
+                <default>false</default>
+                <label>Mux2</label>
+            </value>
+            <value>
+                <fullName>MUXING</fullName>
+                <default>false</default>
+                <label>MUXING</label>
+            </value>
+            <value>
+                <fullName>NEUSF</fullName>
+                <default>false</default>
+                <label>NEUSF</label>
+            </value>
+            <value>
+                <fullName>O&amp;M Fee</fullName>
+                <default>false</default>
+                <label>O&amp;M Fee</label>
+            </value>
+            <value>
+                <fullName>OAM</fullName>
+                <default>false</default>
+                <label>OAM</label>
+            </value>
+            <value>
+                <fullName>OC-12</fullName>
+                <default>false</default>
+                <label>OC-12</label>
+            </value>
+            <value>
+                <fullName>OC-12 Transport</fullName>
+                <default>false</default>
+                <label>OC-12 Transport</label>
+            </value>
+            <value>
+                <fullName>OC-192</fullName>
+                <default>false</default>
+                <label>OC-192</label>
+            </value>
+            <value>
+                <fullName>OC-3 Transport</fullName>
+                <default>false</default>
+                <label>OC-3 Transport</label>
+            </value>
+            <value>
+                <fullName>OC-48</fullName>
+                <default>false</default>
+                <label>OC-48</label>
+            </value>
+            <value>
+                <fullName>OC-48 Transport</fullName>
+                <default>false</default>
+                <label>OC-48 Transport</label>
+            </value>
+            <value>
+                <fullName>OFNT-LPA</fullName>
+                <default>false</default>
+                <label>OFNT-LPA</label>
+            </value>
+            <value>
+                <fullName>OFNT-LPZ</fullName>
+                <default>false</default>
+                <label>OFNT-LPZ</label>
+            </value>
+            <value>
+                <fullName>OPTCODE</fullName>
+                <default>false</default>
+                <label>OPTCODE</label>
+            </value>
+            <value>
+                <fullName>Optical Link</fullName>
+                <default>false</default>
+                <label>Optical Link</label>
+            </value>
+            <value>
+                <fullName>ORDER</fullName>
+                <default>false</default>
+                <label>ORDER</label>
+            </value>
+            <value>
+                <fullName>OUTCRD</fullName>
+                <default>false</default>
+                <label>OUTCRD</label>
+            </value>
+            <value>
+                <fullName>OUTCRD1</fullName>
+                <default>false</default>
+                <label>OUTCRD1</label>
+            </value>
+            <value>
+                <fullName>PAL-INRC</fullName>
+                <default>false</default>
+                <label>PAL-INRC</label>
+            </value>
+            <value>
+                <fullName>PALL-MRC</fullName>
+                <default>false</default>
+                <label>PALL-MRC</label>
+            </value>
+            <value>
+                <fullName>PAL-ONRC</fullName>
+                <default>false</default>
+                <label>PAL-ONRC</label>
+            </value>
+            <value>
+                <fullName>PARTIAL</fullName>
+                <default>false</default>
+                <label>PARTIAL</label>
+            </value>
+            <value>
+                <fullName>PARTIAL2</fullName>
+                <default>false</default>
+                <label>PARTIAL2</label>
+            </value>
+            <value>
+                <fullName>PARTIAL3</fullName>
+                <default>false</default>
+                <label>PARTIAL3</label>
+            </value>
+            <value>
+                <fullName>POP site materials (POP to POP deals only)</fullName>
+                <default>false</default>
+                <label>POP site materials (POP to POP deals only)</label>
+            </value>
+            <value>
+                <fullName>PORT</fullName>
+                <default>false</default>
+                <label>PORT</label>
+            </value>
+            <value>
+                <fullName>PORT100</fullName>
+                <default>false</default>
+                <label>PORT100</label>
+            </value>
+            <value>
+                <fullName>PORT200</fullName>
+                <default>false</default>
+                <label>PORT200</label>
+            </value>
+            <value>
+                <fullName>PPTSU2</fullName>
+                <default>false</default>
+                <label>PPTSU2</label>
+            </value>
+            <value>
+                <fullName>PPTSU3</fullName>
+                <default>false</default>
+                <label>PPTSU3</label>
+            </value>
+            <value>
+                <fullName>PPTSUR</fullName>
+                <default>false</default>
+                <label>PPTSUR</label>
+            </value>
+            <value>
+                <fullName>Project Planning</fullName>
+                <default>false</default>
+                <label>Project Planning</label>
+            </value>
+            <value>
+                <fullName>Pro-Location</fullName>
+                <default>false</default>
+                <label>Pro-Location</label>
+            </value>
+            <value>
+                <fullName>PROMISS</fullName>
+                <default>false</default>
+                <label>PROMISS</label>
+            </value>
+            <value>
+                <fullName>Prorat1</fullName>
+                <default>false</default>
+                <label>Prorat1</label>
+            </value>
+            <value>
+                <fullName>PRORATE2</fullName>
+                <default>false</default>
+                <label>PRORATE2</label>
+            </value>
+            <value>
+                <fullName>PRORATE3</fullName>
+                <default>false</default>
+                <label>PRORATE3</label>
+            </value>
+            <value>
+                <fullName>PRORATED</fullName>
+                <default>false</default>
+                <label>PRORATED</label>
+            </value>
+            <value>
+                <fullName>PROTECT</fullName>
+                <default>false</default>
+                <label>PROTECT</label>
+            </value>
+            <value>
+                <fullName>Prt-Alnk</fullName>
+                <default>false</default>
+                <label>Prt-Alnk</label>
+            </value>
+            <value>
+                <fullName>PTCODIS</fullName>
+                <default>false</default>
+                <label>PTCODIS</label>
+            </value>
+            <value>
+                <fullName>Rack Unit</fullName>
+                <default>false</default>
+                <label>Rack Unit</label>
+            </value>
+            <value>
+                <fullName>RECUR CR</fullName>
+                <default>false</default>
+                <label>RECUR CR</label>
+            </value>
+            <value>
+                <fullName>Reserve</fullName>
+                <default>false</default>
+                <label>Reserve</label>
+            </value>
+            <value>
+                <fullName>RH-AHR10</fullName>
+                <default>false</default>
+                <label>RH-AHR10</label>
+            </value>
+            <value>
+                <fullName>RH-MRBL</fullName>
+                <default>false</default>
+                <label>RH-MRBL</label>
+            </value>
+            <value>
+                <fullName>RH-NPL1</fullName>
+                <default>false</default>
+                <label>RH-NPL1</label>
+            </value>
+            <value>
+                <fullName>RH-NPL2</fullName>
+                <default>false</default>
+                <label>RH-NPL2</label>
+            </value>
+            <value>
+                <fullName>RH-NRC</fullName>
+                <default>false</default>
+                <label>RH-NRC</label>
+            </value>
+            <value>
+                <fullName>RH-OVR1</fullName>
+                <default>false</default>
+                <label>RH-OVR1</label>
+            </value>
+            <value>
+                <fullName>RH-OVR2</fullName>
+                <default>false</default>
+                <label>RH-OVR2</label>
+            </value>
+            <value>
+                <fullName>RH-OVR7</fullName>
+                <default>false</default>
+                <label>RH-OVR7</label>
+            </value>
+            <value>
+                <fullName>RTR-BYDN</fullName>
+                <default>false</default>
+                <label>RTR-BYDN</label>
+            </value>
+            <value>
+                <fullName>SDIA</fullName>
+                <default>false</default>
+                <label>SDIA</label>
+            </value>
+            <value>
+                <fullName>SIA</fullName>
+                <default>false</default>
+                <label>SIA</label>
+            </value>
+            <value>
+                <fullName>SLL-QUAL</fullName>
+                <default>false</default>
+                <label>SLL-QUAL</label>
+            </value>
+            <value>
+                <fullName>Smart Hands Hourly</fullName>
+                <default>false</default>
+                <label>Smart Hands Hourly</label>
+            </value>
+            <value>
+                <fullName>Smart Hands - Hourly</fullName>
+                <default>false</default>
+                <label>Smart Hands - Hourly</label>
+            </value>
+            <value>
+                <fullName>SPEC-CON</fullName>
+                <default>false</default>
+                <label>SPEC-CON</label>
+            </value>
+            <value>
+                <fullName>Square Footage</fullName>
+                <default>false</default>
+                <label>Square Footage</label>
+            </value>
+            <value>
+                <fullName>SS7</fullName>
+                <default>false</default>
+                <label>SS7</label>
+            </value>
+            <value>
+                <fullName>SS7 ISUP-Add</fullName>
+                <default>false</default>
+                <label>SS7 ISUP-Add</label>
+            </value>
+            <value>
+                <fullName>Static IPv4</fullName>
+                <default>false</default>
+                <label>Static IPv4</label>
+            </value>
+            <value>
+                <fullName>Static IPv6</fullName>
+                <default>false</default>
+                <label>Static IPv6</label>
+            </value>
+            <value>
+                <fullName>STP-PORT</fullName>
+                <default>false</default>
+                <label>STP-PORT</label>
+            </value>
+            <value>
+                <fullName>STPptADD</fullName>
+                <default>false</default>
+                <label>STPptADD</label>
+            </value>
+            <value>
+                <fullName>SURVEL</fullName>
+                <default>false</default>
+                <label>SURVEL</label>
+            </value>
+            <value>
+                <fullName>SURVEL2</fullName>
+                <default>false</default>
+                <label>SURVEL2</label>
+            </value>
+            <value>
+                <fullName>T1</fullName>
+                <default>false</default>
+                <label>T1</label>
+            </value>
+            <value>
+                <fullName>TCAP/CLS</fullName>
+                <default>false</default>
+                <label>TCAP/CLS</label>
+            </value>
+            <value>
+                <fullName>TCAP-DIS</fullName>
+                <default>false</default>
+                <label>TCAP-DIS</label>
+            </value>
+            <value>
+                <fullName>TCAP-INS</fullName>
+                <default>false</default>
+                <label>TCAP-INS</label>
+            </value>
+            <value>
+                <fullName>TEMP-BAN</fullName>
+                <default>false</default>
+                <label>TEMP-BAN</label>
+            </value>
+            <value>
+                <fullName>Third Cabinet</fullName>
+                <default>false</default>
+                <label>Third Cabinet</label>
+            </value>
+            <value>
+                <fullName>TNUSF</fullName>
+                <default>false</default>
+                <label>TNUSF</label>
+            </value>
+            <value>
+                <fullName>Toll Free</fullName>
+                <default>false</default>
+                <label>Toll Free</label>
+            </value>
+            <value>
+                <fullName>TRANSPT</fullName>
+                <default>false</default>
+                <label>TRANSPT</label>
+            </value>
+            <value>
+                <fullName>TSP Billing Code</fullName>
+                <default>false</default>
+                <label>TSP Billing Code</label>
+            </value>
+            <value>
+                <fullName>TSP Custom</fullName>
+                <default>false</default>
+                <label>TSP Custom</label>
+            </value>
+            <value>
+                <fullName>TSP-MRC</fullName>
+                <default>false</default>
+                <label>TSP-MRC</label>
+            </value>
+            <value>
+                <fullName>TSP-NRC</fullName>
+                <default>false</default>
+                <label>TSP-NRC</label>
+            </value>
+            <value>
+                <fullName>UP-PRORT</fullName>
+                <default>false</default>
+                <label>UP-PRORT</label>
+            </value>
+            <value>
+                <fullName>UP-PRRT2</fullName>
+                <default>false</default>
+                <label>UP-PRRT2</label>
+            </value>
+            <value>
+                <fullName>UP-PRRT3</fullName>
+                <default>false</default>
+                <label>UP-PRRT3</label>
+            </value>
+            <value>
+                <fullName>USF-CR</fullName>
+                <default>false</default>
+                <label>USF-CR</label>
+            </value>
+            <value>
+                <fullName>vConnect</fullName>
+                <default>false</default>
+                <label>vConnect</label>
+            </value>
+            <value>
+                <fullName>VID-FEED</fullName>
+                <default>false</default>
+                <label>VID-FEED</label>
+            </value>
+            <value>
+                <fullName>VID-PORT</fullName>
+                <default>false</default>
+                <label>VID-PORT</label>
+            </value>
+            <value>
+                <fullName>Voice Trunk</fullName>
+                <default>false</default>
+                <label>Voice Trunk</label>
+            </value>
+            <value>
+                <fullName>vPOP</fullName>
+                <default>false</default>
+                <label>vPOP</label>
+            </value>
+            <value>
+                <fullName>WIUSF</fullName>
+                <default>false</default>
+                <label>WIUSF</label>
+            </value>
+            <value>
+                <fullName>X100MBP</fullName>
+                <default>false</default>
+                <label>X100MBP</label>
+            </value>
+            <value>
+                <fullName>X10G</fullName>
+                <default>false</default>
+                <label>X10G</label>
+            </value>
+            <value>
+                <fullName>X1GIG</fullName>
+                <default>false</default>
+                <label>X1GIG</label>
+            </value>
+            <value>
+                <fullName>X200MBP</fullName>
+                <default>false</default>
+                <label>X200MBP</label>
+            </value>
+            <value>
+                <fullName>X300MBP</fullName>
+                <default>false</default>
+                <label>X300MBP</label>
+            </value>
+            <value>
+                <fullName>X-CON</fullName>
+                <default>false</default>
+                <label>X-CON</label>
+            </value>
+            <value>
+                <fullName>XCON-2</fullName>
+                <default>false</default>
+                <label>XCON-2</label>
+            </value>
+            <value>
+                <fullName>X-CON2</fullName>
+                <default>false</default>
+                <label>X-CON2</label>
+            </value>
+            <value>
+                <fullName>XCONN</fullName>
+                <default>false</default>
+                <label>XCONN</label>
+            </value>
+            <value>
+                <fullName>XDF</fullName>
+                <default>false</default>
+                <label>XDF</label>
+            </value>
+            <value>
+                <fullName>XDS0</fullName>
+                <default>false</default>
+                <label>XDS0</label>
+            </value>
+            <value>
+                <fullName>XDS1</fullName>
+                <default>false</default>
+                <label>XDS1</label>
+            </value>
+            <value>
+                <fullName>XDS3</fullName>
+                <default>false</default>
+                <label>XDS3</label>
+            </value>
+            <value>
+                <fullName>XOCN</fullName>
+                <default>false</default>
+                <label>XOCN</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

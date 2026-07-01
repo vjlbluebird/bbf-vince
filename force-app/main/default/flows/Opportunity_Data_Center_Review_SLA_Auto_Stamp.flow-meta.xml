@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Final_Set_End_DateTime</name>
+        <label>Final - Set End DateTime</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Data_Center_Final_Review_End__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Final_Set_Start_DateTime</name>
+        <label>Final - Set Start DateTime</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Data_Center_Final_Review_Start__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Final_Stamp_End_When_Complete</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Final_Set_Status_to_Not_Started</name>
+        <label>Final - Set Status to Not Started</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Data_Center_Final_Review_Status__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Not Started</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Final_Stamp_Start_When_In_Progress</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Initial_Set_End_DateTime</name>
+        <label>Initial - Set End DateTime</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Data_Center_Initial_Review_End__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Initial_Set_Start_DateTime</name>
+        <label>Initial - Set Start DateTime</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Data_Center_Initial_Review_Start__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Initial_Stamp_End_When_Complete</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Initial_Set_Status_to_Not_Started</name>
+        <label>Initial - Set Status to Not Started</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Data_Center_Initial_Review_Status__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Not Started</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Initial_Stamp_Start_When_In_Progress</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>DC_Review_Determine_Which_SLA_Applies</name>
+        <label>DC Review - Determine Which SLA Applies</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Not a DC Review Stage</defaultConnectorLabel>
+        <rules>
+            <name>Initial_Review_Context</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.StageName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Sales Engineering Review</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Sub_Stage__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Data Center</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Initial_Default_Status_If_Blank</targetReference>
+            </connector>
+            <label>Initial Review Context</label>
+        </rules>
+        <rules>
+            <name>Final_Review_Context</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.StageName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Final Review Sales</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Sub_Stage__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Data Center</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Final_Default_Status_If_Blank</targetReference>
+            </connector>
+            <label>Final Review Context</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Final_Default_Status_If_Blank</name>
+        <label>Final - Default Status If Blank</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Final_Stamp_Start_When_In_Progress</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Final Status Already Set</defaultConnectorLabel>
+        <rules>
+            <name>Set_Final_Status_to_Not_Started</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Final_Review_Status__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Final_Set_Status_to_Not_Started</targetReference>
+            </connector>
+            <label>Set Final Status to Not Started</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Final_Stamp_End_When_Complete</name>
+        <label>Final - Stamp End When Complete</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Do Not Stamp Final End</defaultConnectorLabel>
+        <rules>
+            <name>Complete_Transition_Stamp_End_Final</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Final_Review_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Complete</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record__Prior.Data_Center_Final_Review_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Complete</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Final_Review_End__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Final_Set_End_DateTime</targetReference>
+            </connector>
+            <label>Complete Transition - Stamp End</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Final_Stamp_Start_When_In_Progress</name>
+        <label>Final - Stamp Start When In Progress</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Final_Stamp_End_When_Complete</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Do Not Stamp Final Start</defaultConnectorLabel>
+        <rules>
+            <name>Final_In_Progress_Transition_Stamp_Start</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record__Prior.Data_Center_Initial_Review_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Not Started</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record__Prior.Data_Center_Initial_Review_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In-Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Final_Review_Start__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Final_Set_Start_DateTime</targetReference>
+            </connector>
+            <label>In Progress Transition - Stamp Start</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Initial_Default_Status_If_Blank</name>
+        <label>Initial - Default Status If Blank</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Initial_Stamp_Start_When_In_Progress</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Initial Status Already Set</defaultConnectorLabel>
+        <rules>
+            <name>Set_Initial_Status_to_Not_Started</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Initial_Review_Status__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Initial_Set_Status_to_Not_Started</targetReference>
+            </connector>
+            <label>Set Initial Status to Not Started</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Initial_Stamp_End_When_Complete</name>
+        <label>Initial - Stamp End When Complete</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Do Not Stamp Initial End</defaultConnectorLabel>
+        <rules>
+            <name>Complete_Transition_Stamp_End_Initial</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Initial_Review_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Complete</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record__Prior.Data_Center_Initial_Review_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Complete</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Initial_Review_End__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Initial_Set_End_DateTime</targetReference>
+            </connector>
+            <label>Complete Transition - Stamp End</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Initial_Stamp_Start_When_In_Progress</name>
+        <label>Initial - Stamp Start When In Progress</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Initial_Stamp_End_When_Complete</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Do Not Stamp Initial Start</defaultConnectorLabel>
+        <rules>
+            <name>Initial_In_Progress_Transition_Stamp_Start</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Initial_Review_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>In-Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record__Prior.Data_Center_Initial_Review_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>In-Progress</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Data_Center_Final_Review_Start__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Initial_Set_Start_DateTime</targetReference>
+            </connector>
+            <label>In Progress Transition - Stamp Start</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>Opportunity - Data Center Review SLA Auto-Stamp {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Opportunity - Data Center Review SLA Auto-Stamp</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>DC_Review_Determine_Which_SLA_Applies</targetReference>
+        </connector>
+        <object>Opportunity</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

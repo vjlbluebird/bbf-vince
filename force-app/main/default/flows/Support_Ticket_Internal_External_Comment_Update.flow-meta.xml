@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>InternaORrExternal</name>
+        <label>InternalORrExternal</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Internal</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.IsPublished</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Parent.Case_Record_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Customer Care</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>UpdateSupportTicket</targetReference>
+            </connector>
+            <label>Internal</label>
+        </rules>
+        <rules>
+            <name>External</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.IsPublished</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Parent.Case_Record_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Customer Care</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>UpdateSupportTicket2</targetReference>
+            </connector>
+            <label>External</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>userlastcommentdate</name>
+        <dataType>String</dataType>
+        <expression>{!$User.FirstName} &amp; &quot; &quot; &amp; {!$User.LastName} &amp;
+&quot; | &quot; &amp;
+TEXT(YEAR(DATEVALUE({!$Record.CreatedDate}))) &amp; &quot;-&quot; &amp;
+LPAD(TEXT(MONTH(DATEVALUE({!$Record.CreatedDate}))), 2, &quot;0&quot;) &amp; &quot;-&quot; &amp;
+LPAD(TEXT(DAY(DATEVALUE({!$Record.CreatedDate}))), 2, &quot;0&quot;) &amp; &quot; &quot; &amp;
+LPAD(TEXT(HOUR(TIMEVALUE({!$Record.CreatedDate}))), 2, &quot;0&quot;) &amp; &quot;:&quot; &amp;
+LPAD(TEXT(MINUTE(TIMEVALUE({!$Record.CreatedDate}))), 2, &quot;0&quot;)</expression>
+    </formulas>
+    <interviewLabel>Support Ticket: Internal/External Comment Update {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Support Ticket: Internal/External Comment Update</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>UpdateSupportTicket</name>
+        <label>UpdateSupportTicket</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Last_Internal_Case_Comment__c</field>
+            <value>
+                <elementReference>$Record.CommentBody</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Last_Internal_Comment_User_Date__c</field>
+            <value>
+                <elementReference>userlastcommentdate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.Parent</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>UpdateSupportTicket2</name>
+        <label>UpdateSupportTicket</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Last_External_Case_Comment__c</field>
+            <value>
+                <elementReference>$Record.CommentBody</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Last_External_Comment_User_Date__c</field>
+            <value>
+                <elementReference>userlastcommentdate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.Parent</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>InternaORrExternal</targetReference>
+        </connector>
+        <object>CaseComment</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

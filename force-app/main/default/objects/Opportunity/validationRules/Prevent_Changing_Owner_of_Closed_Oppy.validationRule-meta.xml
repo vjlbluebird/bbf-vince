@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Changing_Owner_of_Closed_Oppy</fullName>
+    <active>true</active>
+    <description>When a user attempts to edit the opportunity,
+Then the system prevents edits to locked fields.</description>
+    <errorConditionFormula>AND(
+  ISPICKVAL(StageName, &quot;Closed Won&quot;),
+  NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+  $Profile.Name &lt;&gt; &quot;System Administrator&quot;,
+  OR(
+    ISCHANGED(OwnerId),
+    ISCHANGED(Opportunity_Type__c)
+  )
+)</errorConditionFormula>
+    <errorMessage>This opportunity is Closed Won. Edits to this field are not allowed.</errorMessage>
+</ValidationRule>

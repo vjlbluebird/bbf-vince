@@ -1,0 +1,40 @@
+<template>
+    <lightning-card title="New Comment" icon-name="standard:answer_public">
+        <div class="slds-p-horizontal_small">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Saving" size="medium"></lightning-spinner>
+            </template>
+
+            <lightning-textarea
+                name="CommentBody"
+                label="limit to 1200 characters"
+                class="cmtText"
+                maxlength="1200"
+                message-when-too-long="Max character limit exceeded."
+                value={newComment}
+                onchange={handleCommentChange}
+                required>
+            </lightning-textarea>
+            <lightning-input
+                type="checkbox"
+                label="Public"
+                name="IsPublished"
+                checked={isPublished}
+                onchange={handlePublishedChange}>
+            </lightning-input>
+            <div class="slds-m-top_medium">
+                <lightning-button
+                    label="Cancel"
+                    onclick={handleCancel}>
+                </lightning-button>
+
+                <lightning-button
+                    label="Save"
+                    variant="brand"
+                    class="slds-m-left_small"
+                    onclick={handleAddComment}>
+                </lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template>

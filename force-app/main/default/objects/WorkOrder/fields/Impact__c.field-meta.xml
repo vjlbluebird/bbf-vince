@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Impact__c</fullName>
+    <label>Impact</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Outage</fullName>
+                <default>false</default>
+                <label>Outage</label>
+            </value>
+            <value>
+                <fullName>Impairment</fullName>
+                <default>false</default>
+                <label>Impairment</label>
+            </value>
+            <value>
+                <fullName>Impairment - Microwave</fullName>
+                <default>false</default>
+                <label>Impairment - Microwave</label>
+            </value>
+            <value>
+                <fullName>Non-Impacting</fullName>
+                <default>false</default>
+                <label>Non-Impacting</label>
+            </value>
+            <value>
+                <fullName>Switch Hits</fullName>
+                <default>false</default>
+                <label>Switch Hits</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

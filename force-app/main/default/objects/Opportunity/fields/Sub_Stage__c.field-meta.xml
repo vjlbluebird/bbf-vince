@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Stage__c</fullName>
+    <label>Sub-Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>StageName</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>OMG Review</fullName>
+                <default>false</default>
+                <label>OMG Review</label>
+            </value>
+            <value>
+                <fullName>Credit Check</fullName>
+                <default>false</default>
+                <label>Credit Check</label>
+            </value>
+            <value>
+                <fullName>Carrier Relations Review</fullName>
+                <default>false</default>
+                <label>Carrier Relations Review</label>
+            </value>
+            <value>
+                <fullName>Data Center</fullName>
+                <default>false</default>
+                <label>Data Center Review</label>
+            </value>
+            <value>
+                <fullName>SL Review</fullName>
+                <default>false</default>
+                <label>SL Review</label>
+            </value>
+            <value>
+                <fullName>In Approval</fullName>
+                <default>false</default>
+                <label>In Approval</label>
+            </value>
+            <value>
+                <fullName>Contract Management</fullName>
+                <default>false</default>
+                <label>Contract Management Review</label>
+            </value>
+            <value>
+                <fullName>SO Sent</fullName>
+                <default>false</default>
+                <label>SO Sent</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Opportunity Review</controllingFieldValue>
+            <controllingFieldValue>Sales Engineering Review</controllingFieldValue>
+            <controllingFieldValue>Final Review Sales</controllingFieldValue>
+            <valueName>Carrier Relations Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Opportunity Review</controllingFieldValue>
+            <controllingFieldValue>Sales Leader Review</controllingFieldValue>
+            <controllingFieldValue>Final Review Sales</controllingFieldValue>
+            <valueName>In Approval</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales Engineering Review</controllingFieldValue>
+            <controllingFieldValue>Final Review Sales</controllingFieldValue>
+            <valueName>Data Center</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sales Leader Review</controllingFieldValue>
+            <valueName>OMG Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Proposed</controllingFieldValue>
+            <valueName>Credit Check</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Final Review Sales</controllingFieldValue>
+            <valueName>SL Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service Order Pending</controllingFieldValue>
+            <valueName>Contract Management</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service Order Pending</controllingFieldValue>
+            <valueName>SO Sent</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

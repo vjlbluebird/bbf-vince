@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Post_Install_Change_Sub_Type__c</fullName>
+    <label>Post-Install Change Sub-Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Post_Install_Change_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ASN Change</fullName>
+                <default>false</default>
+                <label>ASN Change</label>
+            </value>
+            <value>
+                <fullName>BGP Add/Remove/Change</fullName>
+                <default>false</default>
+                <label>BGP Add/Remove/Change</label>
+            </value>
+            <value>
+                <fullName>COG Reduction/Change</fullName>
+                <default>false</default>
+                <label>COG Reduction/Change</label>
+            </value>
+            <value>
+                <fullName>Feature Add (TSP Code, etc.)</fullName>
+                <default>false</default>
+                <label>Feature Add (TSP Code, etc.)</label>
+            </value>
+            <value>
+                <fullName>IP Change</fullName>
+                <default>false</default>
+                <label>IP Change</label>
+            </value>
+            <value>
+                <fullName>Optic Change</fullName>
+                <default>false</default>
+                <label>Optic Change</label>
+            </value>
+            <value>
+                <fullName>Port Add/Remove/Change</fullName>
+                <default>false</default>
+                <label>Port Add/Remove/Change</label>
+            </value>
+            <value>
+                <fullName>Pricing Change</fullName>
+                <default>false</default>
+                <label>Pricing Change</label>
+            </value>
+            <value>
+                <fullName>Rehome</fullName>
+                <default>false</default>
+                <label>Rehome</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>ASN Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>BGP Add/Remove/Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>COG Reduction/Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>Feature Add (TSP Code, etc.)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>IP Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>Optic Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>Port Add/Remove/Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>Pricing Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>Rehome</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Change</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

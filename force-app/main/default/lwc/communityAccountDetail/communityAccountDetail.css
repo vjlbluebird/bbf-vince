@@ -1,0 +1,42 @@
+.c-container {
+    width: 100%;
+}
+
+.subjectHead {
+    font-size: 1.1em;
+}
+
+.subjectHead p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #706e6b;
+}
+
+.accountName {
+    font-weight: bold;
+    font-size: 1.25em;
+}
+
+.detailField {
+    padding: 0.5em 0.25em 2em 0.25em;
+}
+
+.custom-box {
+    min-width: 300px;
+}
+
+.section-heading {
+    padding-top: 10px;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 0.75rem;
+}
+
+.section-note {
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.slds-box {
+    border: none;
+}

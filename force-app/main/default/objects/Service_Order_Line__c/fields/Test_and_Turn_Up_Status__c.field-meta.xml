@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Test_and_Turn_Up_Status__c</fullName>
+    <label>Test and Turn Up Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New</fullName>
+                <default>false</default>
+                <label>New</label>
+            </value>
+            <value>
+                <fullName>Ready for Testing</fullName>
+                <default>false</default>
+                <label>Ready for Testing</label>
+            </value>
+            <value>
+                <fullName>Completed</fullName>
+                <default>false</default>
+                <label>Completed</label>
+            </value>
+            <value>
+                <fullName>Failed</fullName>
+                <default>false</default>
+                <label>Failed</label>
+            </value>
+            <value>
+                <fullName>Completed - Escalation Required</fullName>
+                <default>false</default>
+                <label>Completed - Escalation Required</label>
+            </value>
+            <value>
+                <fullName>CAB Required</fullName>
+                <default>false</default>
+                <label>CAB Required</label>
+            </value>
+            <value>
+                <fullName>CAB Submitted</fullName>
+                <default>false</default>
+                <label>CAB Submitted</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

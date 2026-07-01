@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Update_Quote_Visibility__c</fullName>
+    <formula>OR(
+    ISPICKVAL(Opportunity.Post_Install_Change_Type__c, &quot;Upgrade&quot;),
+    ISPICKVAL(Opportunity.Post_Install_Change_Type__c, &quot;Downgrade&quot;),
+    ISPICKVAL(Opportunity.Post_Install_Change_Type__c, &quot;Upgrade &amp; Renewal&quot;),
+    ISPICKVAL(Opportunity.Post_Install_Change_Type__c, &quot;Downgrade &amp; Renewal&quot;)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Update Quote Visibility</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

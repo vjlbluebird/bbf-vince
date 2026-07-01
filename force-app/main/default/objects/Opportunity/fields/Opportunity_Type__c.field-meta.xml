@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity_Type__c</fullName>
+    <label>Opportunity Type</label>
+    <required>true</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Enterprise New</fullName>
+                <default>false</default>
+                <label>Enterprise New</label>
+            </value>
+            <value>
+                <fullName>Enterprise Post-Install Changes</fullName>
+                <default>false</default>
+                <label>Enterprise Post-Install Changes</label>
+            </value>
+            <value>
+                <fullName>Carrier Sales New</fullName>
+                <default>false</default>
+                <label>Carrier Sales New</label>
+            </value>
+            <value>
+                <fullName>Carrier Sales Post-Install Changes</fullName>
+                <default>false</default>
+                <label>Carrier Sales Post-Install Changes</label>
+            </value>
+            <value>
+                <fullName>Internal Project</fullName>
+                <default>false</default>
+                <label>Internal Project</label>
+            </value>
+            <value>
+                <fullName>Disconnect</fullName>
+                <default>false</default>
+                <label>Disconnect</label>
+            </value>
+            <value>
+                <fullName>Small Cell</fullName>
+                <default>false</default>
+                <label>Small Cell</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

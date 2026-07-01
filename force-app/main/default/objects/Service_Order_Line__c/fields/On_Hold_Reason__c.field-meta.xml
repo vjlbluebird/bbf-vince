@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>On_Hold_Reason__c</fullName>
+    <label>On Hold Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Customer Delay</fullName>
+                <default>false</default>
+                <label>Customer Delay</label>
+            </value>
+            <value>
+                <fullName>Permit Delay</fullName>
+                <default>false</default>
+                <label>Permit Delay</label>
+            </value>
+            <value>
+                <fullName>Carrier Delay</fullName>
+                <default>false</default>
+                <label>Carrier Delay</label>
+            </value>
+            <value>
+                <fullName>Engineering Delay</fullName>
+                <default>false</default>
+                <label>Engineering Delay</label>
+            </value>
+            <value>
+                <fullName>Equipment Delay</fullName>
+                <default>false</default>
+                <label>Equipment Delay</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

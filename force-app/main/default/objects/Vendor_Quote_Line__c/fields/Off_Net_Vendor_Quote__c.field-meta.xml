@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Off_Net_Vendor_Quote__c</fullName>
+    <label>Off Net Vendor Quote</label>
+    <referenceTo>Off_Net_Vendor_Quotes__c</referenceTo>
+    <relationshipLabel>Vendor Quotes Lines</relationshipLabel>
+    <relationshipName>Vendor_Quotes_Lines</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

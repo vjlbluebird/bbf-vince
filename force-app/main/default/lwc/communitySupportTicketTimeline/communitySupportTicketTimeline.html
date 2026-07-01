@@ -1,0 +1,135 @@
+<template>
+    <lightning-card title="Timeline" icon-name="standard:timeslot">
+        <lightning-button
+            slot="actions"
+            label="New Comment"
+            onclick={displayAddComment}>
+        </lightning-button>
+
+        <div class="slds-p-horizontal_small content-wrap">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading timeline" size="medium"></lightning-spinner>
+            </template>
+
+            <template if:true={hasTimelineItems}>
+                <template for:each={timelineItems} for:item="item">
+                    <div key={item.key}>
+                        <template if:true={item.showDivider}>
+                            <hr />
+                        </template>
+
+                        <div class="timeline-row slds-grid">
+                            <div class="timeline-icon slds-p-around_small">
+                                <lightning-icon
+                                    icon-name={item.iconName}
+                                    alternative-text={item.type}
+                                    title={item.type}
+                                    size="small"
+                                    class={item.iconClass}>
+                                </lightning-icon>
+                            </div>
+
+                            <div class="timeline-body slds-p-around_small">
+                                <template if:true={item.isStatus}>
+                                    <div class="timeline-title">{item.textDetail}</div>
+                                    <div class="timeline-date">
+                                        <lightning-formatted-date-time
+                                            value={item.createdDate}
+                                            year="numeric"
+                                            month="short"
+                                            day="2-digit"
+                                            weekday="long"
+                                            hour="2-digit"
+                                            minute="2-digit"
+                                            time-zone-name="short"
+                                            hour12>
+                                        </lightning-formatted-date-time>
+                                    </div>
+                                </template>
+
+                                <template if:false={item.isStatus}>
+                                    <div class="timeline-title">{item.headerText}</div>
+
+                                    <div class="timeline-date">
+                                        <lightning-formatted-date-time
+                                            value={item.createdDate}
+                                            year="numeric"
+                                            month="short"
+                                            day="2-digit"
+                                            weekday="long"
+                                            hour="2-digit"
+                                            minute="2-digit"
+                                            time-zone-name="short"
+                                            hour12>
+                                        </lightning-formatted-date-time>
+                                    </div>
+
+                                    <template if:true={item.showBody}>
+                                        <div class="timeline-detail-box">
+                                            <template if:true={item.htmlDetail}>
+                                                <lightning-formatted-rich-text
+                                                    value={item.htmlDetail}>
+                                                </lightning-formatted-rich-text>
+                                            </template>
+
+                                            <template if:true={item.showTextDetail}>
+                                                <div class="timeline-text-detail">{item.textDetail}</div>
+                                            </template>
+                                        </div>
+                                    </template>
+                                </template>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+            </template>
+
+            <template if:false={isLoading}>
+                <template if:false={hasTimelineItems}>
+                    <div class="slds-p-vertical_medium">No timeline items found.</div>
+                </template>
+            </template>
+
+            <template if:true={errorMessage}>
+                <div class="slds-text-color_error slds-p-vertical_small">
+                    {errorMessage}
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+
+    <template if:true={showCommentModal}>
+        <section
+            role="dialog"
+            tabindex="-1"
+            aria-modal="true"
+            aria-label="New Comment"
+            class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+                <header class="slds-modal__header">
+                    <button
+                        class="slds-button slds-button_icon slds-modal__close"
+                        title="Close"
+                        onclick={hidePopup}>
+                        <lightning-icon
+                            icon-name="utility:close"
+                            alternative-text="Close"
+                            size="small">
+                        </lightning-icon>
+                    </button>
+                    <h2 class="slds-text-heading_medium">New Comment</h2>
+                </header>
+
+                <div class="slds-modal__content slds-p-around_medium">
+                    <c-community-support-ticket-create-comment
+                        record-id={recordId}
+                        onclose={handleCommentClose}
+                        onsuccess={handleCommentSuccess}>
+                    </c-community-support-ticket-create-comment>
+                </div>
+            </div>
+        </section>
+
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+</template>

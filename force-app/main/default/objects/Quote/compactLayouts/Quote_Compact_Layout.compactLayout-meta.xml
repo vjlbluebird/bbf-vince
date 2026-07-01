@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quote_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>QuoteNumber</fields>
+    <fields>ExpirationDate</fields>
+    <fields>Total_Net_MRC__c</fields>
+    <fields>Total_NRC_Net__c</fields>
+    <fields>AccountId</fields>
+    <label>Quote Compact Layout</label>
+</CompactLayout>

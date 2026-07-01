@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_VLAN_Required</fullName>
+    <active>true</active>
+    <description>Customer VLAN is required when VLAN Tag Type is Tagged.</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(VLAN_Tag_Type__c, &quot;Tagged&quot;),
+    ISBLANK(Customer_VLAN_Tag__c)
+)</errorConditionFormula>
+    <errorMessage>Customer VLAN is required when VLAN Tag Type is Tagged.</errorMessage>
+</ValidationRule>

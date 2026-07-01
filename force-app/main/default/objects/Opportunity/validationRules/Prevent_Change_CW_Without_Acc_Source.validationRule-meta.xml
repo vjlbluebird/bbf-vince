@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Change_CW_Without_Acc_Source</fullName>
+    <active>true</active>
+    <description>When the Account Source field on the associated Account is not populated, prevents the stage change.</description>
+    <errorConditionFormula>AND(
+  ISCHANGED(StageName),
+  NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+  ISPICKVAL(StageName, &quot;Closed Won&quot;),
+  ISBLANK( TEXT(Account.AccountSource) )
+)</errorConditionFormula>
+    <errorMessage>The Account Source field must be populated before marking this opportunity as Closed Won.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Zip_Code</fullName>
+    <active>true</active>
+    <description>Please enter a Zip/Postal Code that is exactly 5 digits.</description>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Address__PostalCode__s)),
+    NOT(REGEX(Address__PostalCode__s, &quot;^[0-9]{5}$&quot;))
+)</errorConditionFormula>
+    <errorMessage>Please enter a Zip/Postal Code that is exactly 5 digits.</errorMessage>
+</ValidationRule>

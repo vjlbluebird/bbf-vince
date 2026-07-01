@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bandwidth_Required</fullName>
+    <active>true</active>
+    <description>Bandwidth must be populated when Product Family is Primary, and must be blank when Product Family is not Primary.</description>
+    <errorConditionFormula>OR(
+    AND(
+        ISPICKVAL(Family, &quot;Primary&quot;),
+        ISBLANK(Bandwidth__c)
+    ),
+
+    AND(
+        NOT(ISPICKVAL(Family, &quot;Primary&quot;)),
+        NOT(ISBLANK(Bandwidth__c))
+    )
+)</errorConditionFormula>
+    <errorMessage>Bandwidth must be populated when Product Family is Primary, and must be blank when Product Family is not Primary.</errorMessage>
+</ValidationRule>

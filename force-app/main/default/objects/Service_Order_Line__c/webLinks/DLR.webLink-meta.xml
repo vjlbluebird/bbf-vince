@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DLR</fullName>
+    <availability>online</availability>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <hasMenubar>false</hasMenubar>
+    <hasScrollbars>false</hasScrollbars>
+    <hasToolbar>false</hasToolbar>
+    <height>660</height>
+    <isResizable>true</isResizable>
+    <linkType>url</linkType>
+    <masterLabel>DLR</masterLabel>
+    <openType>newWindow</openType>
+    <position>none</position>
+    <protected>false</protected>
+    <showsLocation>false</showsLocation>
+    <showsStatus>false</showsStatus>
+    <url>/apex/hic_docmerge__Composer?&amp;advancemergefields=true&amp;id={!Service_Order_Line__c.Id}&amp;documentSolutionKey=0b4602ff-c773-4809-958b-1ccb5be95328</url>
+    <width>900</width>
+</WebLink>

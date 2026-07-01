@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ready_for_Conversion__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field displays to the Sales Leader and End Users that a Lead is ready for conversion post qualification.</description>
+    <label>Ready for Conversion</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

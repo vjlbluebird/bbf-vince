@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Cannot_Complete_Reason</fullName>
+    <active>true</active>
+    <description>Please select a Cannot Complete Reason when Status is &quot;Cannot Complete&quot;.</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Status, &quot;Cannot Complete&quot;),
+    ISBLANK(TEXT(Cannot_Complete_Reason__c))
+)</errorConditionFormula>
+    <errorMessage>Please select a Cannot Complete Reason when Status is &quot;Cannot Complete&quot;.</errorMessage>
+</ValidationRule>

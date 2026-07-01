@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Calls_Require_Activity_Disposition</fullName>
+    <active>true</active>
+    <description>When a Call is selected, require Activity Disposition to be selected.</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(TaskSubtype, &quot;Call&quot;),
+    ISPICKVAL(Activity_Disposition__c , &quot;&quot;), 
+    NOT(ISPICKVAL(Status, &quot;Open&quot;))
+)</errorConditionFormula>
+    <errorMessage>Activity Disposition is required for Calls</errorMessage>
+</ValidationRule>

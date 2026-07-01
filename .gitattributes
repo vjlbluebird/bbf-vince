@@ -1,0 +1,46 @@
+# Normalize all text files to LF in the repo AND in the working tree.
+# `eol=lf` overrides core.autocrlf, so Windows no longer rewrites checkouts to
+# CRLF. Salesforce CLI retrieves/writes LF, so retrievals stop showing thousands
+# of phantom "changed" files caused purely by line-ending differences.
+* text=auto eol=lf
+
+# --- Salesforce source & metadata (all text, force LF) ---
+*.cls        text eol=lf
+*.trigger    text eol=lf
+*.apex       text eol=lf
+*.soql       text eol=lf
+*.js         text eol=lf
+*.ts         text eol=lf
+*.mjs        text eol=lf
+*.cmp        text eol=lf
+*.component  text eol=lf
+*.page       text eol=lf
+*.css        text eol=lf
+*.html       text eol=lf
+*.json       text eol=lf
+*.md         text eol=lf
+*.yml        text eol=lf
+*.yaml       text eol=lf
+*.xml        text eol=lf
+*-meta.xml   text eol=lf
+
+# --- Binary static resources & assets (never touch line endings) ---
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.svg    text eol=lf
+*.pdf    binary
+*.zip    binary
+*.gz     binary
+*.jar    binary
+*.woff   binary
+*.woff2  binary
+*.ttf    binary
+*.eot    binary
+*.otf    binary
+*.mp3    binary
+*.mp4    binary
+*.xlsx   binary
+*.resource binary

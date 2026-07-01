@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stephanie_Buchanan_Opportunity_List</fullName>
+    <columns>CORE.USERS.FULL_NAME</columns>
+    <columns>OPPORTUNITY.NAME</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>OPPORTUNITY.STAGE_NAME</columns>
+    <columns>Sub_Stage__c</columns>
+    <columns>MRC_v2__c</columns>
+    <columns>MRR_Growth_v2__c</columns>
+    <columns>NRC_v2__c</columns>
+    <columns>NRC_Net_v2__c</columns>
+    <columns>OPPORTUNITY.AGE_IN_DAYS</columns>
+    <columns>OPPORTUNITY.CLOSE_DATE</columns>
+    <columns>Customer_Executed_Date__c</columns>
+    <columns>OPPORTUNITY.CREATED_DATE</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>OPPORTUNITY.STAGE_NAME</field>
+        <operation>equals</operation>
+        <value>Sales Engineering Review,Final Review Sales,Sales Leader Review,Service Order Pending,Customer Executed,Pre-Qualified,Proposed</value>
+    </filters>
+    <label>Stephanie Buchanan Opportunity List</label>
+</ListView>

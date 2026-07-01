@@ -1,0 +1,1579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Send_Welcome_Email</name>
+        <label>Send Welcome Email</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>Has_Selected_Verify_Report</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>Send_Welcome_Package_Error</targetReference>
+        </faultConnector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailAddresses</name>
+            <value>
+                <elementReference>EmailTo</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>ccRecipientAddressList</name>
+            <value>
+                <elementReference>CC_Emails</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>ccRecipientAddressCollection</name>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <stringValue>CurrentUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <elementReference>Subject</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>Email_message</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>attachmentId</name>
+            <value>
+                <elementReference>selectedFilesList</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>relatedRecordId</name>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Add_Counter_Signed_File</name>
+        <label>Add Counter Signed File</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>fileNames</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>CurrentLinkedFileDisplayName</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>fileIds</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Linked_Content_Version.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_Default_Counter_Signed_Selected</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Add_Declaration_Form</name>
+        <label>Add Declaration Form</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>fileNames</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Declaration_Form.Title</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>fileIds</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Declaration_Form.LatestPublishedVersionId</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>selectedFiles</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Declaration_Form.LatestPublishedVersionId</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Linked_Content_Documents</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Add_Linked_File</name>
+        <label>Add Linked File</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>fileNames</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>CurrentLinkedFileDisplayName</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>fileIds</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Linked_Content_Version.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_Default_Verify_Report_Selected</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Add_uploaded_file_details</name>
+        <label>Add uploaded file details</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>fileNames</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>CurrentUploadedFileDisplayName</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>fileIds</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Uploaded_Content_Version.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>selectedFiles</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Uploaded_Content_Version.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Search_uploads</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Append_Additional_Contact_Email</name>
+        <label>Append Additional Contact Email</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>emailToDefault</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>, </stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>emailToDefault</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Loop_Account_Contact_Relations.Contact.Email</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_Account_Contact_Relations</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Append_Additional_Selected_File</name>
+        <label>Append Additional Selected File</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>selectedFilesList</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>,</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>selectedFilesList</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Loop_Selected_Files</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Selected_Content_Version</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Append_First_Contact_Email</name>
+        <label>Append First Contact Email</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>emailToDefault</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Account_Contact_Relations.Contact.Email</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_Account_Contact_Relations</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Append_First_Selected_File</name>
+        <label>Append First Selected File</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>selectedFilesList</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Selected_Files</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Selected_Content_Version</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Select_Default_Counter_Signed</name>
+        <label>Select Default Counter Signed</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>selectedFiles</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Linked_Content_Version.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>defaultCounterSignedSelected</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_Linked_Content_Documents</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Select_Default_Verify_Report</name>
+        <label>Select Default Verify Report</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>selectedFiles</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Linked_Content_Version.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>defaultVerifyReportSelected</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_Linked_Content_Documents</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Set_Selected_Verify_Report_Name</name>
+        <label>Set Selected Verify Report Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>selectedVerifyReportName</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Get_Selected_Content_Version.Title</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_Selected_Files</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Set_Upload_Found</name>
+        <label>Set Upload Found</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>uploadFound</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Uploaded_Content_Version</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Use_Standard_Welcome_Body</name>
+        <label>Use Standard Welcome Body</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>emailBody</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Welcome_Body_Standard</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Declaration_Form</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Use_Voice_Welcome_Body</name>
+        <label>Use Voice Welcome Body</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>emailBody</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Welcome_Body_Voice</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_Declaration_Form</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_Default_Counter_Signed_Selected</name>
+        <label>Check Default Counter Signed Selected</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Loop_Linked_Content_Documents</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Already Selected</defaultConnectorLabel>
+        <rules>
+            <name>CounterSignedNotSelected</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>defaultCounterSignedSelected</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Select_Default_Counter_Signed</targetReference>
+            </connector>
+            <label>Counter Signed Not Selected</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Default_EmailTo_Blank</name>
+        <label>Check Default EmailTo Blank</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Append_Additional_Contact_Email</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Has Existing Value</defaultConnectorLabel>
+        <rules>
+            <name>EmailToBlank</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>emailToDefault</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Append_First_Contact_Email</targetReference>
+            </connector>
+            <label>EmailTo Blank</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Default_Verify_Report_Selected</name>
+        <label>Check Default Verify Report Selected</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Loop_Linked_Content_Documents</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Already Selected</defaultConnectorLabel>
+        <rules>
+            <name>VerifyReportNotSelected</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>defaultVerifyReportSelected</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Select_Default_Verify_Report</targetReference>
+            </connector>
+            <label>Verify Report Not Selected</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Selected_Files_List_Blank</name>
+        <label>Check Selected Files List Blank</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Append_Additional_Selected_File</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Has Existing Value</defaultConnectorLabel>
+        <rules>
+            <name>SelectedFilesListBlank</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>selectedFilesList</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Append_First_Selected_File</targetReference>
+            </connector>
+            <label>Selected Files List Blank</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Has_Contact_Email</name>
+        <label>Has Contact Email</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Loop_Account_Contact_Relations</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No Email</defaultConnectorLabel>
+        <rules>
+            <name>ContactEmailFound</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Loop_Account_Contact_Relations.Contact.Email</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Check_Default_EmailTo_Blank</targetReference>
+            </connector>
+            <label>Contact Email Found</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Has_Declaration_Form</name>
+        <label>Has Declaration Form</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Get_Linked_Content_Documents</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No Declaration Form</defaultConnectorLabel>
+        <rules>
+            <name>DeclarationFormFound</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Declaration_Form.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Add_Declaration_Form</targetReference>
+            </connector>
+            <label>Declaration Form Found</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Has_Selected_Verify_Report</name>
+        <label>Has Selected Verify Report</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Update_Service_Order_Without_Verify</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No Verify Report Name</defaultConnectorLabel>
+        <rules>
+            <name>VerifyReportNameFound</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>selectedVerifyReportName</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Service_Order_With_Verify</targetReference>
+            </connector>
+            <label>Verify Report Name Found</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Has_Verify_Report_Choice</name>
+        <label>Has Verify Report Choice</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>No_Verify_Report_Found</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No Verify Report</defaultConnectorLabel>
+        <rules>
+            <name>VerifyReportFound</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>defaultVerifyReportSelected</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Welcome_Package_Title</targetReference>
+            </connector>
+            <label>Verify Report Found</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Is_Linked_File_Counter_Signed</name>
+        <label>Is Linked File Counter Signed</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Loop_Linked_Content_Documents</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Other File</defaultConnectorLabel>
+        <rules>
+            <name>CounterSignedFile</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>LinkedFileIsCounterSigned</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Add_Counter_Signed_File</targetReference>
+            </connector>
+            <label>Counter Signed File</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Is_Linked_File_Verify_Report</name>
+        <label>Is Linked File Verify Report</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Is_Linked_File_Counter_Signed</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Not Verify Report</defaultConnectorLabel>
+        <rules>
+            <name>VerifyReportFile</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>LinkedFileIsVerifyReport</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Add_Linked_File</targetReference>
+            </connector>
+            <label>Verify Report File</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Is_Selected_File_Verify_Report</name>
+        <label>Is Selected File Verify Report</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Loop_Selected_Files</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Not Verify Report</defaultConnectorLabel>
+        <rules>
+            <name>SelectedVerifyReportFile</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>selectedVerifyReportName</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectedFileIsVerifyReport</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Selected_Verify_Report_Name</targetReference>
+            </connector>
+            <label>Selected Verify Report File</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Is_Voice_Order</name>
+        <label>Is Voice Order</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Use_Standard_Welcome_Body</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Standard Welcome Body</defaultConnectorLabel>
+        <rules>
+            <name>VoiceOrder</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Latest_Service_Order_Line.Opportunity_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>VOICE</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Use_Voice_Welcome_Body</targetReference>
+            </connector>
+            <label>Voice Order</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>CurrentLinkedFileDisplayName</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!Get_Linked_Content_Version.FileExtension}), {!Get_Linked_Content_Version.Title}, {!Get_Linked_Content_Version.Title} &amp; &quot;.&quot; &amp; {!Get_Linked_Content_Version.FileExtension})</expression>
+    </formulas>
+    <formulas>
+        <name>CurrentUploadedFileDisplayName</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!Get_Uploaded_Content_Version.FileExtension}), {!Get_Uploaded_Content_Version.Title}, {!Get_Uploaded_Content_Version.Title} &amp; &quot;.&quot; &amp; {!Get_Uploaded_Content_Version.FileExtension})</expression>
+    </formulas>
+    <formulas>
+        <name>Datesent</name>
+        <dataType>Date</dataType>
+        <expression>NOW()</expression>
+    </formulas>
+    <formulas>
+        <name>LinkedFileIsCounterSigned</name>
+        <dataType>Boolean</dataType>
+        <expression>CONTAINS({!Get_Linked_Content_Version.Title}, &quot;Counter Signed&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>LinkedFileIsVerifyReport</name>
+        <dataType>Boolean</dataType>
+        <expression>BEGINS({!Get_Linked_Content_Version.Title}, &quot;Verify Report&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>SelectedFileIsVerifyReport</name>
+        <dataType>Boolean</dataType>
+        <expression>BEGINS({!Get_Selected_Content_Version.Title}, &quot;Verify Report&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>Welcome_Subject</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!Get_Latest_Service_Order_Line.Service_Detail__c}), &quot;Welcome - &quot; &amp; {!Get_Service_Order.Account__r.Name}, &quot;Welcome - &quot; &amp; {!Get_Service_Order.Account__r.Name} &amp; &quot; - &quot;&amp; {!Get_Service_Order.Name})</expression>
+    </formulas>
+    <interviewLabel>Service Order: Send Welcome Package {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Service Order: Send Welcome Package</label>
+    <loops>
+        <name>Loop_Account_Contact_Relations</name>
+        <label>Loop Account Contact Relations</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>Get_Account_Contact_Relations</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Has_Contact_Email</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Is_Voice_Order</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <loops>
+        <name>Loop_Linked_Content_Documents</name>
+        <label>Loop Linked Content Documents</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>Get_Linked_Content_Documents</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Get_Linked_Content_Version</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Has_Verify_Report_Choice</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <loops>
+        <name>Loop_Selected_Files</name>
+        <label>Loop Selected Files</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>selectedFiles</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Check_Selected_Files_List_Blank</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Send_Welcome_Email</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <loops>
+        <name>Search_uploads</name>
+        <label>Search uploads</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>File_Upload.contentVersionIds</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Set_Upload_Found</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Send_Welcome_Package_Summary</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <recordLookups>
+        <name>Get_Account_Contact_Relations</name>
+        <label>Get Account Contact Relations</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Loop_Account_Contact_Relations</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AccountId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Service_Order.Account__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>AccountContactRelation</object>
+        <sortField>CreatedDate</sortField>
+        <sortOrder>Asc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Declaration_Form</name>
+        <label>Get Declaration Form</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Has_Declaration_Form</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Title</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Bluebird Fiber Customer (MNA) Declaration Form</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Description</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Main</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>ContentDocument</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Latest_Service_Order_Line</name>
+        <label>Get Latest Service Order Line</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Account_Contact_Relations</targetReference>
+        </connector>
+        <filterLogic>1 AND (2 OR 3 OR 4 OR 5)</filterLogic>
+        <filters>
+            <field>Service_Order__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>New</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>In Progress</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Work Scheduled</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>On Hold</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Service_Order_Line__c</object>
+        <sortField>CreatedDate</sortField>
+        <sortOrder>Desc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Linked_Content_Documents</name>
+        <label>Get Linked Content Documents</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Loop_Linked_Content_Documents</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>LinkedEntityId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>ContentDocumentLink</object>
+        <sortField>SystemModstamp</sortField>
+        <sortOrder>Desc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Linked_Content_Version</name>
+        <label>Get Linked Content Version</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Is_Linked_File_Verify_Report</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>ContentDocumentId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Loop_Linked_Content_Documents.ContentDocumentId</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsLatest</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>ContentVersion</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Selected_Content_Version</name>
+        <label>Get Selected Content Version</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Is_Selected_File_Verify_Report</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Loop_Selected_Files</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>ContentVersion</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Service_Order</name>
+        <label>Get Service Order</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Latest_Service_Order_Line</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Service_Order__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Uploaded_Content_Version</name>
+        <label>Get Uploaded Content Version</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Add_uploaded_file_details</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Search_uploads</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>ContentVersion</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Service_Order_With_Verify</name>
+        <label>Update Service Order With Verify</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Result_Screen</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Verified_Report_Name__c</field>
+            <value>
+                <elementReference>selectedVerifyReportName</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Welcome_Package_Sent_Date__c</field>
+            <value>
+                <elementReference>Datesent</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Service_Order__c</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Service_Order_Without_Verify</name>
+        <label>Update Service Order Without Verify</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Result_Screen</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Welcome_Package_Sent_Date__c</field>
+            <value>
+                <elementReference>Datesent</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Service_Order__c</object>
+    </recordUpdates>
+    <screens>
+        <name>No_Verify_Report_Found</name>
+        <label>Send Welcome Package</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>No_Verify_Report_Error_Text</name>
+            <fieldText>&lt;p&gt;&lt;span style=&quot;color: rgb(255, 0, 0);&quot;&gt;Error: Can not find the verified report.&lt;/span&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <screens>
+        <name>Result_Screen</name>
+        <label>Result Screen</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>result</name>
+            <fieldText>&lt;p&gt;Welcome Package was sent successfully.&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <name>Send_Welcome_Package_Error</name>
+        <label>Send Welcome Package</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>Send_Welcome_Error_Text</name>
+            <fieldText>&lt;p&gt;&lt;span style=&quot;color: rgb(255, 0, 0);&quot;&gt;Error: {!$Flow.FaultMessage}&lt;/span&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <screens>
+        <name>Send_Welcome_Package_Summary</name>
+        <label>Send Welcome Package Summary</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>Loop_Selected_Files</targetReference>
+        </connector>
+        <fields>
+            <name>Email_summary</name>
+            <fieldText>&lt;p&gt;&lt;strong&gt;To:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;{!EmailTo}&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Subject_summary</name>
+            <fieldText>&lt;p&gt;&lt;strong&gt;Subject:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;{!Subject}&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>CC_summary</name>
+            <fieldText>&lt;p&gt;&lt;strong&gt;CC:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;{!CC_Emails}&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Body_summary</name>
+            <fieldText>&lt;p&gt;&lt;strong&gt;Message:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;{!Email_message}&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Attachment_select</name>
+            <extensionName>c:fsc_dualListBox3</extensionName>
+            <fieldType>ComponentInstance</fieldType>
+            <inputParameters>
+                <name>allOptionsStringFormat</name>
+                <value>
+                    <stringValue>twoLists</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>allOptionsStringCollectionLabels</name>
+                <value>
+                    <elementReference>fileNames</elementReference>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>allOptionsStringCollection</name>
+                <value>
+                    <elementReference>fileIds</elementReference>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>selectedOptionsStringList</name>
+                <value>
+                    <elementReference>selectedFiles</elementReference>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>label</name>
+                <value>
+                    <stringValue>Attachments</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>sourceLabel</name>
+                <value>
+                    <stringValue>Available</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>selectedLabel</name>
+                <value>
+                    <stringValue>Selected</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>min</name>
+                <value>
+                    <numberValue>0.0</numberValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>max</name>
+                <value>
+                    <numberValue>100.0</numberValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>size</name>
+                <value>
+                    <numberValue>5.0</numberValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>disableReordering</name>
+                <value>
+                    <booleanValue>true</booleanValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>required</name>
+                <value>
+                    <booleanValue>true</booleanValue>
+                </value>
+            </inputParameters>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <outputParameters>
+                <assignToReference>selectedFiles</assignToReference>
+                <name>selectedOptionsStringList</name>
+            </outputParameters>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <nextOrFinishButtonLabel>Send Email</nextOrFinishButtonLabel>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <screens>
+        <name>Send_Welcome_Package_Title</name>
+        <label>Send Welcome Package</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>Search_uploads</targetReference>
+        </connector>
+        <fields>
+            <name>EmailTo</name>
+            <dataType>String</dataType>
+            <defaultValue>
+                <elementReference>emailToDefault</elementReference>
+            </defaultValue>
+            <fieldText>Emails</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Subject</name>
+            <dataType>String</dataType>
+            <defaultValue>
+                <elementReference>Welcome_Subject</elementReference>
+            </defaultValue>
+            <fieldText>Subject</fieldText>
+            <fieldType>InputField</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>CC_Emails</name>
+            <defaultValue>
+                <stringValue>servicedelivery@bluebirdfiber.com,contract.management@bluebirdfiber.com,{!Get_Service_Order.Opportunity__r.Owner.Email}</stringValue>
+            </defaultValue>
+            <fieldText>CC Emails</fieldText>
+            <fieldType>LargeTextArea</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>false</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>Email_message</name>
+            <defaultValue>
+                <stringValue>{!emailBody}</stringValue>
+            </defaultValue>
+            <fieldText>Email message</fieldText>
+            <fieldType>LargeTextArea</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>File_Upload</name>
+            <extensionName>forceContent:fileUpload</extensionName>
+            <fieldType>ComponentInstance</fieldType>
+            <inputParameters>
+                <name>label</name>
+                <value>
+                    <stringValue>Upload Additional File (Optional)</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>recordId</name>
+                <value>
+                    <elementReference>recordId</elementReference>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>multiple</name>
+                <value>
+                    <booleanValue>true</booleanValue>
+                </value>
+            </inputParameters>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <storeOutputAutomatically>true</storeOutputAutomatically>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Service_Order</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>Welcome_Body_Standard</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>Hello,
+I would like to take a moment to introduce myself. I will be the Project Manager on your recently placed order with Bluebird Fiber. I will act as your main point of contact from this point forward until the turn-up of your service.
+
+Attached is a copy of the countersigned service order.
+
+My team is currently working to establish an FOC date for your order, and I will notify you of that date once it is established. The FOC date is the estimated date on which we plan to hand over service to you. Your order will progress through (7) stages, which I have detailed below. In the meantime, if you have any questions or concerns, please do not hesitate to contact me. I look forward to working with you.
+
+Order Stages
+
+Stage 1: Order Acknowledgement (this email)
+Acknowledges Bluebird’s receipt of your order and provides your Project Manager’s name and contact information. Please contact your Project Manager for all your questions and needs regarding turning up your service from this point forward.
+
+Stage 2: FOC Date Confirmation
+Confirms the date that Bluebird has estimated to deliver service to you.
+
+Stage 3: Order Progress Update
+Provides weekly order progress reports to update you on the status of your order. This will continue until we have turned the service over to you by sending you an Activation Notice.
+
+Stage 4: Outside Plant Construction (OSP / OffNet)
+During this stage, our OSP team and/or 3rd Party Vendor will start construction for any fiber builds that may be necessary.
+
+Stage 5: Installation
+During this stage, our Operations team will install any necessary equipment onsite for your service.
+
+Stage 6: Provisioning
+After installation is complete, our Engineering team will finish any necessary provisioning tasks in preparation for declaring the service is ready to turn over to the customer.
+
+Stage 7: Activation Notice
+Notification that your service is complete, and Bluebird is ready to handover to you. It will also contain the begin billing date for your service.
+
+Thanks,
+{!$User.FirstName} {!$User.LastName} | Service Delivery
+Bluebird Fiber | 9201 Ward Parkway, Ste. 300, Kansas City, MO 64114
+{!$User.Phone} | {!$User.Email}</text>
+    </textTemplates>
+    <textTemplates>
+        <name>Welcome_Body_Voice</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>Hello,
+I would like to take a moment to introduce myself. I will be the Project Manager on your recently placed order with Bluebird Fiber. I will act as your main point of contact from this point forward until the turn-up of your service.
+
+Attached is a copy of the countersigned service order.
+
+My team is currently working to establish an FOC date for your order, and I will notify you of that date once it is established. The FOC date is the estimated date on which we plan to hand over service to you. Your order will progress through (10) stages, which I have detailed below. In the meantime, if you have any questions or concerns, please do not hesitate to contact me. I look forward to working with you.
+
+Order Stages
+
+Stage 1: Order Acknowledgement (this email)
+Acknowledges Bluebird’s receipt of your order and provides your Project Manager’s name and contact information. Please contact your assigned Project Manager for all of your questions and needs regarding turning up your service from this point forward.
+
+Stage 2: FOC Date Confirmation (only if not porting numbers)
+Confirms the date that Bluebird has estimated to deliver service to you.
+
+Stage 3: Order Progress Update
+Provides weekly order progress reports to update you on the status of your order. This will continue until we have turned the service over to you by sending you an Activation Notice.
+
+Stage 4: Installation
+During this stage, our Operations team will install any necessary equipment onsite for your service.
+
+Stage 5: Provisioning
+After installation is complete, our Engineering team will finish any necessary provisioning tasks in preparation for declaring the service is ready to turn over to the customer.
+
+Stage 6: E911 Verification (if porting numbers, this will happen after Stage 9)
+Customers will receive an email notification with a link to click on. This is for purposes of verifying E911 registration to your site.
+
+Stage 7: Testing
+In this stage, we will test that we are able to make a successful call with the new equipment that we have installed, and with your existing equipment. You will be given a test number that we will use to complete this testing. Your Bluebird voice specialist will work with you on the steps needed to complete your testing.
+
+Stage 8: Porting Submittal (if applicable)
+We will submit the application to have your numbers ported from your existing carrier over to Bluebird Fiber.
+
+Stage 9: Porting FOC (if applicable)
+This will be the date that your existing numbers will be ported. All porting happens M-F at 10:30AM CST, excluding holidays. If you have an outside vendor that manages your phone systems that will need to be onsite, you will need to schedule them to be onsite this day as you deem necessary.
+
+Stage 10: Activation Notice
+Notification that your service is complete, and Bluebird is ready to hand over to you. It will also contain the begin billing date for your service.
+
+Thanks,
+{!$User.FirstName} {!$User.LastName} | Service Delivery
+Bluebird Fiber | 9201 Ward Parkway, Ste. 300, Kansas City, MO 64114
+{!$User.Phone} | {!$User.Email}</text>
+    </textTemplates>
+    <variables>
+        <name>defaultCounterSignedSelected</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <booleanValue>false</booleanValue>
+        </value>
+    </variables>
+    <variables>
+        <name>defaultVerifyReportSelected</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <booleanValue>false</booleanValue>
+        </value>
+    </variables>
+    <variables>
+        <name>emailBody</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>emailToDefault</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>fileIds</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>fileNames</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>recordId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>selectedFiles</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>selectedFilesList</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>selectedVerifyReportName</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>uploadFound</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

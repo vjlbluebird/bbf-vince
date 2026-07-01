@@ -1,0 +1,74 @@
+<template>
+    <div>
+        <article class="slds-card representativeCard">
+            <div class="slds-card__body slds-card__body_inner representativeCardContents">
+                <template if:true={isLoading}>
+                    <div class="spinnerContainer">
+                        <lightning-spinner
+                            alternative-text="Loading"
+                            size="large"
+                            variant="brand">
+                        </lightning-spinner>
+                    </div>
+                </template>
+
+                <template if:true={hasSalesReps}>
+                    <template if:true={isSingleRep}>
+                        <h2 class="title">Your Account Representative</h2>
+                    </template>
+
+                    <template if:true={hasMultipleReps}>
+                        <h2 class="title">Your Account Team</h2>
+                    </template>
+
+                    <template for:each={salesReps} for:item="rep">
+                        <div key={rep.key} class="slds-grid slds-gutters repRow">
+                            <div class="slds-col slds-align_absolute-center profilePhotoBox">
+                                <img src={rep.displayPhotoUrl} class="profilePhoto" alt={rep.Name} />
+                            </div>
+
+                            <div class="slds-col profileInfoBox">
+                                <span>
+                                    <b>{rep.Name}</b>
+
+                                    <template if:true={rep.hasTitle}>
+                                        <br />
+                                        {rep.Title}
+                                    </template>
+
+                                    <template if:true={rep.hasPhone}>
+                                        <br />
+                                        <a class="contactLink" href={rep.phoneHref}>{rep.Phone}</a>
+                                    </template>
+
+                                    <template if:true={rep.hasEmail}>
+                                        <br />
+                                        <a class="contactLink" href={rep.emailHref}>{rep.Email}</a>
+                                    </template>
+                                </span>
+                            </div>
+                        </div>
+                    </template>
+                </template>
+
+                <template if:false={hasSalesReps}>
+                    <h2 class="title">Contact Information</h2>
+
+                    <div class="slds-grid slds-gutters repRow">
+                        <div class="slds-col slds-align_absolute-center profilePhotoBox">
+                            <img src={bbSmallLogo} class="profilePhoto" alt="Bluebird" />
+                        </div>
+
+                        <div class="slds-col fallbackInfoBox">
+                            <span>
+                                <b>Bluebird</b>
+                                <br />
+                                <a class="contactLink" href="tel:8447334700">(844) 733-4700</a>
+                            </span>
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </article>
+    </div>
+</template>

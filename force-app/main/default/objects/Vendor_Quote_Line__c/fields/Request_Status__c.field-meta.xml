@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Request_Status__c</fullName>
+    <label>Request Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New (default)</fullName>
+                <default>true</default>
+                <label>New (default)</label>
+            </value>
+            <value>
+                <fullName>Vendor NO BID</fullName>
+                <default>false</default>
+                <label>Vendor NO BID</label>
+            </value>
+            <value>
+                <fullName>Request Vendor Quote</fullName>
+                <default>false</default>
+                <label>Request Vendor Quote</label>
+            </value>
+            <value>
+                <fullName>Vendor Quote Returned</fullName>
+                <default>false</default>
+                <label>Vendor Quote Returned</label>
+            </value>
+            <value>
+                <fullName>Complete</fullName>
+                <default>false</default>
+                <label>Complete</label>
+            </value>
+            <value>
+                <fullName>Lost</fullName>
+                <default>false</default>
+                <label>Lost</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

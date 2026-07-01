@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Carrier Sales Sales Process D</fullName>
+    <description>Opportunity Record Types: Carrier Sales Complex</description>
+    <isActive>true</isActive>
+    <values>
+        <fullName>Closed Lost</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Closed Won</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Counter Signature</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Customer Executed</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Final Review Sales</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Proposed</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Qualified</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Sales Engineering Review</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Sales Leader Review</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Service Order Pending</fullName>
+        <default>false</default>
+    </values>
+</BusinessProcess>

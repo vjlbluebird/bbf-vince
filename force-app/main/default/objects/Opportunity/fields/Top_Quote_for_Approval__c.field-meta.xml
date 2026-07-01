@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Top_Quote_for_Approval__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Background field used for the approval process, this signifies the top quote used to determine how many approval levels will be needed.</description>
+    <label>Top Quote for Approval</label>
+    <referenceTo>Quote</referenceTo>
+    <relationshipLabel>Opportunities</relationshipLabel>
+    <relationshipName>Opportunities</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

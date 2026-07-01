@@ -1,0 +1,43 @@
+<template>
+    <lightning-card>
+        <div class="slds-p-around_medium">
+            <div class="header-section">
+                <div class="title-text">Support Tickets</div>
+
+                <div class="filter-section">
+                    <div class="count-text">
+                        Displaying {caseCount} Support Tickets from the Last 365 Days
+                    </div>
+
+                    <lightning-combobox
+                        name="statusFilter"
+                        label="Open or Closed Tickets"
+                        value={selectedStatus}
+                        options={statusOptions}
+                        onchange={handleStatusChange}>
+                    </lightning-combobox>
+                </div>
+            </div>
+
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+            </template>
+
+            <lightning-datatable
+                key-field="Id"
+                data={caseList}
+                columns={columns}
+                hide-checkbox-column
+                sorted-by={sortBy}
+                sorted-direction={sortDirection}
+                onsort={handleSort}>
+            </lightning-datatable>
+
+            <template if:true={showNoRecordsMessage}>
+                <div class="no-records-message">
+                    No Support Tickets Were Found
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

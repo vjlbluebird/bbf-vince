@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HQ_Address_Is_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+ISBLANK(City),
+ISBLANK(Street),
+ISBLANK(TEXT(StateCode)),
+ISBLANK(PostalCode)
+)</errorConditionFormula>
+    <errorMessage>HQ Address must be populated.</errorMessage>
+</ValidationRule>

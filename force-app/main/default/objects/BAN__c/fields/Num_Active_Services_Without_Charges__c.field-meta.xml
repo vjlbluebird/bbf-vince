@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Num_Active_Services_Without_Charges__c</fullName>
+    <label># Active Services Without Recurring Chgs</label>
+    <summaryFilterItems>
+        <field>Service__c.Status__c</field>
+        <operation>equals</operation>
+        <value>Active Without Charges</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Service__c.Billing_Account_Number__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

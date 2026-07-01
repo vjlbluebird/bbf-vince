@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Existing_MRC_COGS__c</fullName>
+    <label>Existing MRC COGS</label>
+    <summarizedField>QuoteLineItem.Existing_MRC_COGS__c</summarizedField>
+    <summaryFilterItems>
+        <field>QuoteLineItem.Exclude__c</field>
+        <operation>equals</operation>
+        <value>False</value>
+    </summaryFilterItems>
+    <summaryForeignKey>QuoteLineItem.QuoteId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

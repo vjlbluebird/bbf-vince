@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Shows the opportunity team members responsibilities on the notification that being send when a user being assigned to an opportunity</description>
+    <label>Opportunity Team Role Responsibility</label>
+    <pluralLabel>Opportunity Team Role Responsibilities</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

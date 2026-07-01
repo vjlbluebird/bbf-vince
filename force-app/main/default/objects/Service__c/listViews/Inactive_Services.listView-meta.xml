@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inactive_Services</fullName>
+    <columns>NAME</columns>
+    <columns>Service_Order_Line__c</columns>
+    <columns>Status__c</columns>
+    <columns>Circuit_Code__c</columns>
+    <columns>Service_Access_Build__c</columns>
+    <columns>Active_Date__c</columns>
+    <columns>Contract_Term__c</columns>
+    <columns>Contract_Effective_Date__c</columns>
+    <columns>Contract_Expiration_Date__c</columns>
+    <columns>Disconnect_Date__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Inactive</value>
+    </filters>
+    <label>Inactive Services</label>
+</ListView>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Sales_Market</fullName>
+    <active>true</active>
+    <description>Sales Market is required prior to Customer Executed stage</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(StageName, &quot;Customer Executed&quot;),
+    NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+    ISBLANK(TEXT(Sales_Market__c)),
+    OR(
+        ISPICKVAL(Opportunity_Type__c , &quot;Enterprise New&quot;),
+        ISPICKVAL(Opportunity_Type__c, &quot;Enterprise Post-Install Changes&quot;)
+    )
+)</errorConditionFormula>
+    <errorDisplayField>AccountId</errorDisplayField>
+    <errorMessage>Sales Market is required to move Enterprise opportunities to Customer Executed.</errorMessage>
+</ValidationRule>

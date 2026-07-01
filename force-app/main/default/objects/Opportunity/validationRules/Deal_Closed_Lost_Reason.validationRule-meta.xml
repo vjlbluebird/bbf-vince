@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deal_Closed_Lost_Reason</fullName>
+    <active>true</active>
+    <description>When the Loss Reason and Loss Details/Notes fields are not populated, prevents the stage change.</description>
+    <errorConditionFormula>AND(ISCHANGED(StageName), ISPICKVAL(StageName , &quot;Closed Lost&quot;), ISBLANK( TEXT( Loss_Reason__c )) )</errorConditionFormula>
+    <errorDisplayField>Loss_Reason__c</errorDisplayField>
+    <errorMessage>Please provide the Loss Reason as well as the Loss Details/Notes before marking this opportunity as Closed Lost.</errorMessage>
+</ValidationRule>

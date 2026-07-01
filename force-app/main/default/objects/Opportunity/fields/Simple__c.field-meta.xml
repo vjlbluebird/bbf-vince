@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Simple__c</fullName>
+    <description>Converts Opportunity to a Simple Record Type when Stage is advanced to SE Review. 
+
+Occurs when the Opportunity has an On Net or Near-Net Service Access Build, and the Number of Services is 10 or less, and no Service Details have a Bandwidth greater than 10 GB, and the Service Type does not include COLO, MSP, NTWK, NTWK Non-LAG, RING, ROADM, SIA, Smart Hands, Voice, Wavelength, XConnect, and the Add-On Service Type does not include Cloud Connect.</description>
+    <formula>AND(
+    Complex__c = False,
+    Number_of_Services__c &lt;= 10,
+    Exceeds_Bandwidth_Threshold__c = 0,
+
+    OR(
+        INCLUDES(Service_Access_Build__c, &quot;On-Net&quot;),
+        INCLUDES(Service_Access_Build__c, &quot;Near-Net&quot;)
+    ),
+
+    NOT(INCLUDES(Service_Access_Build__c, &quot;Standard&quot;)),
+    NOT(INCLUDES(Service_Access_Build__c, &quot;Off-Net&quot;)),
+    NOT(INCLUDES(Service_Access_Build__c, &quot;Data Center&quot;)),
+    NOT(INCLUDES(Service_Access_Build__c, &quot;VOICE&quot;)),
+
+    AND(
+        NOT(INCLUDES(Service_Type__c, &quot;COLO&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;MSP&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;NTWK&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;NTWK Non-LAG&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;RING&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;ROADM&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;SIA&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;Smart Hands&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;Voice&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;Wavelength&quot;)),
+        NOT(INCLUDES(Service_Type__c, &quot;XConnect&quot;))
+    ),
+
+    NOT(INCLUDES(Add_On_Service_Type__c, &quot;Cloud Connect&quot;))
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Converts Opportunity to a Simple Record Type when Stage is advanced to SE Review. 
+
+Occurs when the Opportunity has an On Net or Near-Net Service Access Build, and the Number of Services is 10 or less, and no Service Details have a Bandwidth greater than 10 GB, and the Service Type does not include COLO, MSP, NTWK, NTWK Non-LAG, RING, ROADM, SIA, Smart Hands, Voice, Wavelength, XConnect, and the Add-On Service Type does not include Cloud Connect.</inlineHelpText>
+    <label>Simple</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contracted_All_In_Max_Kw_next_month__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISBLANK(Contracted_kW__c), 0,
+IF(MONTH(TODAY()) = 11, DAY(DATE(YEAR(TODAY())+1,1,1)-1) * 24 * Contracted_kW__c,
+IF(MONTH(TODAY()) = 12, DAY(DATE(YEAR(TODAY())+1,2,1)-1) * 24 * Contracted_kW__c,
+DAY(DATE(YEAR(TODAY()),MONTH(TODAY())+2,1)-1) * 24 * Contracted_kW__c)))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Contracted All-In Max Kw next month</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

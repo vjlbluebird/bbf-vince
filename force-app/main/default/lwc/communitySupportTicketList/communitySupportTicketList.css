@@ -1,0 +1,29 @@
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.title-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.filter-section {
+    min-width: 260px;
+}
+
+.count-text {
+    margin-bottom: 0.5rem;
+    text-align: right;
+}
+
+.no-records-message {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-top: 1rem;
+}

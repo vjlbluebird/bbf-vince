@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unread_Email__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Checkbox that is automatically checked when the ticket has an email/update that has not been read/responded to.</description>
+    <label>Unread Email</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

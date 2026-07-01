@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Data_Center_Initial_Review</fullName>
+    <active>true</active>
+    <description>Prevents Opportunity stage advancement when the opportunity involves Data Center service and the Data Center Initial Review has not been completed. Applies once the stage moves beyond Pre-Qualified, Qualified, or SE Review.</description>
+    <errorConditionFormula>AND(
+    ISCHANGED(StageName),
+    NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+    INCLUDES(Service_Access_Build__c, &quot;Data Center&quot;),
+
+    NOT(
+        OR(
+            ISPICKVAL(StageName, &quot;Pre-Qualified&quot;),
+            ISPICKVAL(StageName, &quot;Qualified&quot;),
+            ISPICKVAL(StageName, &quot;Sales Engineering Review&quot;)
+        )
+    ),
+
+    NOT(
+        ISPICKVAL(Data_Center_Initial_Review_Status__c , &quot;Complete&quot;)
+    )
+)</errorConditionFormula>
+    <errorDisplayField>StageName</errorDisplayField>
+    <errorMessage>Data Center Initial Review must be completed prior to Advancing Stage</errorMessage>
+</ValidationRule>

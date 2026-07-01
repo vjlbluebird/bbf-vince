@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Care</fullName>
+    <active>true</active>
+    <businessProcess>Customer Care</businessProcess>
+    <compactLayoutAssignment>Support_Ticket_Compact_Layout</compactLayoutAssignment>
+    <label>Customer Care</label>
+    <picklistValues>
+        <picklist>Auto_Close_After_Hours__c</picklist>
+        <values>
+            <fullName>24</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>36</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>48</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>72</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>84</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Category_Code__c</picklist>
+        <values>
+            <fullName>Data Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outside Plant%C2%A0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trouble Ticket</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Origin</picklist>
+        <values>
+            <fullName>Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Email%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Internal Email%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Phone%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Within Salesforce%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pending_Reason__c</picklist>
+        <values>
+            <fullName>Customer Info</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>De-escalation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dispatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Customer Follow up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Engineering Response</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Monitoring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Ticket Closure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Vendor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason</picklist>
+        <values>
+            <fullName>Complex functionality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instructions not clear</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User didn%27t attend training</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Resolution__c</picklist>
+        <values>
+            <fullName>Change Order Created</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Portal Added</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Document Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal Handoff</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound call completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payment Processed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Question Answered</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Request Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tracker Created</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transferred Call</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Root_Cause__c</picklist>
+        <values>
+            <fullName>Accounts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accounts Receivable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Data Input Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OSP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Provisioning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Delivery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transferred Call</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subtype__c</picklist>
+        <values>
+            <fullName>Accept Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accounts Payable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Billing Address Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cancellation Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Construction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contact Changes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contact Updates</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contractor Questions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Check In Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Payment Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Welcome Phone Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disable Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Document Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email Notification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equipment Retrieval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FUSF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow up with Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Functionality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Invoice Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low Hanging Fiber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Misapplied Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moving Service Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Portal Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non Customer Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Password Reset</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Potential Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proactive Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property Damage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Assumption</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Change Questions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>State Tax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>System Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tax Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transferred Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>USAC Tax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upgrade Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ticket_Escalated_Group__c</picklist>
+        <values>
+            <fullName>Customer Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Management</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ticket_Owned_Team__c</picklist>
+        <values>
+            <fullName>CRM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Core</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Field Engineering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP Engineering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP NOC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC I</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC II</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC III</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Service %2F Contract Team</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Engineer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Engineering</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Account</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accounts Receivable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Education</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Missouri</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OSP%2FConstruction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transfer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

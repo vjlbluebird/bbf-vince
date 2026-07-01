@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subtype__c</fullName>
+    <label>Subtype</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Type</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Accept Payment</fullName>
+                <default>false</default>
+                <label>Accept Payment</label>
+            </value>
+            <value>
+                <fullName>Accounts Payable</fullName>
+                <default>false</default>
+                <label>Accounts Payable</label>
+            </value>
+            <value>
+                <fullName>Billing Address Update</fullName>
+                <default>false</default>
+                <label>Billing Address Update</label>
+            </value>
+            <value>
+                <fullName>Cancellation Question</fullName>
+                <default>false</default>
+                <label>Cancellation Question</label>
+            </value>
+            <value>
+                <fullName>Construction</fullName>
+                <default>false</default>
+                <label>Construction</label>
+            </value>
+            <value>
+                <fullName>Contact Changes</fullName>
+                <default>false</default>
+                <label>Contact Changes</label>
+            </value>
+            <value>
+                <fullName>Contact Updates</fullName>
+                <default>false</default>
+                <label>Contact Updates</label>
+            </value>
+            <value>
+                <fullName>Contractor Questions</fullName>
+                <default>false</default>
+                <label>Contractor Questions</label>
+            </value>
+            <value>
+                <fullName>Credit Request</fullName>
+                <default>false</default>
+                <label>Credit Request</label>
+            </value>
+            <value>
+                <fullName>Customer Check In Call</fullName>
+                <default>false</default>
+                <label>Customer Check In Call</label>
+            </value>
+            <value>
+                <fullName>Customer Payment Question</fullName>
+                <default>false</default>
+                <label>Customer Payment Question</label>
+            </value>
+            <value>
+                <fullName>Customer Welcome Phone Call</fullName>
+                <default>false</default>
+                <label>Customer Welcome Phone Call</label>
+            </value>
+            <value>
+                <fullName>Disable Portal</fullName>
+                <default>false</default>
+                <label>Disable Portal</label>
+            </value>
+            <value>
+                <fullName>Document Request</fullName>
+                <default>false</default>
+                <label>Document Request</label>
+            </value>
+            <value>
+                <fullName>Email Notification</fullName>
+                <default>false</default>
+                <label>Email Notification</label>
+            </value>
+            <value>
+                <fullName>Equipment Retrieval</fullName>
+                <default>false</default>
+                <label>Equipment Retrieval</label>
+            </value>
+            <value>
+                <fullName>Follow up with Customer</fullName>
+                <default>false</default>
+                <label>Follow up with Customer</label>
+            </value>
+            <value>
+                <fullName>Functionality</fullName>
+                <default>false</default>
+                <label>Functionality</label>
+            </value>
+            <value>
+                <fullName>FUSF</fullName>
+                <default>false</default>
+                <label>FUSF</label>
+            </value>
+            <value>
+                <fullName>General Question</fullName>
+                <default>false</default>
+                <label>General Question</label>
+            </value>
+            <value>
+                <fullName>HR</fullName>
+                <default>false</default>
+                <label>HR</label>
+            </value>
+            <value>
+                <fullName>Interface Shutdown</fullName>
+                <default>false</default>
+                <label>Interface Shutdown</label>
+            </value>
+            <value>
+                <fullName>Invoice Question</fullName>
+                <default>false</default>
+                <label>Invoice Question</label>
+            </value>
+            <value>
+                <fullName>Low Hanging Fiber</fullName>
+                <default>false</default>
+                <label>Low Hanging Fiber</label>
+            </value>
+            <value>
+                <fullName>Misapplied Payment</fullName>
+                <default>false</default>
+                <label>Misapplied Payment</label>
+            </value>
+            <value>
+                <fullName>Moving Service Request</fullName>
+                <default>false</default>
+                <label>Moving Service Request</label>
+            </value>
+            <value>
+                <fullName>New Portal Request</fullName>
+                <default>false</default>
+                <label>New Portal Request</label>
+            </value>
+            <value>
+                <fullName>NOC</fullName>
+                <default>false</default>
+                <label>NOC</label>
+            </value>
+            <value>
+                <fullName>Non Customer Request</fullName>
+                <default>false</default>
+                <label>Non Customer Request</label>
+            </value>
+            <value>
+                <fullName>Password Reset</fullName>
+                <default>false</default>
+                <label>Password Reset</label>
+            </value>
+            <value>
+                <fullName>Potential Contractor</fullName>
+                <default>false</default>
+                <label>Potential Contractor</label>
+            </value>
+            <value>
+                <fullName>Proactive Email</fullName>
+                <default>false</default>
+                <label>Proactive Email</label>
+            </value>
+            <value>
+                <fullName>Property Damage</fullName>
+                <default>false</default>
+                <label>Property Damage</label>
+            </value>
+            <value>
+                <fullName>Service Assumption</fullName>
+                <default>false</default>
+                <label>Service Assumption</label>
+            </value>
+            <value>
+                <fullName>Service Change Questions</fullName>
+                <default>false</default>
+                <label>Service Change Questions</label>
+            </value>
+            <value>
+                <fullName>State Tax</fullName>
+                <default>false</default>
+                <label>State Tax</label>
+            </value>
+            <value>
+                <fullName>System Error</fullName>
+                <default>false</default>
+                <label>System Error</label>
+            </value>
+            <value>
+                <fullName>Tax Question</fullName>
+                <default>false</default>
+                <label>Tax Question</label>
+            </value>
+            <value>
+                <fullName>Transferred Call</fullName>
+                <default>false</default>
+                <label>Transferred Call</label>
+            </value>
+            <value>
+                <fullName>Upgrade Request</fullName>
+                <default>false</default>
+                <label>Upgrade Request</label>
+            </value>
+            <value>
+                <fullName>USAC Tax</fullName>
+                <default>false</default>
+                <label>USAC Tax</label>
+            </value>
+            <value>
+                <fullName>Utility Review</fullName>
+                <default>false</default>
+                <label>Utility Review</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Soft Disconnect</controllingFieldValue>
+            <valueName>Interface Shutdown</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transfer</controllingFieldValue>
+            <valueName>HR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transfer</controllingFieldValue>
+            <valueName>NOC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <valueName>Email Notification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <controllingFieldValue>Customer Portal</controllingFieldValue>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>General Question</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <valueName>Non Customer Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <valueName>Proactive Email</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Education</controllingFieldValue>
+            <valueName>Transferred Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Portal</controllingFieldValue>
+            <valueName>Contact Updates</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Portal</controllingFieldValue>
+            <valueName>Disable Portal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Portal</controllingFieldValue>
+            <valueName>Functionality</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Portal</controllingFieldValue>
+            <valueName>New Portal Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Customer Portal</controllingFieldValue>
+            <valueName>Password Reset</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OSP/Construction</controllingFieldValue>
+            <valueName>Construction</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OSP/Construction</controllingFieldValue>
+            <valueName>Contractor Questions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OSP/Construction</controllingFieldValue>
+            <valueName>Potential Contractor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OSP/Construction</controllingFieldValue>
+            <valueName>Property Damage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OSP/Construction</controllingFieldValue>
+            <valueName>Utility Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Billing Address Update</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Cancellation Question</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Contact Changes</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Document Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Equipment Retrieval</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Moving Service Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Service Assumption</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Service Change Questions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account</controllingFieldValue>
+            <valueName>Upgrade Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>Accept Payment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>Accounts Payable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>Credit Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>Customer Payment Question</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>FUSF</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>Invoice Question</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>Misapplied Payment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>State Tax</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>System Error</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>Tax Question</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Accounts Receivable</controllingFieldValue>
+            <valueName>USAC Tax</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Outbound Call</controllingFieldValue>
+            <valueName>Customer Check In Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Outbound Call</controllingFieldValue>
+            <valueName>Customer Welcome Phone Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Outbound Call</controllingFieldValue>
+            <valueName>Follow up with Customer</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

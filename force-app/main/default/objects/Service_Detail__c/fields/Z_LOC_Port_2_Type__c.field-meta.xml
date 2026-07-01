@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Z_LOC_Port_2_Type__c</fullName>
+    <label>Z LOC Port 2 Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Copper</fullName>
+                <default>false</default>
+                <label>Copper</label>
+            </value>
+            <value>
+                <fullName>SM Fiber</fullName>
+                <default>false</default>
+                <label>SM Fiber</label>
+            </value>
+            <value>
+                <fullName>MM Fiber</fullName>
+                <default>false</default>
+                <label>MM Fiber</label>
+            </value>
+            <value>
+                <fullName>LR4</fullName>
+                <default>false</default>
+                <label>LR4</label>
+            </value>
+            <value>
+                <fullName>SR4</fullName>
+                <default>false</default>
+                <label>SR4</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>LAG</fullName>
+                <default>false</default>
+                <label>LAG</label>
+            </value>
+            <value>
+                <fullName>Protected</fullName>
+                <default>false</default>
+                <label>Protected</label>
+            </value>
+            <value>
+                <fullName>Multiport</fullName>
+                <default>false</default>
+                <label>Multiport</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

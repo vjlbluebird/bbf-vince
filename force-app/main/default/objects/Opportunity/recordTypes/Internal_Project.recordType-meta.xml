@@ -1,0 +1,1031 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Internal_Project</fullName>
+    <active>true</active>
+    <businessProcess>Internal Project Sales Process</businessProcess>
+    <label>Internal Project</label>
+    <picklistValues>
+        <picklist>Add_On_Service_Type__c</picklist>
+        <values>
+            <fullName>ACD Premium License</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ACD Supervisor License</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Additional Port</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Audio Conferencing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auto Attendant %28Basic%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auto Attendant %28Premier%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BGP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Call Recording</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Connect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Contact Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conference Bridge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DDoS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DID</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dark Fiber O%26M</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Direct Peering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Directory Assistance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Directory Listing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E911</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EVC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical Circuit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Emergency Location Record</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Enhanced Hunt Group</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Executive Hosted Seat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fax to Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Faxback Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IProtect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IPv4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IPv6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IVR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Integrated Voice Operator Panel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Legacy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Long Distance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP Equipment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP FIREWALL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP LAN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP Managed Router</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP WIFI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MaX UC Meeting 10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MaX UC Meeting 100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobility Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Premium-Integrated-Voice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Redundant Switch Port</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Remote Call Forwarding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reserve</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SPLA Cloud Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard - Extension</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Strands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TSP Code</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Teams Direct Routing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Toll Free</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VARCloud</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VPS Cloud Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virtual Fax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virtual Number</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virtual User Feature Pack</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Bundle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Equipment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Firewall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice POTS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice PRI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice SIP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice USB Dongle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voicemail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XConnect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>vConnect</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Agent_Type__c</picklist>
+        <values>
+            <fullName>Business Partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Master Agent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sub Agent</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Approval_Trigger__c</picklist>
+        <values>
+            <fullName>Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In-Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Recalled</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Business_Unit__c</picklist>
+        <values>
+            <fullName>BBQC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BBU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BMW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MNA</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>MTI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UFMW</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Buying_Criteria__c</picklist>
+        <values>
+            <fullName>Dedicated Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Diversity%2FRedundancy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network Reliability</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trust in Migration%2FInstallation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Calculated_Term__c</picklist>
+        <values>
+            <fullName>0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>108</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>120</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>132</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>144</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>156</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>168</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>180</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>192</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>204</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>216</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>228</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>24</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>240</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>36</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>48</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>516</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>72</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>84</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>96</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Renewing</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Carrier_Relations_Final_Review_Status__c</picklist>
+        <values>
+            <fullName>Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In-Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Carrier_Relations_Initial_Review_Status__c</picklist>
+        <values>
+            <fullName>Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In-Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Competition__c</picklist>
+        <values>
+            <fullName>Consultant%2FAggregator</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incumbent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Provider%28s%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Data_Center_Final_Review_Status__c</picklist>
+        <values>
+            <fullName>Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In-Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Data_Center_Initial_Review_Status__c</picklist>
+        <values>
+            <fullName>Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In-Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Started</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Decision_Making_Process__c</picklist>
+        <values>
+            <fullName>Advocate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Board Approval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consultant%2FAggregator</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Identified Decision Making Process</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Influencer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Enterprise_Sales_Process__c</picklist>
+        <values>
+            <fullName>Design</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forecast</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Recommend %2F Proposed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upside</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Final_SE_Review__c</picklist>
+        <values>
+            <fullName>Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>Website</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Loss_Reason__c</picklist>
+        <values>
+            <fullName>Discard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lost to Competitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Budget %2F Lost Funding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Decision %2F Non-Responsive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Price</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>OMG_Review_Status__c</picklist>
+        <values>
+            <fullName>Ready for Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Requires Additional Information</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review Complete</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Opportunity_Type__c</picklist>
+        <values>
+            <fullName>Carrier Sales New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Carrier Sales Post-Install Changes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disconnect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Enterprise New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Enterprise Post-Install Changes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal Project</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small Cell</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Post_Install_Change_Sub_Type__c</picklist>
+        <values>
+            <fullName>ASN Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BGP Add%2FRemove%2FChange</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>COG Reduction%2FChange</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Feature Add %28TSP Code%2C etc%2E%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IP Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Optic Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Port Add%2FRemove%2FChange</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rehome</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Post_Install_Change_Type__c</picklist>
+        <values>
+            <fullName>Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Downgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Downgrade %26 Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Move</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Simple Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upgrade %26 Renewal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Problem_and_Pain__c</picklist>
+        <values>
+            <fullName>Billing Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change to Business Needs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network Can%E2%80%99t Scale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poor Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reliability %26 Outages</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sales_Market__c</picklist>
+        <values>
+            <fullName>Carrier Wireless</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Carrier Wireline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cleveland EAE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cleveland SAE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Columbus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Detroit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indianapolis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iowa %26 Illinois</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kansas City</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Milwaukee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St%2E Louis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Western Michigan</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Access_Build__c</picklist>
+        <values>
+            <fullName>Data Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Near-Net</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network Off-Net</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network On-Net</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Off-Net</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On-Net</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VOICE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Type__c</picklist>
+        <values>
+            <fullName>COLO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DIA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dark Fiber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ELAN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ENNI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EPL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EVPL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hosted Voice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>L3VPN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Legacy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP Managed Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NTWK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NTWK Non-LAG</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RING</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ROADM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wavelength</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>XConnect</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sub_Stage__c</picklist>
+        <values>
+            <fullName>Carrier Relations Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Check</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Approval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OMG Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SL Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SO Sent</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Existing Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Customer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>fw1__DeliveryInstallationStatus__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yet to begin</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

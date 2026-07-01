@@ -1,0 +1,61 @@
+<template>
+    <lightning-card>
+        <template if:true={recordId}>
+            <template if:true={caseRecord}>
+                <div class="slds-p-horizontal_small">
+                    <div class="container">
+                        <div class="top-section slds-grid slds-wrap slds-grid_vertical-align-center">
+                            <div class="icon-wrapper">
+                                <lightning-icon
+                                    icon-name="standard:case"
+                                    alternative-text="Case"
+                                    size="medium">
+                                </lightning-icon>
+                            </div>
+                             <div class="title-wrapper">
+                                <div class="support-label">Support Ticket</div>
+                                <div class="subject-title">{subject}</div>
+                             </div>
+                        </div>
+
+                        <div class="fields-row slds-grid slds-wrap">
+                            <div class="field-box">
+                                <p class="field-title">Ticket Number</p>
+                                <p>{caseNumber}</p>
+                            </div>
+
+                            <div class="field-box">
+                                <p class="field-title">Status</p>
+                                <p>{externalStatus}</p>
+                            </div>
+
+                            <div class="field-box">
+                                <p class="field-title">Related Service</p>
+                                <p>{relatedServiceOrderText}</p>
+                            </div>
+                        </div>
+
+                        <div class="description-row">
+                            <div class="field-box full-width">
+                                <p class="field-title">Description</p>
+                                <lightning-formatted-rich-text value={descriptionHtml}></lightning-formatted-rich-text>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </template>
+
+            <template if:true={error}>
+                <div class="slds-p-around_medium slds-text-color_error">
+                    Error loading support ticket.
+                </div>
+            </template>
+        </template>
+
+        <template if:false={recordId}>
+            <div class="slds-p-around_medium">
+                No ticket was specified.
+            </div>
+        </template>
+    </lightning-card>
+</template>

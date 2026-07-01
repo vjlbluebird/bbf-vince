@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>Account__c</columns>
+    <columns>COGS_MRC__c</columns>
+    <columns>COGS_NRC__c</columns>
+    <columns>Off_Net_Circuit_ID__c</columns>
+    <columns>BBF_Circuit_ID__c</columns>
+    <columns>Off_Net_Start_Date__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CLLI_Code__c</fullName>
+    <description>Network Site Code Format
+A Network Site code represents any existing or proposed building, structure, or enclosure, where there is a need to uniquely identify one or more network functions. Network Site codes are typically used to identify building locations, such as central office buildings.
+
+The first six characters are the city (four letters) and province/state (two letters). Each territory is normally identified using its two-letter ISO 3166-2:CA or ISO 3166-2:US postal abbreviation suffix (with exceptions: Newfoundland and Labrador as NF, Québec as PQ and Nunavut written as VU).
+The seventh and eighth characters in this format are known as the Network Site code element and denote the specific location or building address.[5] These will be either two letters or two numbers; a X followed by a letter identifies a local independent telephone company building.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>CLLI code (Common Language Location Identifier Code) is used to specify the location and function of telecommunications equipment or of a relevant location such as an international border or a supporting equipment location, like a manhole or pole.  The first six characters are the city (four letters) and province/state (two letters). The seventh and eighth characters in this format are known as the Network Site code element and denote the specific location or building address.</inlineHelpText>
+    <label>CLLI Code</label>
+    <length>11</length>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

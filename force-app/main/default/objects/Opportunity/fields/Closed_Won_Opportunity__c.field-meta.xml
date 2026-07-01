@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Closed_Won_Opportunity__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>When an opportunity is closed won, this checkbox is marked true to run validation rules.</description>
+    <label>Closed Won Opportunity</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

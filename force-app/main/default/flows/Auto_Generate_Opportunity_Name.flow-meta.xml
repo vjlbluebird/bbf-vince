@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Relabel_Quote_Name</name>
+        <label>Relabel Quote Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>Rename_Related_Quotes.Name</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Rename_Related_Quotes.QuoteNumber</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>Rename_Related_Quotes.Name</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue> - </stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>Rename_Related_Quotes.Name</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>recordTypeName</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>updateQuoteName</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Rename_Related_Quotes</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Rename_Related_Quotes</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_Related_Quotes</name>
+        <label>Check Related Quotes</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Contains_Related_Quotes</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Related_Quotes</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Rename_Related_Quotes</targetReference>
+            </connector>
+            <label>Contains Related Quotes</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Triggering_Event</name>
+        <label>Triggering Event</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Insert_Opportuntiy</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>isNew</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Opportunity_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Disconnect</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>New_Opportunity_Name</targetReference>
+            </connector>
+            <label>Insert Opportuntiy</label>
+        </rules>
+        <rules>
+            <name>Record_Type_Change</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>isRecordTypeChange</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Record_Type_Opportunity_Name</targetReference>
+            </connector>
+            <label>Record Type Change</label>
+        </rules>
+    </decisions>
+    <description>Account Name + Opportunity Type + Opportunity Record Type</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>accountName</name>
+        <dataType>String</dataType>
+        <expression>LEFT({!$Record.Account.Name}, 60)</expression>
+    </formulas>
+    <formulas>
+        <name>insertOpportunityName</name>
+        <dataType>String</dataType>
+        <expression>{!$Record.Project_Number__c} &amp; &quot; - &quot; &amp; {!accountName} &amp; &quot; - &quot; &amp; TEXT({!$Record.Opportunity_Type__c})</expression>
+    </formulas>
+    <formulas>
+        <name>isNew</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW()</expression>
+    </formulas>
+    <formulas>
+        <name>isRecordTypeChange</name>
+        <dataType>Boolean</dataType>
+        <expression>AND(
+    NOT(ISNEW()),
+    {!$Record.RecordTypeId} &lt;&gt; {!$Record__Prior.RecordTypeId}
+)</expression>
+    </formulas>
+    <formulas>
+        <name>recordTypeName</name>
+        <dataType>String</dataType>
+        <expression>{!$Record.Project_Number__c} &amp; &quot; - &quot; &amp; {!accountName} &amp; &quot; - &quot; &amp; {!$Record.RecordType.Name}</expression>
+    </formulas>
+    <interviewLabel>Auto-Generate Opportunity Name {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Auto-Generate Opportunity Name</label>
+    <loops>
+        <name>Rename_Related_Quotes</name>
+        <label>Rename Related Quotes</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>Get_Related_Quotes</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Relabel_Quote_Name</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Update_Related_Quotes</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Related_Quotes</name>
+        <label>Get Related Quotes</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_Related_Quotes</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>OpportunityId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>Quote</object>
+        <sortField>Name</sortField>
+        <sortOrder>Asc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>New_Opportunity_Name</name>
+        <label>New Opportunity Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>insertOpportunityName</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Record_Type_Opportunity_Name</name>
+        <label>Record Type Opportunity Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Related_Quotes</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>recordTypeName</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Related_Quotes</name>
+        <label>Update Related Quotes</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputReference>updateQuoteName</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Triggering_Event</targetReference>
+        </connector>
+        <object>Opportunity</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>580</triggerOrder>
+    <variables>
+        <name>updateQuoteName</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Quote</objectType>
+    </variables>
+</Flow>

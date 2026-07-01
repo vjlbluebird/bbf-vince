@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Exceeds_Bandwidth_Threshold__c</fullName>
+    <label>Exceeds Bandwidth Threshold</label>
+    <summarizedField>Quote.Exceeds_Bandwidth_Threshold__c</summarizedField>
+    <summaryFilterItems>
+        <field>Quote.IsSyncing</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Quote.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

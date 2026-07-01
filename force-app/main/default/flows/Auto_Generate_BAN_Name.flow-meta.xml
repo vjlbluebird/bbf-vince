@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Increment_Character_Count</name>
+        <label>Increment Character Count</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>characterCount</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <numberValue>1.0</numberValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <isGoTo>true</isGoTo>
+            <targetReference>Query_Duplicate_BAN_Name</targetReference>
+        </connector>
+    </assignments>
+    <constants>
+        <name>characterString</name>
+        <dataType>String</dataType>
+        <value>
+            <stringValue>ABCDEFGHIJKLMNOPQRSTUVWXYZ</stringValue>
+        </value>
+    </constants>
+    <decisions>
+        <name>Check_BAN_Name_Is_Changed</name>
+        <label>Check BAN Name Is Changed</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Name_Was_Changed</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Name</leftValueReference>
+                <operator>IsChanged</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Name</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record__Prior.Name</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Reassign_Old_BAN_Name</targetReference>
+            </connector>
+            <label>Name Was Changed</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Create_or_Update</name>
+        <label>Create or Update</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Check_BAN_Name_Is_Changed</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Create</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>isNew</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Query_Duplicate_BAN_Name</targetReference>
+            </connector>
+            <label>Create</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>New_BAN_Name_Exists</name>
+        <label>New BAN Name Exists</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Assign_New_BAN_Name</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>BAN_Name_Exists</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Query_Duplicate_BAN_Name</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Increment_Character_Count</targetReference>
+            </connector>
+            <label>BAN Name Exists</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>isNew</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW()</expression>
+    </formulas>
+    <formulas>
+        <name>last4SalesforceId</name>
+        <dataType>String</dataType>
+        <expression>UPPER(RIGHT({!$Record.Id}, 4))</expression>
+    </formulas>
+    <formulas>
+        <name>last5SalesforceId</name>
+        <dataType>String</dataType>
+        <expression>UPPER(RIGHT({!$Record.Id}, 5))</expression>
+    </formulas>
+    <formulas>
+        <name>newBANName</name>
+        <dataType>String</dataType>
+        <expression>IF(
+    TEXT({!$Record.busUnit__c}) = &quot;MNA&quot;,
+    MID({!characterString}, {!characterCount}, 1) + {!last5SalesforceId},
+    IF(
+        TEXT({!$Record.busUnit__c}) = &quot;BBQC&quot;,
+        &quot;2&quot; +  MID({!characterString}, {!characterCount}, 1) + {!last4SalesforceId},
+        IF(
+            TEXT({!$Record.busUnit__c}) = &quot;BBU&quot;,
+            &quot;4&quot; +  MID({!characterString}, {!characterCount}, 1) + {!last4SalesforceId},
+            &quot;0&quot; +  MID({!characterString}, {!characterCount}, 1) + {!last4SalesforceId}
+        )
+    )
+)</expression>
+    </formulas>
+    <interviewLabel>Auto-Generate BAN Name {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Auto-Generate BAN Name</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Query_Duplicate_BAN_Name</name>
+        <label>Query Duplicate BAN Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>New_BAN_Name_Exists</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>newBANName</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>BAN__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Assign_New_BAN_Name</name>
+        <label>Assign New BAN Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>newBANName</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Reassign_Old_BAN_Name</name>
+        <label>Reassign Old BAN Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Name</field>
+            <value>
+                <elementReference>$Record__Prior.Name</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Create_or_Update</targetReference>
+        </connector>
+        <filterFormula>ISNEW() || ISCHANGED({!$Record.Name})</filterFormula>
+        <object>BAN__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>characterCount</name>
+        <dataType>Number</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <scale>0</scale>
+        <value>
+            <numberValue>1.0</numberValue>
+        </value>
+    </variables>
+</Flow>

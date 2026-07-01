@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Expiration_Date__c</fullName>
+    <description>This field is used to calculate the expected Contract Expiration Date based on the term period and effective date.</description>
+    <formula>ADDMONTHS(
+    Contract_Effective_Date__c,
+    VALUE(Contract_Term__c)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The end date of the current/latest contract (Contract Effective Date + Term period)</inlineHelpText>
+    <label>Contract Expiration Date</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

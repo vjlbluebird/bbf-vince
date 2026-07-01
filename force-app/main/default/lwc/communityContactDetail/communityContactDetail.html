@@ -1,0 +1,62 @@
+<template>
+    <template if:true={canEditUsers}>
+        <lightning-record-edit-form
+            record-id={recordId}
+            object-api-name="Contact"
+            onsuccess={handleSuccess}
+        >
+            <lightning-messages></lightning-messages>
+
+            <lightning-card>
+                <div class="slds-grid slds-gutters_small slds-m-horizontal_medium">
+                    <div class="slds-col">
+                        <div class="slds-m-around_xx-small slds-form-element slds-form-element_readonly">
+                            <span class="slds-form-element__label">Name</span>
+                            <lightning-output-field field-name="Name" variant="label-hidden"></lightning-output-field>
+                        </div>
+
+                        <div class="slds-m-around_xx-small slds-form-element slds-form-element_readonly">
+                            <span class="slds-form-element__label">Contact Type</span>
+                            <lightning-input-field field-name="Contact_Type__c" variant="label-hidden"></lightning-input-field>
+                        </div>
+
+                        <div class="slds-m-around_xx-small slds-form-element slds-form-element_readonly">
+                            <span class="slds-form-element__label">Account Name</span>
+                            <lightning-output-field field-name="AccountId" variant="label-hidden"></lightning-output-field>
+                        </div>
+
+                        <div class="slds-m-around_xx-small slds-form-element">
+                            <span class="slds-form-element__label">Active Portal User</span>
+                            <lightning-output-field field-name="Community_User__c" variant="label-hidden"></lightning-output-field>
+                        </div>
+
+                        <div class="slds-m-around_xx-small slds-form-element">
+                            <span class="slds-form-element__label">Contact Status</span>
+                            <lightning-input-field field-name="Contact_Status__c" variant="label-hidden"></lightning-input-field>
+                        </div>
+                    </div>
+
+                    <div class="slds-col">
+                        <div class="slds-m-around_xx-small slds-form-element slds-form-element_readonly">
+                            <span class="slds-form-element__label">Email</span>
+                            <lightning-input-field field-name="Email" variant="label-hidden"></lightning-input-field>
+                        </div>
+
+                        <div class="slds-m-around_xx-small slds-form-element">
+                            <span class="slds-form-element__label">Business Phone</span>
+                            <lightning-input-field field-name="Phone" variant="label-hidden"></lightning-input-field>
+                        </div>
+
+                        <div class="slds-m-around_xx-small slds-form-element">
+                            <span class="slds-form-element__label">Mobile Phone</span>
+                            <lightning-input-field field-name="MobilePhone" variant="label-hidden"></lightning-input-field>
+                        </div>
+                    </div>
+                </div>
+                <div class="slds-align_absolute-center slds-p-around_large">
+                    <lightning-button variant="brand" label="Update" type="submit"></lightning-button>
+                </div>
+            </lightning-card>
+        </lightning-record-edit-form>
+    </template>
+</template>

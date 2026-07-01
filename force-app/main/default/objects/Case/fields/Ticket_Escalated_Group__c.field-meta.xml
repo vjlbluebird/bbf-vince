@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ticket_Escalated_Group__c</fullName>
+    <label>Ticket Escalated Group</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Cloud Support</fullName>
+                <default>false</default>
+                <label>Cloud Support</label>
+            </value>
+            <value>
+                <fullName>Core</fullName>
+                <default>false</default>
+                <label>Core</label>
+            </value>
+            <value>
+                <fullName>CRM</fullName>
+                <default>false</default>
+                <label>CRM</label>
+            </value>
+            <value>
+                <fullName>Customer Care</fullName>
+                <default>false</default>
+                <label>Customer Care</label>
+            </value>
+            <value>
+                <fullName>Facilities</fullName>
+                <default>false</default>
+                <label>Facilities</label>
+            </value>
+            <value>
+                <fullName>Field Engineering</fullName>
+                <default>false</default>
+                <label>Field Engineering</label>
+            </value>
+            <value>
+                <fullName>ISP</fullName>
+                <default>false</default>
+                <label>ISP</label>
+            </value>
+            <value>
+                <fullName>IT</fullName>
+                <default>false</default>
+                <label>IT</label>
+            </value>
+            <value>
+                <fullName>Management</fullName>
+                <default>false</default>
+                <label>Management</label>
+            </value>
+            <value>
+                <fullName>MSP Engineering</fullName>
+                <default>false</default>
+                <label>MSP Engineering</label>
+            </value>
+            <value>
+                <fullName>MSP NOC</fullName>
+                <default>false</default>
+                <label>MSP NOC</label>
+            </value>
+            <value>
+                <fullName>NOC I</fullName>
+                <default>false</default>
+                <label>NOC I</label>
+            </value>
+            <value>
+                <fullName>NOC II</fullName>
+                <default>false</default>
+                <label>NOC II</label>
+            </value>
+            <value>
+                <fullName>NOC III</fullName>
+                <default>false</default>
+                <label>NOC III</label>
+            </value>
+            <value>
+                <fullName>OSP</fullName>
+                <default>false</default>
+                <label>OSP</label>
+            </value>
+            <value>
+                <fullName>Senior Engineer</fullName>
+                <default>false</default>
+                <label>Senior Engineer</label>
+            </value>
+            <value>
+                <fullName>Transport</fullName>
+                <default>false</default>
+                <label>Transport</label>
+            </value>
+            <value>
+                <fullName>Voice Engineering</fullName>
+                <default>false</default>
+                <label>Voice Engineering</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Post_Install_Change_Type__c</fullName>
+    <label>Post-Install Change Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Opportunity_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Renewal</fullName>
+                <default>false</default>
+                <label>Renewal</label>
+            </value>
+            <value>
+                <fullName>Simple Renewal</fullName>
+                <default>false</default>
+                <label>Simple Renewal</label>
+            </value>
+            <value>
+                <fullName>Complex Renewal</fullName>
+                <default>false</default>
+                <label>Complex Renewal</label>
+            </value>
+            <value>
+                <fullName>Upgrade</fullName>
+                <default>false</default>
+                <label>Upgrade</label>
+            </value>
+            <value>
+                <fullName>Upgrade &amp; Renewal</fullName>
+                <default>false</default>
+                <label>Upgrade &amp; Renewal</label>
+            </value>
+            <value>
+                <fullName>Downgrade</fullName>
+                <default>false</default>
+                <label>Downgrade</label>
+            </value>
+            <value>
+                <fullName>Downgrade &amp; Renewal</fullName>
+                <default>false</default>
+                <label>Downgrade &amp; Renewal</label>
+            </value>
+            <value>
+                <fullName>Change</fullName>
+                <default>false</default>
+                <label>Change</label>
+            </value>
+            <value>
+                <fullName>Move</fullName>
+                <default>false</default>
+                <label>Move</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Enterprise Post-Install Changes</controllingFieldValue>
+            <valueName>Renewal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enterprise Post-Install Changes</controllingFieldValue>
+            <controllingFieldValue>Carrier Sales Post-Install Changes</controllingFieldValue>
+            <valueName>Upgrade</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enterprise Post-Install Changes</controllingFieldValue>
+            <controllingFieldValue>Carrier Sales Post-Install Changes</controllingFieldValue>
+            <valueName>Upgrade &amp; Renewal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enterprise Post-Install Changes</controllingFieldValue>
+            <controllingFieldValue>Carrier Sales Post-Install Changes</controllingFieldValue>
+            <valueName>Downgrade</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enterprise Post-Install Changes</controllingFieldValue>
+            <controllingFieldValue>Carrier Sales Post-Install Changes</controllingFieldValue>
+            <valueName>Downgrade &amp; Renewal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enterprise Post-Install Changes</controllingFieldValue>
+            <controllingFieldValue>Carrier Sales Post-Install Changes</controllingFieldValue>
+            <valueName>Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Enterprise Post-Install Changes</controllingFieldValue>
+            <controllingFieldValue>Carrier Sales Post-Install Changes</controllingFieldValue>
+            <valueName>Move</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Carrier Sales Post-Install Changes</controllingFieldValue>
+            <valueName>Simple Renewal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Carrier Sales Post-Install Changes</controllingFieldValue>
+            <valueName>Complex Renewal</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

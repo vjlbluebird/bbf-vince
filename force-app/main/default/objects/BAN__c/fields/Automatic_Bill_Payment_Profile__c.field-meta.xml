@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Automatic_Bill_Payment_Profile__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Automatic Bill Payment Profile</label>
+    <referenceTo>fw1__PaymentProfile__c</referenceTo>
+    <relationshipLabel>Billing Account Numbers</relationshipLabel>
+    <relationshipName>Billing_Account_Numbers</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

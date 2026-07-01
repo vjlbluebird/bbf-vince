@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Quote_Line_Types</fullName>
+    <active>true</active>
+    <description>All Quote Line Item Line Types must be populated before advancing the stage.</description>
+    <errorConditionFormula>AND(
+    ISCHANGED(StageName),
+    NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+    NOT(
+        OR(
+            ISPICKVAL(StageName, &quot;Pre-Qualified&quot;),
+            ISPICKVAL(StageName, &quot;Qualified&quot;)
+        )
+    ),
+    Number_of_Blank_Line_Types__c &gt; 0,
+				Number_of_Quotes__c &gt; 0
+)</errorConditionFormula>
+    <errorMessage>All Quote Line Item Line Types must be populated before advancing the stage.</errorMessage>
+</ValidationRule>

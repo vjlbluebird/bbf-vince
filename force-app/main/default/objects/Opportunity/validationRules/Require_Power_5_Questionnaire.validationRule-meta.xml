@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Power_5_Questionnaire</fullName>
+    <active>true</active>
+    <description>The Power 5 Questionnaire is required when Opportunity Type equals Enterprise New</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Opportunity_Type__c, &quot;Enterprise New&quot;),
+    ISCHANGED(StageName),
+    NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+    NOT(ISPICKVAL(StageName, &quot;Pre-Qualified&quot;)),
+    NOT(Power_5_Complete__c)
+)</errorConditionFormula>
+    <errorMessage>Please complete the Power 5 Questionnaire in order to advance the Opportunity Stage.</errorMessage>
+</ValidationRule>

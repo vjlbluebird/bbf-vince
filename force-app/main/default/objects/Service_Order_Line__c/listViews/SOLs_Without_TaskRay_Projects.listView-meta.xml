@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SOLs_Without_TaskRay_Projects</fullName>
+    <columns>NAME</columns>
+    <columns>Opportunity_Type__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>Service_Order__c</columns>
+    <columns>Service_Detail__c</columns>
+    <columns>Account2__c</columns>
+    <columns>Status__c</columns>
+    <columns>Circuit_ID__c</columns>
+    <columns>Service_Access_Build__c</columns>
+    <columns>Service_Type__c</columns>
+    <columns>ZZ_Location__c</columns>
+    <columns>Work_Order_Num__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Taskray_Project_Associated__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>Status__c</field>
+        <operation>notEqual</operation>
+        <value>Cancelled,Closed,Rejected,Disconnect</value>
+    </filters>
+    <filters>
+        <field>Account2__c</field>
+        <operation>notContain</operation>
+        <value>,Test,Everstream BMW,MNA,Dish Wireless LLC</value>
+    </filters>
+    <filters>
+        <field>Opportunity_Type__c</field>
+        <operation>notEqual</operation>
+        <value>Disconnect</value>
+    </filters>
+    <filters>
+        <field>Account2__c</field>
+        <operation>notEqual</operation>
+    </filters>
+    <label>SOLs Without TaskRay Projects</label>
+</ListView>

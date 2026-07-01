@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Master_Agent__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>A Master Agent is a very large agent with many Sub Agents working under them.  The Master Agents keep track of their Sub Agents and pays them - we just work with the Master Agent.  If either a Business Partner or a Master Agent is specified on an opportunity, then the &quot;agent used&quot; flag is turned on and commissions are paid at a reduced rate for that opportunity.</inlineHelpText>
+    <label>Master Agent</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

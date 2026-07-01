@@ -1,0 +1,105 @@
+<template>
+    <template if:true={hasRecordId}>
+        <lightning-record-view-form record-id={recordId} object-api-name="Account">
+            <div class="slds-p-horizontal_small">
+                <div class="c-container">
+                    <lightning-layout vertical-align="center">
+                        <lightning-layout-item padding="around-small">
+                            <lightning-icon
+                                icon-name="standard:account"
+                                alternative-text="Account"
+                                title="Account"
+                                size="medium">
+                            </lightning-icon>
+                        </lightning-layout-item>
+
+                        <lightning-layout-item padding="around-small">
+                            <div class="subjectHead">
+                                <p>Account</p>
+                                <div class="accountName">
+                                    <lightning-output-field
+                                        field-name="Name"
+                                        variant="label-hidden">
+                                    </lightning-output-field>
+                                </div>
+                            </div>
+                        </lightning-layout-item>
+                    </lightning-layout>
+                </div>
+            </div>
+
+            <div class="slds-box">
+                <div class="c-container">
+                    <lightning-layout vertical-align="stretch" multiple-rows="true" class="x-large">
+                        <lightning-layout-item flexibility="auto" padding="around-small" class="custom-box">
+                            <p class="section-heading">General</p>
+
+                            <div class="detailField">
+                                <label class="slds-form-element__label">Website</label>
+                                <lightning-output-field
+                                    field-name="Website"
+                                    variant="label-hidden">
+                                </lightning-output-field>
+                            </div>
+
+                            <div class="detailField">
+                                <label class="slds-form-element__label">Sales Representative</label>
+                                <lightning-output-field
+                                    field-name="Sales_Representative__c"
+                                    variant="label-hidden">
+                                </lightning-output-field>
+                            </div>
+
+                        </lightning-layout-item>
+
+                        <lightning-layout-item flexibility="auto" padding="around-small" class="custom-box">
+                            <p class="section-heading">Billing Information</p>
+                            <p class="section-note">
+                                If you would like to update this information, please contact Customer Care at
+                                <a href="tel:8666248624">855-258-3247</a>.
+                            </p>
+
+                            <div class="detailField">
+                                <label class="slds-form-element__label">Billing Contact</label>
+                                <lightning-output-field
+                                    field-name="Bill_To_Contact__c"
+                                    variant="label-hidden">
+                                </lightning-output-field>
+                            </div>
+
+                            <div class="detailField">
+                                <label class="slds-form-element__label">Billing Phone</label>
+                                <lightning-output-field
+                                    field-name="Bill_To_Contact_Phone__c"
+                                    variant="label-hidden">
+                                </lightning-output-field>
+                            </div>
+
+                            <div class="detailField">
+                                <label class="slds-form-element__label">Billing Email</label>
+                                <lightning-output-field
+                                    field-name="Billing_Contact_Email__c"
+                                    variant="label-hidden">
+                                </lightning-output-field>
+                            </div>
+
+                            <div class="detailField">
+                                <label class="slds-form-element__label">Billing Address</label>
+                                <lightning-output-field
+                                    field-name="BillingAddress"
+                                    variant="label-hidden">
+                                </lightning-output-field>
+                            </div>
+                        </lightning-layout-item>
+                    </lightning-layout>
+                </div>
+            </div>
+        </lightning-record-view-form>
+    </template>
+
+    <template if:false={hasRecordId}>
+        <div class="slds-box slds-theme_alert-texture slds-theme_warning">
+            No recordId was provided to this component.
+        </div>
+    </template>
+</template>

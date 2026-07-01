@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Strategic_Account_Flagging</fullName>
+    <active>false</active>
+    <description>Prevents users from marking the &quot;Strategic Account&quot; Field unless they are the sales manager.</description>
+    <errorConditionFormula>AND(
+ Strategic_Account__c = TRUE, 
+  $UserRole.Name != &quot;Sales Leader&quot;
+)</errorConditionFormula>
+    <errorDisplayField>Strategic_Account__c</errorDisplayField>
+    <errorMessage>You Must be a Sales Leader in order to Mark this Field True.</errorMessage>
+</ValidationRule>

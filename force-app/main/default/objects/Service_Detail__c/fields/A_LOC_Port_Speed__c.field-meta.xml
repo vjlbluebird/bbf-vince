@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>A_LOC_Port_Speed__c</fullName>
+    <label>A LOC Port Speed</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>100 Mbps</fullName>
+                <default>false</default>
+                <label>100 Mbps</label>
+            </value>
+            <value>
+                <fullName>1 Gbps</fullName>
+                <default>false</default>
+                <label>1 Gbps</label>
+            </value>
+            <value>
+                <fullName>10 Gbps</fullName>
+                <default>false</default>
+                <label>10 Gbps</label>
+            </value>
+            <value>
+                <fullName>100 Gbps</fullName>
+                <default>false</default>
+                <label>100 Gbps</label>
+            </value>
+            <value>
+                <fullName>400 Gbps</fullName>
+                <default>false</default>
+                <label>400 Gbps</label>
+            </value>
+            <value>
+                <fullName>NA</fullName>
+                <default>false</default>
+                <label>NA</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

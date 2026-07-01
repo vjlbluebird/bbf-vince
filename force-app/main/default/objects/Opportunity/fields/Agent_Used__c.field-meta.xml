@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agent_Used__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>The system checks this if an agent partner was used on this opportunity. Agent deals are paid a commissions rate of 0.8 the standard rate.</description>
+    <label>Agent Used</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Location_Sub_Type__c</fullName>
+    <label>Location Sub-Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>LocationType</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bluebird</fullName>
+                <default>false</default>
+                <label>Bluebird</label>
+            </value>
+            <value>
+                <fullName>Carrier Hotel</fullName>
+                <default>false</default>
+                <label>Carrier Hotel</label>
+            </value>
+            <value>
+                <fullName>Colocation</fullName>
+                <default>false</default>
+                <label>Colocation</label>
+            </value>
+            <value>
+                <fullName>Data Center</fullName>
+                <default>false</default>
+                <label>Data Center</label>
+            </value>
+            <value>
+                <fullName>MTSO</fullName>
+                <default>false</default>
+                <label>MTSO</label>
+            </value>
+            <value>
+                <fullName>Multi-Tenant</fullName>
+                <default>false</default>
+                <label>Multi-Tenant</label>
+            </value>
+            <value>
+                <fullName>Single Tenant</fullName>
+                <default>false</default>
+                <label>Single Tenant</label>
+            </value>
+            <value>
+                <fullName>Warehouse</fullName>
+                <default>false</default>
+                <label>Warehouse</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>POP</controllingFieldValue>
+            <valueName>Bluebird</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>POP</controllingFieldValue>
+            <valueName>Carrier Hotel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>POP</controllingFieldValue>
+            <valueName>Colocation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>POP</controllingFieldValue>
+            <controllingFieldValue>Commercial Building</controllingFieldValue>
+            <valueName>Data Center</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>POP</controllingFieldValue>
+            <valueName>MTSO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Commercial Building</controllingFieldValue>
+            <valueName>Multi-Tenant</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Commercial Building</controllingFieldValue>
+            <valueName>Single Tenant</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Commercial Building</controllingFieldValue>
+            <valueName>Warehouse</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Equipment_Costs__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>This is the cost of the equipment needed to provide service to the customer. DWDM and larger MPLS equipment costs are obtained by a vendor quote for the specific equipment. All other equipment costs are based on the pricing lists that our vendors (Adtran/Adva/Ekinops/Nokia) have provided. Equipment Costs for Data Center services are provided by the Facilities Manager based on the vendor price of equipment.</description>
+    <inlineHelpText>This is the cost of the equipment needed to provide service to the customer. DWDM and larger MPLS equipment costs are obtained by a vendor quote for the specific equipment. All other equipment costs are based on the pricing lists that our vendors (Adtran/Adva/Ekinops/Nokia) have provided. Equipment Costs for Data Center services are provided by the Facilities Manager based on the vendor price of equipment.</inlineHelpText>
+    <label>Equipment Costs ($)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>true</trackHistory>
+    <type>Currency</type>
+</CustomField>

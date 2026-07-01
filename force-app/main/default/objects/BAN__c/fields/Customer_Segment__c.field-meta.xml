@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Segment__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(Customer_Posting_Group__c, &apos;COLO&apos;, &apos;DATA CENTER&apos;, &apos;ENTERPRISE&apos;, &apos;ENTERPRISE&apos;, &apos;ENTERPRISE - USAC-RH&apos;, &apos;ENTERPRISE&apos;, &apos;ENTERPRISE - USAC-SL&apos;, &apos;ENTERPRISE&apos;, &apos;MINER&apos;, &apos;ENTERPRISE&apos;, &apos;WHOLESALE&apos;, &apos;WHOLESALE&apos;, &apos;WIRELESS&apos;, &apos;WIRELESS&apos;, null)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>These values are calculated from Customer Posting Group into 4 segments: DATA CENTER, ENTERPRISE, WHOLESALE, WIRELESS.</inlineHelpText>
+    <label>Customer Segment</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

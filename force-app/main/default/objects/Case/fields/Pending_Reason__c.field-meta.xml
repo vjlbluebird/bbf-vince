@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pending_Reason__c</fullName>
+    <description>Reason that a ticket is being put into a pending status.</description>
+    <label>Pending Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Status</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Customer Info</fullName>
+                <default>false</default>
+                <label>Customer Info</label>
+            </value>
+            <value>
+                <fullName>De-escalation</fullName>
+                <default>false</default>
+                <label>De-escalation</label>
+            </value>
+            <value>
+                <fullName>Dispatch</fullName>
+                <default>false</default>
+                <label>Dispatch</label>
+            </value>
+            <value>
+                <fullName>Pending Customer Follow up</fullName>
+                <default>false</default>
+                <label>Pending Customer Follow up</label>
+            </value>
+            <value>
+                <fullName>Pending Engineering Response</fullName>
+                <default>false</default>
+                <label>Pending Engineering Response</label>
+            </value>
+            <value>
+                <fullName>Pending Full Impact List</fullName>
+                <default>false</default>
+                <label>Pending Full Impact List</label>
+            </value>
+            <value>
+                <fullName>Pending Maintenance</fullName>
+                <default>false</default>
+                <label>Pending Maintenance</label>
+            </value>
+            <value>
+                <fullName>Pending Monitoring</fullName>
+                <default>false</default>
+                <label>Pending Monitoring</label>
+            </value>
+            <value>
+                <fullName>Pending Ticket Closure</fullName>
+                <default>false</default>
+                <label>Pending Ticket Closure</label>
+            </value>
+            <value>
+                <fullName>Pending Vendor</fullName>
+                <default>false</default>
+                <label>Pending Vendor</label>
+            </value>
+            <value>
+                <fullName>Soft Disconnect</fullName>
+                <default>false</default>
+                <label>Soft Disconnect</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Customer Info</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>De-escalation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Dispatch</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Pending Customer Follow up</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Pending Engineering Response</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Pending Full Impact List</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Pending Maintenance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Pending Monitoring</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Pending Ticket Closure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Pending Vendor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pending Internal</controllingFieldValue>
+            <controllingFieldValue>Pending External</controllingFieldValue>
+            <valueName>Soft Disconnect</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

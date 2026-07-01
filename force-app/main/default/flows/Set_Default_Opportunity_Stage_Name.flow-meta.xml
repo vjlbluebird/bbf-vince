@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Pre_Qualified</name>
+        <label>Pre-Qualified</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>defaultStage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Pre-Qualified</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Stage</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Qualified</name>
+        <label>Qualified</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>defaultStage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Qualified</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Stage</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Pre_Qualified_or_Qualified</name>
+        <label>Pre-Qualified or Qualified</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Qualified</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>IsPre_Qualified</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>PreQualifiedRecordTypes</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Pre_Qualified</targetReference>
+            </connector>
+            <label>Is Pre-Qualified</label>
+        </rules>
+    </decisions>
+    <description>On Opportunity Create, or when an Opportunity Record Type changes, New/Enterprise/Internal Record Types are set to Stage Name: Pre-Qualified, and Carrier/Disconnect Record Types are set to Qualified.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>PreQualifiedRecordTypes</name>
+        <dataType>Boolean</dataType>
+        <expression>OR(
+    {!$Record.RecordType.DeveloperName} = &quot;Enterprise_Simple&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Enterprise_Non_Complex&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Enterprise_Post_Install_Changes&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Enterprise_Complex&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Internal_Project&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;New_Opportunity&quot; &amp;&amp; TEXT({!$Record.Opportunity_Type__c}) = &quot;Enterprise New&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;New_Opportunity&quot; &amp;&amp; TEXT({!$Record.Opportunity_Type__c}) = &quot;Enterprise Post-Install Changes&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>QualifiedRecordTypes</name>
+        <dataType>Boolean</dataType>
+        <expression>OR(
+    {!$Record.RecordType.DeveloperName} = &quot;Carrier_Sales_Simple&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Carrier_Sales_Post_Install_Changes_Simple&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Carrier_Sales_Non_Complex&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Carrier_Sales_Complex&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Carrier_Sales_Post_Install_Changes_Comple&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Disconnect&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;Small_Cell&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;New_Opportunity&quot; &amp;&amp; TEXT({!$Record.Opportunity_Type__c}) = &quot;Carrier Sales New&quot;,
+    {!$Record.RecordType.DeveloperName} = &quot;New_Opportunity&quot; &amp;&amp; TEXT({!$Record.Opportunity_Type__c}) = &quot;Carrier Sales Post-Install Changes&quot;
+)</expression>
+    </formulas>
+    <interviewLabel>Set Default Opportunity Stage Name {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Set Default Opportunity Stage Name</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Stage</name>
+        <label>Update Stage</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>StageName</field>
+            <value>
+                <elementReference>defaultStage</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Pre_Qualified_or_Qualified</targetReference>
+        </connector>
+        <object>Opportunity</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>defaultStage</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lead_Source__c</fullName>
+    <label>Lead Source</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Agent</fullName>
+                <default>false</default>
+                <label>Agent</label>
+            </value>
+            <value>
+                <fullName>Conferences</fullName>
+                <default>false</default>
+                <label>Conferences</label>
+            </value>
+            <value>
+                <fullName>ConnectAndSell</fullName>
+                <default>false</default>
+                <label>ConnectAndSell</label>
+            </value>
+            <value>
+                <fullName>Customer Referral</fullName>
+                <default>false</default>
+                <label>Customer Referral</label>
+            </value>
+            <value>
+                <fullName>Direct Contact</fullName>
+                <default>false</default>
+                <label>Direct Contact</label>
+            </value>
+            <value>
+                <fullName>Door Stickers</fullName>
+                <default>false</default>
+                <label>Door Stickers</label>
+            </value>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>Employee Referral</fullName>
+                <default>false</default>
+                <label>Employee Referral</label>
+            </value>
+            <value>
+                <fullName>Foundry Web</fullName>
+                <default>false</default>
+                <label>Foundry Web</label>
+            </value>
+            <value>
+                <fullName>Inbound Web</fullName>
+                <default>false</default>
+                <label>Inbound Web</label>
+            </value>
+            <value>
+                <fullName>JBITS</fullName>
+                <default>false</default>
+                <label>JBITS</label>
+            </value>
+            <value>
+                <fullName>LinkedIn</fullName>
+                <default>false</default>
+                <label>LinkedIn</label>
+            </value>
+            <value>
+                <fullName>Marketing Campaign</fullName>
+                <default>false</default>
+                <label>Marketing Campaign</label>
+            </value>
+            <value>
+                <fullName>Querybob</fullName>
+                <default>false</default>
+                <label>Querybob</label>
+            </value>
+            <value>
+                <fullName>Social Media</fullName>
+                <default>false</default>
+                <label>Social Media</label>
+            </value>
+            <value>
+                <fullName>Tech Nerds Unite</fullName>
+                <default>false</default>
+                <label>Tech Nerds Unite</label>
+            </value>
+            <value>
+                <fullName>Tradeshow</fullName>
+                <default>false</default>
+                <label>Tradeshow</label>
+            </value>
+            <value>
+                <fullName>Vendor</fullName>
+                <default>false</default>
+                <label>Vendor</label>
+            </value>
+            <value>
+                <fullName>Website</fullName>
+                <default>false</default>
+                <label>Website</label>
+            </value>
+            <value>
+                <fullName>ZoomInfo</fullName>
+                <default>false</default>
+                <label>ZoomInfo</label>
+            </value>
+            <value>
+                <fullName>Legacy ES</fullName>
+                <default>false</default>
+                <label>Legacy ES</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

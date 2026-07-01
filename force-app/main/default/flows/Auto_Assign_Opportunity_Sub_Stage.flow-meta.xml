@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_Record_Type</name>
+        <label>Check Record Type</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Valid_RT</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>validRecordType</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Sub_Stage</targetReference>
+            </connector>
+            <label>Valid RT</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>validRecordType</name>
+        <dataType>Boolean</dataType>
+        <expression>OR(
+    {!$Record.RecordType.Name} = &quot;Carrier Sales - Post-Install Changes - Complex&quot;,
+    {!$Record.RecordType.Name} = &quot;Carrier Sales - Post-Install Changes - Simple&quot;,
+    {!$Record.RecordType.Name} = &quot;Enterprise - Post-Install Changes&quot;,
+    {!$Record.RecordType.Name} = &quot;Carrier Sales Complex&quot;,
+    {!$Record.RecordType.Name} = &quot;Enterprise Complex&quot;,
+    {!$Record.RecordType.Name} = &quot;New Opportunity&quot;
+  )</expression>
+    </formulas>
+    <interviewLabel>Auto-Assign Opportunity Sub Stage {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Auto-Assign Opportunity Sub Stage</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Set_Sub_Stage</name>
+        <label>Set Sub Stage</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>OMG_Review_Status__c</field>
+            <value>
+                <stringValue>Ready for Review</stringValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Record_Type</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>StageName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Sales Leader Review</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>OMG_Review_Status__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>Opportunity</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>900</triggerOrder>
+</Flow>

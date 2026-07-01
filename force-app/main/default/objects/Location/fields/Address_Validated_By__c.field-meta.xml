@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Address_Validated_By__c</fullName>
+    <label>Address Validated By</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SmartyStreets</fullName>
+                <default>false</default>
+                <label>SmartyStreets</label>
+            </value>
+            <value>
+                <fullName>Google</fullName>
+                <default>false</default>
+                <label>Google</label>
+            </value>
+            <value>
+                <fullName>Manually</fullName>
+                <default>false</default>
+                <label>Manually</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

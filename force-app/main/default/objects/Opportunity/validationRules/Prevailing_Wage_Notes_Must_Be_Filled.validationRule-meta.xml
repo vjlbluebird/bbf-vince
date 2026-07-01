@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevailing_Wage_Notes_Must_Be_Filled</fullName>
+    <active>true</active>
+    <description>When the Prevailing Wage field is checked,notes to be added to the Prevailing Wage Notes field.</description>
+    <errorConditionFormula>AND(
+  Prevailing_Wage__c,
+  NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+  ISBLANK( Prevailing_Wage_Notes__c )
+)</errorConditionFormula>
+    <errorDisplayField>Prevailing_Wage_Notes__c</errorDisplayField>
+    <errorMessage>Prevailing Wage must be evaluated. Please add notes to the Prevailing Wage Notes field.</errorMessage>
+</ValidationRule>

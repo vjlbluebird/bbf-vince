@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unqualified_Reason__c</fullName>
+    <description>Reason that the lead is unqualified.</description>
+    <label>Unqualified Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Status</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Too Small</fullName>
+                <default>false</default>
+                <label>Too Small</label>
+            </value>
+            <value>
+                <fullName>Out of Network</fullName>
+                <default>false</default>
+                <label>Out of Network</label>
+            </value>
+            <value>
+                <fullName>Out of Business</fullName>
+                <default>false</default>
+                <label>Out of Business</label>
+            </value>
+            <value>
+                <fullName>Acquired by another company</fullName>
+                <default>false</default>
+                <label>Acquired by another company</label>
+            </value>
+            <value>
+                <fullName>Residential Address</fullName>
+                <default>false</default>
+                <label>Residential Address</label>
+            </value>
+            <value>
+                <fullName>No Longer There</fullName>
+                <default>false</default>
+                <label>No Longer There</label>
+            </value>
+            <value>
+                <fullName>Invalid Info</fullName>
+                <default>false</default>
+                <label>Invalid Info</label>
+            </value>
+            <value>
+                <fullName>Non-Sales Lead</fullName>
+                <default>false</default>
+                <label>Non-Sales Lead</label>
+            </value>
+            <value>
+                <fullName>Broadband/Coax Request</fullName>
+                <default>false</default>
+                <label>Broadband/Coax Request</label>
+            </value>
+            <value>
+                <fullName>Existing Carrier Account</fullName>
+                <default>false</default>
+                <label>Existing Carrier Account</label>
+            </value>
+            <value>
+                <fullName>All Sites Off-Net</fullName>
+                <default>false</default>
+                <label>All Sites Off-Net</label>
+            </value>
+            <value>
+                <fullName>Non Channel Lead Request</fullName>
+                <default>false</default>
+                <label>Non Channel Lead Request</label>
+            </value>
+            <value>
+                <fullName>Duplicate</fullName>
+                <default>false</default>
+                <label>Duplicate</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>Too Small</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>Out of Network</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>Out of Business</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>Acquired by another company</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>Residential Address</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>No Longer There</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>Invalid Info</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>Non-Sales Lead</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Unqualified</controllingFieldValue>
+            <valueName>Duplicate</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

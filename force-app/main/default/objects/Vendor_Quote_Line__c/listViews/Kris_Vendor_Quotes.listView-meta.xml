@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Kris_Vendor_Quotes</fullName>
+    <booleanFilter>1 OR 2</booleanFilter>
+    <columns>Request_Status__c</columns>
+    <columns>Opportunity__c</columns>
+    <columns>Off_Net_Vendor_Quote__c</columns>
+    <columns>NAME</columns>
+    <columns>Related_Quote_Line__c</columns>
+    <columns>Vendor_Name__c</columns>
+    <columns>Bandwidth__c</columns>
+    <columns>Term__c</columns>
+    <columns>Vendor_MRC__c</columns>
+    <columns>Vendor_NRC__c</columns>
+    <columns>Location1__c</columns>
+    <columns>Location2__c</columns>
+    <columns>Notes__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>CREATEDBY_USER</field>
+        <operation>equals</operation>
+        <value>Kris Mosakowski</value>
+    </filters>
+    <filters>
+        <field>UPDATEDBY_USER</field>
+        <operation>equals</operation>
+        <value>Kris Mosakowski</value>
+    </filters>
+    <label>Kris&apos; Vendor Quotes</label>
+</ListView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Flags_Display__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(Partner_Service_Count__c &gt; 0, &quot;Partner Account&quot;, &quot;&quot;) &amp;
+IF(
+    AND(Partner_Service_Count__c &gt; 0, USAC_Service_Count__c &gt; 0),
+    &quot; | &quot;,
+    &quot;&quot;
+) &amp;
+IF(USAC_Service_Count__c &gt; 0, &quot;USAC Account&quot;, &quot;&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Service Flags Display</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

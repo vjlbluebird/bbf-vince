@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Owner_Matches_BTM__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF((BAN_Team_Manager__r.FirstName + &quot; &quot; + BAN_Team_Manager__r.LastName) = Account_Owner__c, 1, 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>1 = Account Owner matches the BAN Team Manager, 0 = Account Owner does not match the BAN Team Manager</inlineHelpText>
+    <label>Account Owner Matches BTM</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

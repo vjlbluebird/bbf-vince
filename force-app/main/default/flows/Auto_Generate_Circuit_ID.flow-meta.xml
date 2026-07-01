@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Random_4_Digit_Variable</name>
+        <label>Assign Random 4 Digit Variable</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>random4Characters</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>sfIdLast4</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>random4Characters</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>incrementNumber</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Query_Duplicate_Circuit_ID</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Increment_Circuit_ID</name>
+        <label>Increment Circuit ID</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>random4Digits</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <numberValue>1.0</numberValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <isGoTo>true</isGoTo>
+            <targetReference>Assign_Random_4_Digit_Variable</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Circuit_ID_Exists</name>
+        <label>Circuit ID Exists</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Assign_Circuit_ID</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>True</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Query_Duplicate_Circuit_ID</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Increment_Circuit_ID</targetReference>
+            </connector>
+            <label>True</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>circuitID</name>
+        <dataType>String</dataType>
+        <expression>&quot;BBF-&quot;+{!serviceType}+&quot;-&quot;+{!year}+{!random4Characters}</expression>
+    </formulas>
+    <formulas>
+        <name>incrementNumber</name>
+        <dataType>String</dataType>
+        <expression>TEXT({!random4Digits})</expression>
+    </formulas>
+    <formulas>
+        <name>numberTimeStamp</name>
+        <dataType>Number</dataType>
+        <expression>VALUE(RIGHT({!textTimeStamp},4))</expression>
+        <scale>0</scale>
+    </formulas>
+    <formulas>
+        <name>serviceType</name>
+        <dataType>String</dataType>
+        <expression>UPPER(
+  CASE(
+    {!$Record.Service_Type__c},
+    &quot;Dark Fiber&quot;, &quot;DF&quot;,
+    &quot;Hosted Voice&quot;, &quot;VOIC&quot;,
+    &quot;MSP Managed Services&quot;, &quot;MSP&quot;,
+    &quot;Smart Hands&quot;, &quot;SH&quot;,
+    LEFT({!$Record.Service_Type__c}, 4)
+  )
+)</expression>
+    </formulas>
+    <formulas>
+        <name>sfIdLast4</name>
+        <dataType>String</dataType>
+        <expression>UPPER(RIGHT({!$Record.Id}, 4))</expression>
+    </formulas>
+    <formulas>
+        <name>textTimeStamp</name>
+        <dataType>String</dataType>
+        <expression>SUBSTITUTE(
+TEXT(YEAR(DATEVALUE($Flow.CurrentDateTime))) &amp;
+RIGHT(&quot;00&quot; &amp; TEXT(MONTH(DATEVALUE($Flow.CurrentDateTime))),2) &amp;
+RIGHT(&quot;00&quot; &amp; TEXT(DAY(DATEVALUE($Flow.CurrentDateTime))),2) &amp;
+RIGHT(&quot;00&quot; &amp; TEXT(HOUR(TIMEVALUE($Flow.CurrentDateTime))),2) &amp;
+RIGHT(&quot;00&quot; &amp; TEXT(MINUTE(TIMEVALUE($Flow.CurrentDateTime))),2) &amp;
+RIGHT(&quot;00&quot; &amp; TEXT(SECOND(TIMEVALUE($Flow.CurrentDateTime))),2),
+&quot;0&quot;,
+&quot;&quot;
+)</expression>
+    </formulas>
+    <formulas>
+        <name>year</name>
+        <dataType>String</dataType>
+        <expression>RIGHT(TEXT(YEAR(TODAY())), 2)</expression>
+    </formulas>
+    <interviewLabel>Auto-Generate Circuit ID {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Auto-Generate Circuit ID</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Query_Duplicate_Circuit_ID</name>
+        <label>Query Duplicate Circuit ID</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Circuit_ID_Exists</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Circuit_ID__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>circuitID</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Service_Order_Line__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Assign_Circuit_ID</name>
+        <label>Assign Circuit ID</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Circuit_ID__c</field>
+            <value>
+                <elementReference>circuitID</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Assign_Random_4_Digit_Variable</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Circuit_ID__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>Service_Order_Line__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>random4Characters</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>random4Digits</name>
+        <dataType>Number</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <scale>0</scale>
+        <value>
+            <numberValue>0.0</numberValue>
+        </value>
+    </variables>
+</Flow>

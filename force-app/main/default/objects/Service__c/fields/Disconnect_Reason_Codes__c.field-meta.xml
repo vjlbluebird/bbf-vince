@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disconnect_Reason_Codes__c</fullName>
+    <label>Disconnect Reason</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Price Increase</fullName>
+                <default>false</default>
+                <label>Price Increase</label>
+            </value>
+            <value>
+                <fullName>Non-payment/Financial Difficulty</fullName>
+                <default>false</default>
+                <label>Non-payment/Financial Difficulty</label>
+            </value>
+            <value>
+                <fullName>Closing/Going out of Business/Moving Location</fullName>
+                <default>false</default>
+                <label>Closing/Going out of Business/Moving Location</label>
+            </value>
+            <value>
+                <fullName>Replaced by New BBF Circuit</fullName>
+                <default>false</default>
+                <label>Replaced by New BBF Circuit</label>
+            </value>
+            <value>
+                <fullName>Dissatisfied with Service</fullName>
+                <default>false</default>
+                <label>Dissatisfied with Service</label>
+            </value>
+            <value>
+                <fullName>Undisclosed</fullName>
+                <default>false</default>
+                <label>Undisclosed</label>
+            </value>
+            <value>
+                <fullName>Service no longer required</fullName>
+                <default>false</default>
+                <label>Service no longer required</label>
+            </value>
+            <value>
+                <fullName>Change in Ownership</fullName>
+                <default>false</default>
+                <label>Change in Ownership</label>
+            </value>
+            <value>
+                <fullName>New Service Activated</fullName>
+                <default>false</default>
+                <label>New Service Activated</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

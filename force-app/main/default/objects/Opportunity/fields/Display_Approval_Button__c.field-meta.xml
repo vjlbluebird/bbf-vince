@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Display_Approval_Button__c</fullName>
+    <formula>AND(
+	ISPICKVAL(Approval_Trigger__c, &quot;New&quot;),
+	OR(
+		CONTAINS($UserRole.Name, &quot;Channel&quot;),
+		AND(
+			RecordType.DeveloperName = &quot;Internal_Project&quot;,
+			ISPICKVAL(StageName, &quot;Opportunity Review&quot;),
+			OR(
+				$UserRole.DeveloperName = &quot;Business_Development&quot;,
+				$UserRole.DeveloperName = &quot;Carrier_Relations&quot;,
+				$UserRole.DeveloperName = &quot;Network_Engineering&quot;,
+				CONTAINS($UserRole.Name, &quot;System Administrator&quot;)
+			)
+		),
+		AND(
+			OR(
+				RecordType.DeveloperName = &quot;Enterprise_Non_Complex&quot;,
+				RecordType.DeveloperName = &quot;Enterprise_Simple&quot;,
+				RecordType.DeveloperName = &quot;Carrier_Sales_Non_Complex&quot;,
+				RecordType.DeveloperName = &quot;Carrier_Sales_Simple&quot;,
+				RecordType.DeveloperName = &quot;Carrier_Sales_Post_Install_Changes_Simple&quot;
+			),
+			ISPICKVAL(StageName, &quot;Sales Leader Review&quot;),
+			OR(
+				$UserRole.DeveloperName = &quot;Enterprise_Sales_Director&quot;,
+				$UserRole.DeveloperName = &quot;Carrier_Sales_Director&quot;,
+				$UserRole.DeveloperName = &quot;Carrier_Sales&quot;,
+				CONTAINS($UserRole.Name, &quot;System Administrator&quot;)
+			)
+		),
+		AND(
+			OR(
+				RecordType.DeveloperName = &quot;Enterprise_Complex&quot;,
+				RecordType.DeveloperName = &quot;Enterprise_Post_Install_Changes&quot;,
+				RecordType.DeveloperName = &quot;Carrier_Sales_Complex&quot;,
+				RecordType.DeveloperName = &quot;Carrier_Sales_Post_Install_Changes_Complex&quot;
+			),
+			ISPICKVAL(StageName, &quot;Final Review Sales&quot;),
+			OR(
+				$UserRole.DeveloperName = &quot;Enterprise_Sales_Director&quot;,
+				$UserRole.DeveloperName = &quot;Carrier_Sales_Director&quot;,
+				$UserRole.DeveloperName = &quot;Carrier_Sales&quot;,
+				CONTAINS($UserRole.Name, &quot;System Administrator&quot;)
+			)
+		)
+	)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Display Approval Button</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

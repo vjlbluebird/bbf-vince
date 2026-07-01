@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Active_Service_Charges</fullName>
+    <columns>NAME</columns>
+    <columns>Service__c</columns>
+    <columns>Charge_Class__c</columns>
+    <columns>Service_Type__c</columns>
+    <columns>Product__c</columns>
+    <columns>Quantity__c</columns>
+    <columns>Total_MRC__c</columns>
+    <columns>NRC__c</columns>
+    <columns>Start_Date__c</columns>
+    <columns>End_Date__c</columns>
+    <columns>Charge_Active__c</columns>
+    <columns>Existing_MRC__c</columns>
+    <columns>Existing_MRC_COGS__c</columns>
+    <columns>Existing_MRC_Net__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Charge_Active__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <filters>
+        <field>Existing_MRC_COGS__c</field>
+        <operation>notEqual</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>Existing_MRC_COGS__c</field>
+        <operation>notEqual</operation>
+    </filters>
+    <label>Active Service Charges</label>
+</ListView>

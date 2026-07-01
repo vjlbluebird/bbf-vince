@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Post_Install_Changes</fullName>
+    <active>true</active>
+    <description>Please select a Post-Install Change Type. You may also be required to select a Post-Install Change Sub-Type if applicable.</description>
+    <errorConditionFormula>OR(
+    AND(
+        OR(
+            TEXT(Opportunity_Type__c) = &quot;Enterprise Post-Install Changes&quot;,
+            TEXT(Opportunity_Type__c) = &quot;Carrier Sales Post-Install Changes&quot;
+        ),
+        ISBLANK(TEXT(Post_Install_Change_Type__c))
+    ),
+    AND(
+        TEXT(Post_Install_Change_Type__c) = &quot;Change&quot;,
+        ISBLANK(TEXT(Post_Install_Change_Sub_Type__c))
+    )
+)
+&amp;&amp;
+NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;))</errorConditionFormula>
+    <errorMessage>Please select a Post-Install Change Type. You may also be required to select a Post-Install Change Sub-Type if applicable.</errorMessage>
+</ValidationRule>

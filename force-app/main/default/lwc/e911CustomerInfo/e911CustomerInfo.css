@@ -1,0 +1,31 @@
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.verticalSpace {
+    margin-bottom: 1rem;
+}
+
+.contact-text {
+    text-align: center;
+}
+
+.contactLink {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.supportButton {
+    display: inline-block;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.25rem;
+    background: #0176d3;
+}
+
+.supportButtonLink {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}

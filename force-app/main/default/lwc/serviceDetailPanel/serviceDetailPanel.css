@@ -1,0 +1,8 @@
+.detail-field {
+    margin-bottom: 1rem;
+}
+
+.status-row {
+    display: flex;
+    align-items: center;
+}

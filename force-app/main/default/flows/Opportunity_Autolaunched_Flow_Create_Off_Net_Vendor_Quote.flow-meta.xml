@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <interviewLabel>Opportunity: After {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Opportunity: Autolaunched Flow: Create Off Net Vendor Quote</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>GenerateOffNetVendorQuote</name>
+        <label>GenerateOffNetVendorQuote</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Triggering_Opportunity</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Opportunity__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status__c</field>
+            <value>
+                <stringValue>New (default)</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Off_Net_Vendor_Quotes__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordUpdates>
+        <name>Update_Triggering_Opportunity</name>
+        <label>Update Triggering Opportunity</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Off_Net_Vendor_Quote__c</field>
+            <value>
+                <elementReference>GenerateOffNetVendorQuote.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>GenerateOffNetVendorQuote</targetReference>
+        </connector>
+        <filterLogic>1 AND (3 OR 8) AND 4 AND (2 OR (5 AND 6 AND 7))</filterLogic>
+        <filters>
+            <field>Off_Net_Vendor_Quote__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>StageName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Sales Engineering Review</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Service_Access_Build__c</field>
+            <operator>Contains</operator>
+            <value>
+                <stringValue>Off-Net</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>StageName</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Opportunity_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Internal Project</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>StageName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Opportunity Review</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Sub_Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Carrier Relations Review</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Service_Access_Build__c</field>
+            <operator>Contains</operator>
+            <value>
+                <stringValue>Network Off-Net</stringValue>
+            </value>
+        </filters>
+        <object>Opportunity</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>740</triggerOrder>
+</Flow>

@@ -1,0 +1,22 @@
+.headline {
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    padding-top: 5px;
+}
+
+.brand {
+    color: #007dc3;
+}
+
+.error-headline {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    padding-top: 5px;
+}
+
+.error-subtext {
+    text-align: center;
+    font-size: 15px;
+}

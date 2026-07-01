@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Growth_Term__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISBLANK(Previous_Expiration_Date__c), (Contract_Term__c / 12), IF(ISBLANK(Commissions_Start_Date__c), 0, IF(ISBLANK(End_Date__c), 0, IF( Commissions_Start_Date__c &gt;= Previous_Expiration_Date__c, (Contract_Term__c / 12), FLOOR(( ((End_Date__c - Previous_Expiration_Date__c ) + (Previous_Expiration_Date__c - Commissions_Start_Date__c)) / 365 )) ) ) ) )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The term in years that applies to the Growth MRC. If new sale then it is the full term. If not a new sale, then if it is for an expired contract then it is the full term, otherwise it is (# days left in the current term + # days added on) rounded down in years.</inlineHelpText>
+    <label>Growth Term</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

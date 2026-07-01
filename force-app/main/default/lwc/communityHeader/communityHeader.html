@@ -1,0 +1,22 @@
+<template>
+    <div class="header-container">
+        <template if:true={hasAccountName}>
+            <div class="headline">Hello {accountName}!</div>
+            <div class="headline brand">
+                Welcome to Bluebird Fiber — now united with Everstream.
+            </div>
+            <div class="headline brand">
+                You'll continue to receive the same reliable service and support, now backed by an expanded network and resources.
+            </div>
+        </template>
+
+        <template if:false={hasAccountName}>
+            <div class="error-headline">
+                We seem to be experiencing technical difficulties at this time.
+            </div>
+            <div class="error-subtext">
+                The Everstream portal support team has been notified.
+            </div>
+        </template>
+    </div>
+</template>

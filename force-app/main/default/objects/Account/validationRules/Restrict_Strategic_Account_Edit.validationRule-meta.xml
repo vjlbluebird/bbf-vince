@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Strategic_Account_Edit</fullName>
+    <active>true</active>
+    <description>Prevents non-leadership users from modifying the Strategic Account field. Allows updates only by Sales Director, Leadership, System Administrators, and API integration users.</description>
+    <errorConditionFormula>AND(
+    ISCHANGED(Strategic_Account__c),
+    NOT(
+        OR(
+            $UserRole.Name = &quot;Sales Director&quot;,
+            $UserRole.Name = &quot;Leadership&quot;,
+            CASESAFEID($User.Id) = &quot;005cv0000072A7tAAE&quot;,
+            $Profile.Name = &quot;System Administrator&quot;,
+            $Profile.Name = &quot;Minimum Access - API Only Integrations&quot;
+        )
+    )
+)</errorConditionFormula>
+    <errorDisplayField>Strategic_Account__c</errorDisplayField>
+    <errorMessage>Only Sales Leadership can update Strategic Account.</errorMessage>
+</ValidationRule>

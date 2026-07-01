@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Activity_Type__c</fullName>
+    <label>Activity Type</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>CAP/CLEC</fullName>
+                <default>false</default>
+                <label>CAP/CLEC</label>
+            </value>
+            <value>
+                <fullName>Coaxial Cable</fullName>
+                <default>false</default>
+                <label>Coaxial Cable</label>
+            </value>
+            <value>
+                <fullName>Incumbent LEC</fullName>
+                <default>false</default>
+                <label>Incumbent LEC</label>
+            </value>
+            <value>
+                <fullName>Interconnected VoIP</fullName>
+                <default>false</default>
+                <label>Interconnected VoIP</label>
+            </value>
+            <value>
+                <fullName>Local Reseller</fullName>
+                <default>false</default>
+                <label>Local Reseller</label>
+            </value>
+            <value>
+                <fullName>Operator Service Provider</fullName>
+                <default>false</default>
+                <label>Operator Service Provider</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Paging &amp; Messaging</fullName>
+                <default>false</default>
+                <label>Paging &amp; Messaging</label>
+            </value>
+            <value>
+                <fullName>Payphone Service Provider</fullName>
+                <default>false</default>
+                <label>Payphone Service Provider</label>
+            </value>
+            <value>
+                <fullName>Prepaid Card</fullName>
+                <default>false</default>
+                <label>Prepaid Card</label>
+            </value>
+            <value>
+                <fullName>Private Service Provider</fullName>
+                <default>false</default>
+                <label>Private Service Provider</label>
+            </value>
+            <value>
+                <fullName>Satellite Service Provider</fullName>
+                <default>false</default>
+                <label>Satellite Service Provider</label>
+            </value>
+            <value>
+                <fullName>Shared Tenant Service Provider/Building LEC</fullName>
+                <default>false</default>
+                <label>Shared Tenant Service Provider/Building LEC</label>
+            </value>
+            <value>
+                <fullName>SMR (dispatch)</fullName>
+                <default>false</default>
+                <label>SMR (dispatch)</label>
+            </value>
+            <value>
+                <fullName>Toll Reseller</fullName>
+                <default>false</default>
+                <label>Toll Reseller</label>
+            </value>
+            <value>
+                <fullName>Wireless Data</fullName>
+                <default>false</default>
+                <label>Wireless Data</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

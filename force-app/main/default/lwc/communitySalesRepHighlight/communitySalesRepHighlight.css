@@ -1,0 +1,78 @@
+:host {
+    font-size: 1.1em;
+    color: #222222;
+    display: block;
+}
+
+.representativeCard {
+    height: 440px;
+    width: 100%;
+    display: table;
+    box-shadow: 5px 5px 5px 0 rgba(227, 227, 227, 1);
+}
+
+.representativeCardContents {
+    display: table-cell;
+    padding-top: 20px;
+    vertical-align: top;
+    position: relative;
+}
+
+.contactLink {
+    text-decoration: underline;
+    color: #333333;
+}
+
+.title {
+    font-size: 20px;
+    padding: 10px;
+    text-align: center;
+    margin: 0 0 18px 0;
+}
+
+.profileInfoBox {
+    width: 300px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    min-height: 110px;
+}
+
+.fallbackInfoBox {
+    margin: auto;
+    display: flex;
+    align-items: center;
+    min-height: 110px;
+}
+
+.profilePhotoBox {
+    margin: 10px 0;
+    padding-right: 0;
+    width: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profilePhoto {
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border: 1px solid #acadaf;
+    padding: 5px;
+    background-color: #eed;
+    box-shadow: 4px 8px 10px #acadaf;
+}
+
+.repRow {
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+.spinnerContainer {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.35);
+}

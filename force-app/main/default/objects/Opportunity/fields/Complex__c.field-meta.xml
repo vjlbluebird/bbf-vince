@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Complex__c</fullName>
+    <description>Converts Opportunity to a Complex Record Type when Stage is advanced to SE Review. 
+
+Occurs when the Opportunity has an Off-Net Service Access Build, or the Total CapEx is greater than $260,000, or has a Service Type of Dark Fiber.</description>
+    <formula>OR(
+    INCLUDES(Service_Access_Build__c, &quot;Off-Net&quot;),
+    INCLUDES(Service_Type__c, &quot;Dark Fiber&quot;),
+    Total_CapEx__c &gt; 260000
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Converts Opportunity to a Complex Record Type when Stage is advanced to SE Review. 
+
+Occurs when the Opportunity has an Off-Net Service Access Build, or the Total CapEx is greater than $260,000, or has a Service Type of Dark Fiber.</inlineHelpText>
+    <label>Complex</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

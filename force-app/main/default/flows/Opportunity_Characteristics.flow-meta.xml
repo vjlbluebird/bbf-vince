@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <formulas>
+        <name>targetRecordType</name>
+        <dataType>String</dataType>
+        <expression>IF(
+    AND(
+        TEXT({!$Record.Opportunity_Type__c}) = &quot;Enterprise New&quot;,
+        {!$Record.Complex__c} = TRUE
+    ),
+    &quot;Enterprise_Complex&quot;,
+    IF(
+        AND(
+            TEXT({!$Record.Opportunity_Type__c}) = &quot;Enterprise New&quot;,
+            {!$Record.Simple__c} = TRUE
+        ),
+        &quot;Enterprise_Simple&quot;,
+        IF(
+            AND(
+                TEXT({!$Record.Opportunity_Type__c}) = &quot;Enterprise New&quot;,
+                {!$Record.Non_Complex__c} = TRUE
+            ),
+            &quot;Enterprise_Non_Complex&quot;,
+            IF(
+                AND(
+                    TEXT({!$Record.Opportunity_Type__c}) = &quot;Carrier Sales New&quot;,
+                    {!$Record.Complex__c} = TRUE
+                ),
+                &quot;Carrier_Sales_Complex&quot;,
+                IF(
+                    AND(
+                        TEXT({!$Record.Opportunity_Type__c}) = &quot;Carrier Sales New&quot;,
+                        {!$Record.Simple__c} = TRUE
+                    ),
+                    &quot;Carrier_Sales_Simple&quot;,
+                    IF(
+                        AND(
+                            TEXT({!$Record.Opportunity_Type__c}) = &quot;Carrier Sales New&quot;,
+                            {!$Record.Non_Complex__c} = TRUE
+                        ),
+                        &quot;Carrier_Sales_Non_Complex&quot;,
+                        &quot;New_Opportunity&quot;
+                    )
+                )
+            )
+        )
+    )
+)</expression>
+    </formulas>
+    <interviewLabel>Opportunity Characteristics {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Opportunity Characteristics</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Target_Record_Type</name>
+        <label>Get Target Record Type</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Update_Opportunity</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>targetRecordType</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>RecordType</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Opportunity</name>
+        <label>Update Opportunity</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>RecordTypeId</field>
+            <value>
+                <elementReference>Get_Target_Record_Type.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Target_Record_Type</targetReference>
+        </connector>
+        <filterLogic>(1 OR 2) AND 3 AND 4</filterLogic>
+        <filters>
+            <field>Opportunity_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Enterprise New</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Opportunity_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Carrier Sales New</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>StageName</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>StageName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Sales Leader Review</stringValue>
+            </value>
+        </filters>
+        <object>Opportunity</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>820</triggerOrder>
+    <variables>
+        <name>updateServiceDetails</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Service_Detail__c</objectType>
+    </variables>
+</Flow>

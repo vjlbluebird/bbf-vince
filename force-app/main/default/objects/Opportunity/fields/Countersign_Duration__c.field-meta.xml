@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Countersign_Duration__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    AND(
+        ISBLANK(Customer_Executed_Date__c),
+        ISBLANK(Closed_Won_Complete_Date__c)
+    ),
+    0,
+    IF(
+        ISBLANK(Closed_Won_Complete_Date__c),
+        CEILING(
+            (NOW() - Customer_Executed_Date__c) * 24 * 100
+        ) / 100,
+        CEILING(
+            (Closed_Won_Complete_Date__c - Customer_Executed_Date__c) * 24 * 100
+        ) / 100
+    ) / 24
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Countersign Duration</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

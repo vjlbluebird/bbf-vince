@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Location2__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Location2</label>
+    <referenceTo>Location</referenceTo>
+    <relationshipLabel>Vendor Quotes Lines (Location2)</relationshipLabel>
+    <relationshipName>Vendor_Quotes_Lines</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

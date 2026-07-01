@@ -1,0 +1,44 @@
+<template>
+    <div class="slds-p-horizontal_small">
+        <div class="c-container">
+            <lightning-layout vertical-align="center">
+                <lightning-layout-item padding="around-small">
+                    <span class="subjectHead">
+                        <p class="header-title">{headerTitle}</p>
+                        <div class="recordName">{service.name}</div>
+                    </span>
+                </lightning-layout-item>
+            </lightning-layout>
+        </div>
+    </div>
+
+    <template if:true={showProgressIndicator}>
+        <div class="progress-wrapper">
+            <lightning-progress-indicator
+                current-step={currentStep}
+                type="path"
+                variant="shaded"
+            >
+                <template for:each={steps} for:item="step">
+                    <lightning-progress-step
+                        key={step}
+                        label={step}
+                        value={step}
+                    >
+                    </lightning-progress-step>
+                </template>
+            </lightning-progress-indicator>
+            <div class="overlayProgressBar"></div>
+        </div>
+    </template>
+
+    <template if:true={spinner}>
+        <div class="spinner-wrapper">
+            <lightning-spinner
+                alternative-text="Loading"
+                size="large"
+                variant="brand"
+            ></lightning-spinner>
+        </div>
+    </template>
+</template>

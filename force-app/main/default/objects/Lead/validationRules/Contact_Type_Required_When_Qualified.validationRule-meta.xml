@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact_Type_Required_When_Qualified</fullName>
+    <active>true</active>
+    <description>When a Lead is Qualified, the Contact Type must be set.</description>
+    <errorConditionFormula>AND(
+  ISPICKVAL(Status, &apos;Qualified&apos;),
+  ISBLANK(Contact_Type__c)
+)</errorConditionFormula>
+    <errorMessage>When a Lead is Qualified, the Contact Type must be set.</errorMessage>
+</ValidationRule>

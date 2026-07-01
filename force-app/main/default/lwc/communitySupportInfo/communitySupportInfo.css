@@ -1,0 +1,62 @@
+:host {
+    font-size: 1.1em;
+    color: #222222;
+}
+
+.contactCard {
+    height: 440px;
+    width: 100%;
+    display: table;
+    box-shadow: 5px 5px 5px 0 rgba(227, 227, 227, 1);
+}
+
+.contactCardContents {
+    display: table-cell;
+    padding-top: 20px;
+    vertical-align: top;
+}
+
+.title {
+    font-size: 20px;
+    padding: 10px;
+    text-align: center;
+    margin: 0;
+}
+
+.twentyFourSeven {
+    color: #990098;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.contactLink {
+    text-decoration: underline;
+    color: #333333;
+}
+
+.supportButton {
+    padding: 25px 0 10px 0;
+}
+
+.supportButtonLink {
+    color: white;
+    text-decoration: none;
+    padding: 8px 50px;
+    background-color: #007dc3;
+    font-weight: bold;
+    border-radius: 0.25rem;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.1);
+    display: inline-block;
+}
+
+.verticalSpace {
+    padding: 1px 0;
+}
+
+.textCenter {
+    text-align: center;
+}
+
+.introSpacing {
+    margin-top: 1rem;
+}

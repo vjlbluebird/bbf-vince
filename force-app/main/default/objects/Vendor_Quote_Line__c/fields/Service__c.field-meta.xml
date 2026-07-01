@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service__c</fullName>
+    <label>Service</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Cross Connect</fullName>
+                <default>false</default>
+                <label>Cross Connect</label>
+            </value>
+            <value>
+                <fullName>Dark Fiber; Data Center</fullName>
+                <default>false</default>
+                <label>Dark Fiber; Data Center</label>
+            </value>
+            <value>
+                <fullName>Metro/Ethernet (default)</fullName>
+                <default>true</default>
+                <label>Metro/Ethernet (default)</label>
+            </value>
+            <value>
+                <fullName>Internet</fullName>
+                <default>false</default>
+                <label>Internet</label>
+            </value>
+            <value>
+                <fullName>NNI</fullName>
+                <default>false</default>
+                <label>NNI</label>
+            </value>
+            <value>
+                <fullName>Point to Point</fullName>
+                <default>false</default>
+                <label>Point to Point</label>
+            </value>
+            <value>
+                <fullName>TDM</fullName>
+                <default>false</default>
+                <label>TDM</label>
+            </value>
+            <value>
+                <fullName>Voice</fullName>
+                <default>false</default>
+                <label>Voice</label>
+            </value>
+            <value>
+                <fullName>Wave</fullName>
+                <default>false</default>
+                <label>Wave</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

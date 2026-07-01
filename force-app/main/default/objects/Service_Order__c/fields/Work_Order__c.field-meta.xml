@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Work_Order__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>BC Business Central Accounting-level Work Order # / Job #. SE creates SO Service Order in Salesforce, automatically creating an SOL Service Order Line for each circuit in the opportunity/deal. When SE does this, Accounting receives a Salesforce task to create the Work Order # / Job #. Done if there are any ISP / equipment or OSP costs. Accounting then sends the WO#/Job# to SD/ISP/OSP and updates that field here on the SO Service Order.</inlineHelpText>
+    <label>Work Order #</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Problem_and_Pain_Description__c</fullName>
+    <description>What customer problem is being solved and why is it compelling?</description>
+    <inlineHelpText>What customer problem is being solved and why is it compelling?</inlineHelpText>
+    <label>Problem &amp; Pain Description</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>TextArea</type>
+</CustomField>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <interviewLabel>Opportunity - Create BAN {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Opportunity - Create New BAN</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_New_Billing_Account_Number</name>
+        <label>Create New Billing Account Number</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Opportunity_with_BAN</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Account__c</field>
+            <value>
+                <elementReference>$Record.Account.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>busUnit__c</field>
+            <value>
+                <elementReference>$Record.Business_Unit__c</elementReference>
+            </value>
+        </inputAssignments>
+        <object>BAN__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordUpdates>
+        <name>Update_Opportunity_with_BAN</name>
+        <label>Update Opportunity with BAN</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>Billing_Account_Number__c</field>
+            <value>
+                <elementReference>Create_New_Billing_Account_Number.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>New_BAN_Required__c</field>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Create_New_Billing_Account_Number</targetReference>
+        </connector>
+        <filterFormula>ISPICKVAL({!$Record.StageName}, &quot;Closed Won&quot;) 
+&amp;&amp; {!$Record.New_BAN_Required__c} 
+&amp;&amp; {!$Record.Billing_Account_Number__r.Id} = &quot;&quot;
+&amp;&amp; (IsNew() || ISCHANGED({!$Record.StageName}))</filterFormula>
+        <object>Opportunity</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <triggerOrder>500</triggerOrder>
+</Flow>

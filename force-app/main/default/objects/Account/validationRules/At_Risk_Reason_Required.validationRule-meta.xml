@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>At_Risk_Reason_Required</fullName>
+    <active>true</active>
+    <description>Enforces the &quot;At Risk Reason&quot; Field when &quot;At Risk&quot; is true</description>
+    <errorConditionFormula>AND(At_Risk__c = true, At_Risk_Reason__c = &apos;&apos;)</errorConditionFormula>
+    <errorDisplayField>At_Risk_Reason__c</errorDisplayField>
+    <errorMessage>The &quot;At Risk Reason&quot; should be provided when the Account is marked &quot;At Risk&quot;</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_reason_when_not_completed</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  ISPICKVAL(Status, &quot;Cannot Complete&quot;),
+  ISBLANK(TEXT( Not_Completed_Reason__c ))
+)</errorConditionFormula>
+    <errorDisplayField>Not_Completed_Reason__c</errorDisplayField>
+    <errorMessage>Not Complete Reason is required when Status is Cannot Complete</errorMessage>
+</ValidationRule>

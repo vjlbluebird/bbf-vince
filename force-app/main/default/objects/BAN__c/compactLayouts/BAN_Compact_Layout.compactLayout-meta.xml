@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BAN_Compact_Layout</fullName>
+    <fields>BAN_Description__c</fields>
+    <fields>Name</fields>
+    <fields>Num_Active_Services_Without_Charges__c</fields>
+    <fields>Num_Active_Services_With_Charges__c</fields>
+    <fields>Num_Inactive_Services__c</fields>
+    <fields>BAN_Team_Manager__c</fields>
+    <fields>Account__c</fields>
+    <label>BAN Compact Layout</label>
+</CompactLayout>

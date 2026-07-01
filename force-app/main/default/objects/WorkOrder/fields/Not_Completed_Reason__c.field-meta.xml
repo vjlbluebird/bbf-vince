@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Not_Completed_Reason__c</fullName>
+    <label>Not Completed Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No Access</fullName>
+                <default>false</default>
+                <label>No Access</label>
+            </value>
+            <value>
+                <fullName>No Power</fullName>
+                <default>false</default>
+                <label>No Power</label>
+            </value>
+            <value>
+                <fullName>Wrong Equipment</fullName>
+                <default>false</default>
+                <label>Wrong Equipment</label>
+            </value>
+            <value>
+                <fullName>DIA Issue</fullName>
+                <default>false</default>
+                <label>DIA Issue</label>
+            </value>
+            <value>
+                <fullName>Engineering Issue</fullName>
+                <default>false</default>
+                <label>Engineering Issue</label>
+            </value>
+            <value>
+                <fullName>Trouble Ticket</fullName>
+                <default>false</default>
+                <label>Trouble Ticket</label>
+            </value>
+            <value>
+                <fullName>Customer Site Not Ready</fullName>
+                <default>false</default>
+                <label>Customer Site Not Ready</label>
+            </value>
+            <value>
+                <fullName>Customer Request Reschedule</fullName>
+                <default>false</default>
+                <label>Customer Request Reschedule</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

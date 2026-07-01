@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project_202606_35769_IU_Health_5_Site</fullName>
+    <columns>Opportunity__c</columns>
+    <columns>Account__c</columns>
+    <columns>Off_Net_Vendor_Quote__c</columns>
+    <columns>NAME</columns>
+    <columns>Related_Quote_Line__c</columns>
+    <columns>Bandwidth__c</columns>
+    <columns>Term__c</columns>
+    <columns>Vendor_MRC__c</columns>
+    <columns>Vendor_NRC__c</columns>
+    <columns>Location1__c</columns>
+    <columns>Location2__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Opportunity__c</field>
+        <operation>equals</operation>
+        <value>New - (5) - Off-Net - 1G - DIA - Indiana University Health</value>
+    </filters>
+    <filters>
+        <field>Primary_Quote__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Project #  202606-35769 IU Health 5 Site</label>
+</ListView>

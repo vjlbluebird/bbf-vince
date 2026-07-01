@@ -1,0 +1,989 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Root_Cause__c</fullName>
+    <label>Root Cause</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Status</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>911 Issue</fullName>
+                <default>false</default>
+                <label>911 Issue</label>
+            </value>
+            <value>
+                <fullName>Access Hours - Scheduling</fullName>
+                <default>false</default>
+                <label>Access Hours - Scheduling</label>
+            </value>
+            <value>
+                <fullName>Access Level Change Request</fullName>
+                <default>false</default>
+                <label>Access Level Change Request</label>
+            </value>
+            <value>
+                <fullName>Access Point Reporting</fullName>
+                <default>false</default>
+                <label>Access Point Reporting</label>
+            </value>
+            <value>
+                <fullName>Accounts</fullName>
+                <default>false</default>
+                <label>Accounts</label>
+            </value>
+            <value>
+                <fullName>Accounts Receivable</fullName>
+                <default>false</default>
+                <label>Accounts Receivable</label>
+            </value>
+            <value>
+                <fullName>Add / Remove from Monitoring</fullName>
+                <default>false</default>
+                <label>Add / Remove from Monitoring</label>
+            </value>
+            <value>
+                <fullName>Add / Remove from Vision Metrics</fullName>
+                <default>false</default>
+                <label>Add / Remove from Vision Metrics</label>
+            </value>
+            <value>
+                <fullName>Add Core Devices to Monitoring</fullName>
+                <default>false</default>
+                <label>Add Core Devices to Monitoring</label>
+            </value>
+            <value>
+                <fullName>Add User</fullName>
+                <default>false</default>
+                <label>Add User</label>
+            </value>
+            <value>
+                <fullName>Badge Disable</fullName>
+                <default>false</default>
+                <label>Badge Disable</label>
+            </value>
+            <value>
+                <fullName>Badge Fulfillment</fullName>
+                <default>false</default>
+                <label>Badge Fulfillment</label>
+            </value>
+            <value>
+                <fullName>Badge Not Working</fullName>
+                <default>false</default>
+                <label>Badge Not Working</label>
+            </value>
+            <value>
+                <fullName>Call Queue Update</fullName>
+                <default>false</default>
+                <label>Call Queue Update</label>
+            </value>
+            <value>
+                <fullName>Can&apos;t Make Calls</fullName>
+                <default>false</default>
+                <label>Can&apos;t Make Calls</label>
+            </value>
+            <value>
+                <fullName>Can&apos;t Make or Receive Calls</fullName>
+                <default>false</default>
+                <label>Can&apos;t Make or Receive Calls</label>
+            </value>
+            <value>
+                <fullName>Can&apos;t Receive Calls</fullName>
+                <default>false</default>
+                <label>Can&apos;t Receive Calls</label>
+            </value>
+            <value>
+                <fullName>Can&apos;t Receive Fax</fullName>
+                <default>false</default>
+                <label>Can&apos;t Receive Fax</label>
+            </value>
+            <value>
+                <fullName>Can&apos;t Send Fax</fullName>
+                <default>false</default>
+                <label>Can&apos;t Send Fax</label>
+            </value>
+            <value>
+                <fullName>Circuit and Environment Reporting</fullName>
+                <default>false</default>
+                <label>Circuit and Environment Reporting</label>
+            </value>
+            <value>
+                <fullName>Circuit Over Utilization / Packet Loss / Slow Speed</fullName>
+                <default>false</default>
+                <label>Circuit Over Utilization / Packet Loss / Slow Speed</label>
+            </value>
+            <value>
+                <fullName>Circuit Support</fullName>
+                <default>false</default>
+                <label>Circuit Support</label>
+            </value>
+            <value>
+                <fullName>Circuit Testing Failure</fullName>
+                <default>false</default>
+                <label>Circuit Testing Failure</label>
+            </value>
+            <value>
+                <fullName>Circuit Utilization Report</fullName>
+                <default>false</default>
+                <label>Circuit Utilization Report</label>
+            </value>
+            <value>
+                <fullName>Configuration Change</fullName>
+                <default>false</default>
+                <label>Configuration Change</label>
+            </value>
+            <value>
+                <fullName>Configuration Change Request</fullName>
+                <default>false</default>
+                <label>Configuration Change Request</label>
+            </value>
+            <value>
+                <fullName>Connectivity Issue</fullName>
+                <default>false</default>
+                <label>Connectivity Issue</label>
+            </value>
+            <value>
+                <fullName>Core</fullName>
+                <default>false</default>
+                <label>Core</label>
+            </value>
+            <value>
+                <fullName>Core / Transport</fullName>
+                <default>false</default>
+                <label>Core / Transport</label>
+            </value>
+            <value>
+                <fullName>CPE</fullName>
+                <default>false</default>
+                <label>CPE</label>
+            </value>
+            <value>
+                <fullName>Customer Change Request</fullName>
+                <default>false</default>
+                <label>Customer Change Request</label>
+            </value>
+            <value>
+                <fullName>Customer Education</fullName>
+                <default>false</default>
+                <label>Customer Education</label>
+            </value>
+            <value>
+                <fullName>Data Input Error</fullName>
+                <default>false</default>
+                <label>Data Input Error</label>
+            </value>
+            <value>
+                <fullName>DDoS Attack - Non-Subscriber</fullName>
+                <default>false</default>
+                <label>DDoS Attack - Non-Subscriber</label>
+            </value>
+            <value>
+                <fullName>DDoS Attack - Subscriber</fullName>
+                <default>false</default>
+                <label>DDoS Attack - Subscriber</label>
+            </value>
+            <value>
+                <fullName>Device Configuration Lost</fullName>
+                <default>false</default>
+                <label>Device Configuration Lost</label>
+            </value>
+            <value>
+                <fullName>Device Reporting</fullName>
+                <default>false</default>
+                <label>Device Reporting</label>
+            </value>
+            <value>
+                <fullName>Disconnect</fullName>
+                <default>false</default>
+                <label>Disconnect</label>
+            </value>
+            <value>
+                <fullName>Dispatch</fullName>
+                <default>false</default>
+                <label>Dispatch</label>
+            </value>
+            <value>
+                <fullName>Dispatch Request</fullName>
+                <default>false</default>
+                <label>Dispatch Request</label>
+            </value>
+            <value>
+                <fullName>Early Disconnect</fullName>
+                <default>false</default>
+                <label>Early Disconnect</label>
+            </value>
+            <value>
+                <fullName>Edit User</fullName>
+                <default>false</default>
+                <label>Edit User</label>
+            </value>
+            <value>
+                <fullName>Faulty Radio</fullName>
+                <default>false</default>
+                <label>Faulty Radio</label>
+            </value>
+            <value>
+                <fullName>Feature Change Request</fullName>
+                <default>false</default>
+                <label>Feature Change Request</label>
+            </value>
+            <value>
+                <fullName>Feature Request</fullName>
+                <default>false</default>
+                <label>Feature Request</label>
+            </value>
+            <value>
+                <fullName>Fiber Cut</fullName>
+                <default>false</default>
+                <label>Fiber Cut</label>
+            </value>
+            <value>
+                <fullName>Fiber Damage</fullName>
+                <default>false</default>
+                <label>Fiber Damage</label>
+            </value>
+            <value>
+                <fullName>Finance</fullName>
+                <default>false</default>
+                <label>Finance</label>
+            </value>
+            <value>
+                <fullName>Forgot Password / PIN</fullName>
+                <default>false</default>
+                <label>Forgot Password / PIN</label>
+            </value>
+            <value>
+                <fullName>General Question</fullName>
+                <default>false</default>
+                <label>General Question</label>
+            </value>
+            <value>
+                <fullName>Guest WIFI Management</fullName>
+                <default>false</default>
+                <label>Guest WIFI Management</label>
+            </value>
+            <value>
+                <fullName>Hardware Failure</fullName>
+                <default>false</default>
+                <label>Hardware Failure</label>
+            </value>
+            <value>
+                <fullName>International Dialing</fullName>
+                <default>false</default>
+                <label>International Dialing</label>
+            </value>
+            <value>
+                <fullName>Invoice</fullName>
+                <default>false</default>
+                <label>Invoice</label>
+            </value>
+            <value>
+                <fullName>Light Levels out of range</fullName>
+                <default>false</default>
+                <label>Light Levels out of range</label>
+            </value>
+            <value>
+                <fullName>Low Hanging Cable</fullName>
+                <default>false</default>
+                <label>Low Hanging Cable</label>
+            </value>
+            <value>
+                <fullName>Maintenance</fullName>
+                <default>false</default>
+                <label>Maintenance</label>
+            </value>
+            <value>
+                <fullName>Management Failure</fullName>
+                <default>false</default>
+                <label>Management Failure</label>
+            </value>
+            <value>
+                <fullName>MGMT Route Failure</fullName>
+                <default>false</default>
+                <label>MGMT Route Failure</label>
+            </value>
+            <value>
+                <fullName>MSP - Access Point / WIFI</fullName>
+                <default>false</default>
+                <label>MSP - Access Point / WIFI</label>
+            </value>
+            <value>
+                <fullName>MSP - Firewall / Router</fullName>
+                <default>false</default>
+                <label>MSP - Firewall / Router</label>
+            </value>
+            <value>
+                <fullName>MSP - PDU / UPS</fullName>
+                <default>false</default>
+                <label>MSP - PDU / UPS</label>
+            </value>
+            <value>
+                <fullName>MSP - Switch</fullName>
+                <default>false</default>
+                <label>MSP - Switch</label>
+            </value>
+            <value>
+                <fullName>MSP - VLAN</fullName>
+                <default>false</default>
+                <label>MSP - VLAN</label>
+            </value>
+            <value>
+                <fullName>MSP - VPN</fullName>
+                <default>false</default>
+                <label>MSP - VPN</label>
+            </value>
+            <value>
+                <fullName>N/A</fullName>
+                <default>false</default>
+                <label>N/A</label>
+            </value>
+            <value>
+                <fullName>NAT Policy Change / Update</fullName>
+                <default>false</default>
+                <label>NAT Policy Change / Update</label>
+            </value>
+            <value>
+                <fullName>Network Diversity Study</fullName>
+                <default>false</default>
+                <label>Network Diversity Study</label>
+            </value>
+            <value>
+                <fullName>Network Performance Report</fullName>
+                <default>false</default>
+                <label>Network Performance Report</label>
+            </value>
+            <value>
+                <fullName>Not Resolving</fullName>
+                <default>false</default>
+                <label>Not Resolving</label>
+            </value>
+            <value>
+                <fullName>No Trouble Found - Charge</fullName>
+                <default>false</default>
+                <label>No Trouble Found - Charge</label>
+            </value>
+            <value>
+                <fullName>No Trouble Found - No Charge</fullName>
+                <default>false</default>
+                <label>No Trouble Found - No Charge</label>
+            </value>
+            <value>
+                <fullName>One Way Audio</fullName>
+                <default>false</default>
+                <label>One Way Audio</label>
+            </value>
+            <value>
+                <fullName>Optic Failure</fullName>
+                <default>false</default>
+                <label>Optic Failure</label>
+            </value>
+            <value>
+                <fullName>OSP</fullName>
+                <default>false</default>
+                <label>OSP</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Outage</fullName>
+                <default>false</default>
+                <label>Outage</label>
+            </value>
+            <value>
+                <fullName>Outbound Call</fullName>
+                <default>false</default>
+                <label>Outbound Call</label>
+            </value>
+            <value>
+                <fullName>Phone / Hardware Issues</fullName>
+                <default>false</default>
+                <label>Phone / Hardware Issues</label>
+            </value>
+            <value>
+                <fullName>Port Assignment</fullName>
+                <default>false</default>
+                <label>Port Assignment</label>
+            </value>
+            <value>
+                <fullName>Port Forwarding Request</fullName>
+                <default>false</default>
+                <label>Port Forwarding Request</label>
+            </value>
+            <value>
+                <fullName>Port Turn-UP/Down</fullName>
+                <default>false</default>
+                <label>Port Turn-UP/Down</label>
+            </value>
+            <value>
+                <fullName>Power Alerts</fullName>
+                <default>false</default>
+                <label>Power Alerts</label>
+            </value>
+            <value>
+                <fullName>Power Failure</fullName>
+                <default>false</default>
+                <label>Power Failure</label>
+            </value>
+            <value>
+                <fullName>Property Damage</fullName>
+                <default>false</default>
+                <label>Property Damage</label>
+            </value>
+            <value>
+                <fullName>Provisioning</fullName>
+                <default>false</default>
+                <label>Provisioning</label>
+            </value>
+            <value>
+                <fullName>Record Change Request</fullName>
+                <default>false</default>
+                <label>Record Change Request</label>
+            </value>
+            <value>
+                <fullName>RFC Failure</fullName>
+                <default>false</default>
+                <label>RFC Failure</label>
+            </value>
+            <value>
+                <fullName>Sales</fullName>
+                <default>false</default>
+                <label>Sales</label>
+            </value>
+            <value>
+                <fullName>Service Delivery</fullName>
+                <default>false</default>
+                <label>Service Delivery</label>
+            </value>
+            <value>
+                <fullName>Services Provided Information</fullName>
+                <default>false</default>
+                <label>Services Provided Information</label>
+            </value>
+            <value>
+                <fullName>SIP Binding</fullName>
+                <default>false</default>
+                <label>SIP Binding</label>
+            </value>
+            <value>
+                <fullName>SMS Issue</fullName>
+                <default>false</default>
+                <label>SMS Issue</label>
+            </value>
+            <value>
+                <fullName>SS7 Issue</fullName>
+                <default>false</default>
+                <label>SS7 Issue</label>
+            </value>
+            <value>
+                <fullName>SSID Password - Add/Remove</fullName>
+                <default>false</default>
+                <label>SSID Password - Add/Remove</label>
+            </value>
+            <value>
+                <fullName>Temporary Access Request</fullName>
+                <default>false</default>
+                <label>Temporary Access Request</label>
+            </value>
+            <value>
+                <fullName>Timing Slip</fullName>
+                <default>false</default>
+                <label>Timing Slip</label>
+            </value>
+            <value>
+                <fullName>Toll Free Issue</fullName>
+                <default>false</default>
+                <label>Toll Free Issue</label>
+            </value>
+            <value>
+                <fullName>Transferred Call</fullName>
+                <default>false</default>
+                <label>Transferred Call</label>
+            </value>
+            <value>
+                <fullName>Transport</fullName>
+                <default>false</default>
+                <label>Transport</label>
+            </value>
+            <value>
+                <fullName>Unable to Make / Receive Calls</fullName>
+                <default>false</default>
+                <label>Unable to Make / Receive Calls</label>
+            </value>
+            <value>
+                <fullName>User Add/Remove Request</fullName>
+                <default>false</default>
+                <label>User Add/Remove Request</label>
+            </value>
+            <value>
+                <fullName>User Licenses Add/Remove Request</fullName>
+                <default>false</default>
+                <label>User Licenses Add/Remove Request</label>
+            </value>
+            <value>
+                <fullName>Vendor</fullName>
+                <default>false</default>
+                <label>Vendor</label>
+            </value>
+            <value>
+                <fullName>VLAN Change/Update</fullName>
+                <default>false</default>
+                <label>VLAN Change/Update</label>
+            </value>
+            <value>
+                <fullName>VLAN Modifictations</fullName>
+                <default>false</default>
+                <label>VLAN Modifictations</label>
+            </value>
+            <value>
+                <fullName>Voice</fullName>
+                <default>false</default>
+                <label>Voice</label>
+            </value>
+            <value>
+                <fullName>Voice Quality Degraded</fullName>
+                <default>false</default>
+                <label>Voice Quality Degraded</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>911 Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Access Hours - Scheduling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Access Level Change Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Access Point Reporting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Accounts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Accounts Receivable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Add / Remove from Monitoring</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Add / Remove from Vision Metrics</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Add Core Devices to Monitoring</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Add User</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Badge Disable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Badge Fulfillment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Badge Not Working</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Call Queue Update</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Can&apos;t Make Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Can&apos;t Make or Receive Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Can&apos;t Receive Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Can&apos;t Receive Fax</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Can&apos;t Send Fax</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Circuit and Environment Reporting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Circuit Over Utilization / Packet Loss / Slow Speed</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Circuit Support</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Circuit Testing Failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Circuit Utilization Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Configuration Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Configuration Change Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Connectivity Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Core</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Core / Transport</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>CPE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Customer Change Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Customer Education</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Data Input Error</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>DDoS Attack - Non-Subscriber</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>DDoS Attack - Subscriber</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Device Configuration Lost</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Device Reporting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Disconnect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Dispatch</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Dispatch Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Early Disconnect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Edit User</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Faulty Radio</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Feature Change Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Feature Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Fiber Cut</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Fiber Damage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Finance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Forgot Password / PIN</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>General Question</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Guest WIFI Management</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Hardware Failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>International Dialing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Invoice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Light Levels out of range</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Low Hanging Cable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Maintenance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Management Failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>MGMT Route Failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>MSP - Access Point / WIFI</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>MSP - Firewall / Router</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>MSP - PDU / UPS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>MSP - Switch</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>MSP - VLAN</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>MSP - VPN</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>N/A</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>NAT Policy Change / Update</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Network Diversity Study</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Network Performance Report</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Not Resolving</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>No Trouble Found - Charge</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>No Trouble Found - No Charge</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>One Way Audio</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Optic Failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>OSP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Outage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Outbound Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Phone / Hardware Issues</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Port Assignment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Port Forwarding Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Port Turn-UP/Down</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Power Alerts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Power Failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Property Damage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Provisioning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Record Change Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>RFC Failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Sales</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Service Delivery</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Services Provided Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>SIP Binding</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>SMS Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>SS7 Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>SSID Password - Add/Remove</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Temporary Access Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Timing Slip</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Toll Free Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Transferred Call</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Transport</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Unable to Make / Receive Calls</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>User Add/Remove Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>User Licenses Add/Remove Request</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Vendor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>VLAN Change/Update</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>VLAN Modifictations</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Voice</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Closed</controllingFieldValue>
+            <valueName>Voice Quality Degraded</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Competition_Other__c</fullName>
+    <description>Who is the incumbent or competing provider?</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Who is the incumbent or competing provider?</inlineHelpText>
+    <label>Competition (Other)</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

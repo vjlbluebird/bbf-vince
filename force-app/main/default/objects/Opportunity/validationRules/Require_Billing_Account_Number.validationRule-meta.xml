@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Billing_Account_Number</fullName>
+    <active>true</active>
+    <description>Please select a Billing Account Number, or mark the New BAN Required checkbox.</description>
+    <errorConditionFormula>OR(
+    AND(
+        ISBLANK(Billing_Account_Number__c),
+        NOT(New_BAN_Required__c)
+    ),
+    AND(
+        NOT(ISBLANK(Billing_Account_Number__c)),
+        New_BAN_Required__c
+    )
+)
+&amp;&amp;
+NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;))</errorConditionFormula>
+    <errorMessage>Please select a Billing Account Number, or mark the New BAN Required checkbox.</errorMessage>
+</ValidationRule>

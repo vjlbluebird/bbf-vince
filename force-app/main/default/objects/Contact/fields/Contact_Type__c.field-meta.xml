@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact_Type__c</fullName>
+    <inlineHelpText>Automatically populates on Opportunities</inlineHelpText>
+    <label>Contact Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Billing</fullName>
+                <default>false</default>
+                <label>Billing</label>
+            </value>
+            <value>
+                <fullName>Local Contact (LCON)</fullName>
+                <default>false</default>
+                <label>Local Contact (LCON)</label>
+            </value>
+            <value>
+                <fullName>Maintenance</fullName>
+                <default>false</default>
+                <label>Maintenance</label>
+            </value>
+            <value>
+                <fullName>Decision Maker</fullName>
+                <default>false</default>
+                <label>Decision Maker</label>
+            </value>
+            <value>
+                <fullName>Alternate Local Contact (ALCON)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Alternate Local Contact (ALCON)</label>
+            </value>
+            <value>
+                <fullName>Badge Admin</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Badge Admin</label>
+            </value>
+            <value>
+                <fullName>Consultant</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Consultant</label>
+            </value>
+            <value>
+                <fullName>Engineering</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Engineering</label>
+            </value>
+            <value>
+                <fullName>Executive</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Executive</label>
+            </value>
+            <value>
+                <fullName>Hands &amp; Feet</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Hands &amp; Feet</label>
+            </value>
+            <value>
+                <fullName>Main</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Main</label>
+            </value>
+            <value>
+                <fullName>Prospect</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Prospect</label>
+            </value>
+            <value>
+                <fullName>Provisioning</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Provisioning</label>
+            </value>
+            <value>
+                <fullName>Service Order</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Service Order</label>
+            </value>
+            <value>
+                <fullName>Site Manager</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Site Manager</label>
+            </value>
+            <value>
+                <fullName>Technical</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Technical</label>
+            </value>
+            <value>
+                <fullName>Technician</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Technician</label>
+            </value>
+            <value>
+                <fullName>Testing</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Testing</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

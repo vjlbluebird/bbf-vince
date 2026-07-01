@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Non_Complex__c</fullName>
+    <description>Converts Opportunity to a Non-Complex Record Type when Stage is advanced to SE Review. 
+
+Occurs when it is determined that the Opportunity is neither Complex nor Simple.</description>
+    <formula>AND(
+    Complex__c = False,
+    Simple__c = False
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Converts Opportunity to a Non-Complex Record Type when Stage is advanced to SE Review. 
+
+Occurs when it is determined that the Opportunity is neither Complex nor Simple.</inlineHelpText>
+    <label>Non-Complex</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

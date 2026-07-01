@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Closed_Tickets_Require_Resolution</fullName>
+    <active>true</active>
+    <description>When a ticket is closed, the Root Cause and Resolution fields need to be filled in.</description>
+    <errorConditionFormula>AND(
+  ISPICKVAL(Status, &apos;Closed&apos;),
+  OR(
+    ISBLANK(TEXT(Root_Cause__c)),
+    ISBLANK(TEXT(Resolution__c))
+  )
+)</errorConditionFormula>
+    <errorDisplayField>Root_Cause__c</errorDisplayField>
+    <errorMessage>When a ticket is closed, the Root Cause and Resolution fields need to be filled in.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Validating_Location</fullName>
+    <active>true</active>
+    <description>Only allows Engineering / GIS Team and Admins to mark a Location as Validated.</description>
+    <errorConditionFormula>AND(
+    ISCHANGED(Address_Validation_Status__c),
+    ISPICKVAL(Address_Validation_Status__c, &quot;Validated&quot;),
+    NOT(
+      OR(
+         $Profile.Name = &quot;System Administrator&quot;,
+         $Profile.Name = &quot;Engineering&quot;
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Only authorized users can manually validate a Location.</errorMessage>
+</ValidationRule>

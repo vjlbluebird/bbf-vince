@@ -1,0 +1,91 @@
+.pageTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.admin-banner {
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.25rem;
+    background: #fff7cc;
+    border: 1px solid #e5d66b;
+    font-weight: 600;
+    text-align: center;
+}
+
+.left-panel {
+    padding: 1rem;
+}
+
+.right-panel {
+    padding: 1rem;
+}
+
+.cardTitle {
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.paymentButton,
+.noPaymentButton {
+    margin-top: 1rem;
+}
+
+.paymentButtonLink {
+    display: inline-block;
+    padding: 0.75rem 1rem;
+    background: #0176d3;
+    color: white;
+    border-radius: 0.25rem;
+    text-decoration: none;
+}
+
+.section-divider {
+    margin: 10px 50px 0 50px;
+}
+
+.lower-divider {
+    margin: 0 50px 30px 50px;
+}
+
+.auto-pay-section {
+    padding-top: 20px;
+    padding-bottom: 32px;
+}
+
+.auto-pay-title {
+    padding-bottom: 10px;
+    font-size: 1.4em;
+}
+
+.current-profile {
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.contactInfo {
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.empty-tab-message {
+    text-align: center;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.unenroll-link-wrap {
+    margin-top: 1rem;
+    text-align: left;
+}
+
+.link-button {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #0176d3;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+}

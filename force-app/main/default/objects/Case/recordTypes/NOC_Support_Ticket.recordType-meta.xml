@@ -1,0 +1,1483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NOC_Support_Ticket</fullName>
+    <active>true</active>
+    <businessProcess>Customer Care</businessProcess>
+    <label>NOC Support Ticket</label>
+    <picklistValues>
+        <picklist>Auto_Close_After_Hours__c</picklist>
+        <values>
+            <fullName>24</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>36</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>48</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>72</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>84</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Category_Code__c</picklist>
+        <values>
+            <fullName>Data Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outside Plant%C2%A0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trouble Ticket</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Origin</picklist>
+        <values>
+            <fullName>Carrier originated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Support Tickets</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indirectly by alarm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indirectly by the customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internally originated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MACD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP - Proactive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP - Reported %28Email%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New IT Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Signed Contract</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Sale Vendor Quote Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proactive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Project</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Customer Community%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Email%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Internal Email%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Phone%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reported %28Within Salesforce%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Test %26 Turn Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice - ASR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice - CSR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice - LSR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Web Incoming</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pending_Reason__c</picklist>
+        <values>
+            <fullName>Customer Info</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>De-escalation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dispatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Customer Follow up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Engineering Response</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Full Impact List</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Monitoring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Ticket Closure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Vendor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soft Disconnect</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>Can%27t Work at All</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Critical</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Emergency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Service Affecting Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P0%3A Outage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P1%3A Service Down</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P2%3A Intermittent Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P3%3A Service Quality Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P4%3A Customer Change Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P5%3A Informational Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P6%3A Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Priority Not Set</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Affecting Maintenance</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason</picklist>
+        <values>
+            <fullName>Complex functionality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instructions not clear</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User didn%27t attend training</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Resolution__c</picklist>
+        <values>
+            <fullName>AA%2FIVR Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Add Account Code</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Add%2FMove%2FRemove Phone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Added Device to Monitoring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Badge Decommed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Badge Printed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Call Queue Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change Hardware</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change Order Created</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit Issue %28NON Everstream%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed Spam</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Configuration Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Configuration Change Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Configuration Change on CPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Configuration Change on Core</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Configuration Change on Transport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Configuration Change on Type II</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Correct Light Levels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Education</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Follow-up Required</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer IT Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Portal Added</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DDoS Attack not present</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dispatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dispatch - No Trouble Found</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Document Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Door Opened</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fiber Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forgot Password %2F PIN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Generator %2F PSU Test Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hardware Replacement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hardware Upgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interface Shutdown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internal Handoff</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>International Dialing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Issue found - Resolved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Trouble Found - Charge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Trouble Found - No Charge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Notified OSP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One time mitigation Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One time mitigation Declined</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound call completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PDU %2F UPS Repair %2F Replace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Password Change %2F Reset</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payment Processed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone %2F Hardware Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Power Restored</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Project Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Provided Customer Information</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Provided Information</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Question Answered</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reboot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Request Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SIP Binding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Redesign as a Project</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Software Upgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Test %26 Turn Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ticket opened with Vendor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tracker Created</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transferred Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unable to Make %2F Receive Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upstream Carrier Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User Profile Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vendor Outage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vendor Reboot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vendor Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vendor Replace</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Root_Cause__c</picklist>
+        <values>
+            <fullName>911 Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Access Hours - Scheduling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Access Level Change Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Access Point Reporting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accounts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accounts Receivable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Add %2F Remove from Monitoring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Add %2F Remove from Vision Metrics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Add Core Devices to Monitoring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Add User</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Badge Disable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Badge Fulfillment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Badge Not Working</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Call Queue Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Can%27t Make Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Can%27t Make or Receive Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Can%27t Receive Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Can%27t Receive Fax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Can%27t Send Fax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit Over Utilization %2F Packet Loss %2F Slow Speed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit Testing Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit Utilization Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit and Environment Reporting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Configuration Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Configuration Change Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Connectivity Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Core</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Core %2F Transport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Change Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Education</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DDoS Attack - Non-Subscriber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DDoS Attack - Subscriber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Data Input Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Device Configuration Lost</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Device Reporting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disconnect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dispatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dispatch Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Early Disconnect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Edit User</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Faulty Radio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Feature Change Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Feature Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fiber Cut</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fiber Damage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forgot Password %2F PIN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guest WIFI Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hardware Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>International Dialing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Light Levels out of range</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low Hanging Cable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MGMT Route Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP - Access Point %2F WIFI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP - Firewall %2F Router</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP - PDU %2F UPS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP - Switch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP - VLAN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP - VPN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Management Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NAT Policy Change %2F Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network Diversity Study</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network Performance Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Trouble Found - Charge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Trouble Found - No Charge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Resolving</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OSP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One Way Audio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Optic Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone %2F Hardware Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Port Assignment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Port Forwarding Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Port Turn-UP%2FDown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Power Alerts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Power Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property Damage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Provisioning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RFC Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Record Change Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SIP Binding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SS7 Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SSID Password - Add%2FRemove</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Delivery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Services Provided Information</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary Access Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Timing Slip</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Toll Free Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transferred Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unable to Make %2F Receive Calls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User Add%2FRemove Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User Licenses Add%2FRemove Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VLAN Change%2FUpdate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VLAN Modifictations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vendor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Quality Degraded</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subtype__c</picklist>
+        <values>
+            <fullName>Accept Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accounts Payable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Billing Address Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cancellation Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Construction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contact Changes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contact Updates</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contractor Questions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Check In Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Payment Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Welcome Phone Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disable Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Document Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email Notification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equipment Retrieval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FUSF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow up with Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Functionality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interface Shutdown</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Invoice Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low Hanging Fiber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Misapplied Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moving Service Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Portal Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non Customer Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Password Reset</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Potential Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proactive Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property Damage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Assumption</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Change Questions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>State Tax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>System Error</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tax Question</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transferred Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>USAC Tax</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upgrade Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ticket_Escalated_Group__c</picklist>
+        <values>
+            <fullName>CRM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Core</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Field Engineering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP Engineering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP NOC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC I</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC II</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC III</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OSP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Engineer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Engineering</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ticket_Owned_Team__c</picklist>
+        <values>
+            <fullName>CRM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Core</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Field Engineering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ISP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MDU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP Engineering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP NOC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC I</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC II</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOC III</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Service %2F Contract Team</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Engineer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Engineering</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Access Level %2F Badge Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Account</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accounts Receivable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Circuit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Collocation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Education</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DNS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dark Fiber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Impairment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Impairment-Microwave</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loss of Redundancy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MSP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Missouri</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Impacting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OSP%2FConstruction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proactive Notification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Project</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soft Disconnect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spam</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Switch Hits</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Test %26 Turn Up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transfer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VisionMetrix</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

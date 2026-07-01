@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="Service Status">
+        <div class="slds-p-horizontal_medium slds-p-top_small slds-p-bottom_x-small">
+            <div class="slds-grid slds-wrap slds-grid_align-spread slds-grid_vertical-align-center">
+                <div class="slds-col">
+                    <div class="slds-text-body_small">
+                        For further details or questions about your service, please contact your Account Manager.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading"></lightning-spinner>
+        </template>
+
+        <template if:true={hasRows}>
+            <lightning-datatable
+                key-field="id"
+                data={rows}
+                columns={columns}
+                hide-checkbox-column
+                sorted-by={sortBy}
+                sorted-direction={sortDirection}
+                onsort={handleSort}>
+            </lightning-datatable>
+        </template>
+
+        <template if:false={hasRows}>
+            <template if:false={isLoading}>
+                <div class="slds-p-around_medium slds-text-align_center slds-text-title_bold">
+                    No Services Were Found
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+</template>

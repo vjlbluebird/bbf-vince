@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Primary_Quote</fullName>
+    <active>true</active>
+    <description>Please add a Primary Quote in order to advance the Opportunity Stage.</description>
+    <errorConditionFormula>AND(
+    ISCHANGED(StageName),
+    NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+    NOT(
+        OR(
+            ISPICKVAL(StageName, &quot;Pre-Qualified&quot;),
+            ISPICKVAL(StageName, &quot;Qualified&quot;)
+        )
+    ),
+    ISBLANK(SyncedQuoteId),
+    OR(
+        BEGINS(TEXT(Opportunity_Type__c), &quot;Enterprise&quot;),
+        BEGINS(TEXT(Opportunity_Type__c), &quot;Carrier&quot;)
+    )
+)</errorConditionFormula>
+    <errorMessage>Please add a Primary Quote in order to advance the Opportunity Stage.</errorMessage>
+</ValidationRule>

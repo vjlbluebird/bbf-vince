@@ -1,0 +1,64 @@
+.container {
+    padding: 0.5rem;
+}
+
+.top-section {
+    margin-bottom: 1rem;
+}
+
+.icon-space {
+    margin-right: 0.75rem;
+}
+
+.subject-head p {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.subject-value {
+    font-size: 1rem;
+    margin-top: 0.25rem;
+}
+
+.fields-row {
+    margin-top: 0.5rem;
+}
+
+.field-box {
+    padding: 1rem;
+    min-width: 220px;
+    flex: 1 1 220px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.field-title {
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.description-row {
+    margin-top: 0.5rem;
+}
+.top-section {
+    margin-bottom: 1.5rem;
+}
+
+.icon-wrapper {
+    margin-right: 0.75rem;
+}
+
+
+.support-label {
+    font-size: 0.85rem;
+    color: #6b6d70;
+}
+
+.subject-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #080707;
+}

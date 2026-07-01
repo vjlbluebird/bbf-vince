@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Agent__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Sub Agent</label>
+    <lookupFilter>
+        <active>false</active>
+        <filterItems>
+            <field>Account.Agent__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Opportunities (Sub Agent)</relationshipLabel>
+    <relationshipName>OpportunitiesSA</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Lookup</type>
+</CustomField>

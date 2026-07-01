@@ -1,0 +1,42 @@
+.content-wrap {
+    margin-bottom: 30px;
+}
+
+.timeline-row {
+    align-items: flex-start;
+}
+
+.timeline-icon {
+    width: 3rem;
+    flex-shrink: 0;
+}
+
+.timeline-body {
+    flex: 1;
+}
+
+.timeline-title {
+    font-weight: 700;
+    color: #990098;
+}
+
+.timeline-date {
+    color: #777;
+    margin-top: 0.15rem;
+}
+
+.timeline-detail-box {
+    padding: 10px 10px 10px 20px;
+    border: 1px solid rgb(221, 219, 218);
+    border-radius: 0.25rem;
+    margin-top: 10px;
+}
+
+.timeline-text-detail {
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.internal-icon {
+    --slds-c-icon-color-foreground-default: #990098;
+}

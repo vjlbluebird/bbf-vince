@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Num_Inactive_Services__c</fullName>
+    <label># Inactive Services</label>
+    <summaryFilterItems>
+        <field>Service__c.Status__c</field>
+        <operation>equals</operation>
+        <value>Inactive</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Service__c.Billing_Account_Number__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

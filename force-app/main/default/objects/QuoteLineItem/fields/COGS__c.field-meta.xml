@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>COGS__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    !ISBLANK(MRC_COGS__c),
+    &quot;MRC: $&quot; &amp; TEXT(MRC_COGS__c) &amp; BR(),
+    NULL
+) &amp;
+
+IF(
+    !ISBLANK(NRC_COGS__c),
+    &quot;NRC: $&quot; &amp; TEXT(NRC_COGS__c) &amp; BR(),
+    NULL
+) &amp;
+
+IF(
+    !ISBLANK(Service_Detail__r.A_LOC_COGS_Provider__c),
+    &quot;Aloc Provider &quot; &amp; Service_Detail__r.A_LOC_COGS_Provider__c,
+    NULL
+) &amp;
+
+&quot; &quot; &amp;
+
+IF(
+    !ISBLANK(Service_Detail__r.Z_LOC_COGS_Provider__c),
+    &quot;Zloc Provider &quot; &amp; Service_Detail__r.Z_LOC_COGS_Provider__c,
+    NULL
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>COGS Summary</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

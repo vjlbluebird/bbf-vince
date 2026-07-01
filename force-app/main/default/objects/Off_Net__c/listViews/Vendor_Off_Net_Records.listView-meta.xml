@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vendor_Off_Net_Records</fullName>
+    <columns>NAME</columns>
+    <columns>Off_Net_Service_Status__c</columns>
+    <columns>Business_Unit__c</columns>
+    <columns>Zloc_COGS_Provider__c</columns>
+    <columns>Account__c</columns>
+    <columns>Vendor_BAN__c</columns>
+    <columns>Service__c</columns>
+    <columns>BBF_Circuit_ID__c</columns>
+    <columns>Off_Net_Circuit_ID__c</columns>
+    <columns>Service_Type__c</columns>
+    <columns>Product__c</columns>
+    <columns>COGS_MRC__c</columns>
+    <columns>Term__c</columns>
+    <columns>Z_Vendor_NNI__c</columns>
+    <columns>Z_Loc__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Business_Unit__c</field>
+        <operation>notEqual</operation>
+    </filters>
+    <label>Vendor Off Net Records</label>
+</ListView>

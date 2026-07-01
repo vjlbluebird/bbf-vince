@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Competition_Other</fullName>
+    <active>true</active>
+    <description>Please fill out Competition (Other) if &apos;Other&apos; is selected as the Competition option.</description>
+    <errorConditionFormula>AND(
+    TEXT(Competition__c) = &quot;Other&quot;,
+    NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+    ISBLANK(Competition_Other__c)
+)</errorConditionFormula>
+    <errorMessage>Please fill out Competition (Other) if &apos;Other&apos; is selected as the Competition option.</errorMessage>
+</ValidationRule>

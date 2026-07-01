@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_Detail__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+OR(Status__c = &quot;Active With Charges&quot;, Status__c = &quot;Active Without Charges&quot;),
+(
+IF(
+Contract_Effective_Date__c &gt; TODAY(),
+&quot;Active with contract that will start in the future&quot;,
+(
+IF(
+Months_Left_Before_Contract_Expires__c = 0,
+&quot;Active month-to-month (has expired contract)&quot;,
+&quot;Active within contract&quot;
+)
+)
+)
+),
+(
+IF(
+NOT(ISBLANK(Disconnect_Date__c)),
+IF(Disconnect_Date__c &gt; TODAY(), &quot;Pending Disconnect&quot;, &quot;Disconnected&quot;),
+(
+IF(
+NOT(ISBLANK(Canceled_Date__c)),
+&quot;Canceled&quot;,
+&quot;Other&quot;
+)
+)
+)
+)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Status Detail</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

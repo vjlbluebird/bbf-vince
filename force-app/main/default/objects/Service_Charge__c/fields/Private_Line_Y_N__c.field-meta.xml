@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Private_Line_Y_N__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(TEXT(Service_Type__c),
+&quot;Cloud Connect&quot;, &quot;Yes&quot;,
+&quot;DS-1&quot;, &quot;Yes&quot;,
+&quot;DS-3&quot;, &quot;Yes&quot;,
+&quot;ELAN&quot;, &quot;Yes&quot;,
+&quot;EPL&quot;, &quot;Yes&quot;,
+&quot;EPLAN&quot;, &quot;Yes&quot;,
+&quot;EVPL&quot;, &quot;Yes&quot;,
+&quot;EVPLAN&quot;, &quot;Yes&quot;,
+&quot;L3VPN&quot;, &quot;Yes&quot;,
+&quot;OC-12&quot;, &quot;Yes&quot;,
+&quot;OC-3&quot;, &quot;Yes&quot;,
+&quot;OC-48&quot;, &quot;Yes&quot;,
+&quot;STS-1&quot;, &quot;Yes&quot;,
+&quot;T1&quot;, &quot;Yes&quot;,
+&quot;TSP&quot;, &quot;Yes&quot;,
+&quot;Wavelength&quot;, &quot;Yes&quot;,
+&quot;No&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Private Line Y/N</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

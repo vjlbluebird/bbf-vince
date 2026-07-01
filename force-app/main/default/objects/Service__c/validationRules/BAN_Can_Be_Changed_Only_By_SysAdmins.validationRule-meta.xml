@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BAN_Can_Be_Changed_Only_By_SysAdmins</fullName>
+    <active>true</active>
+    <description>BAN can only be changed if the user is a System Administrator, Service Delivery or Service Delivery Manager.</description>
+    <errorConditionFormula>AND(NOT(ISNEW()), ISCHANGED(Billing_Account_Number__c), $Profile.Name != &quot;System Administrator&quot;, $Profile.Name != &quot;Service Delivery&quot;, $Profile.Name != &quot;Service Delivery Manager&quot;)</errorConditionFormula>
+    <errorDisplayField>Billing_Account_Number__c</errorDisplayField>
+    <errorMessage>Changing BAN on a Service is permitted only to System Administrators.</errorMessage>
+</ValidationRule>

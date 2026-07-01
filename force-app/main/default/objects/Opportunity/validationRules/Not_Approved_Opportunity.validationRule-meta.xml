@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Not_Approved_Opportunity</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+
+	AND(
+		OR(
+			TEXT( StageName ) = &apos;Proposed&apos;,
+			TEXT( StageName ) = &apos;Service Order Pending&apos;,
+ 			TEXT( StageName ) = &apos;Customer Executed&apos;,
+			TEXT( StageName ) = &apos;Counter Signature&apos;,
+			TEXT( StageName ) = &apos;Closed Won&apos;,
+			TEXT( StageName ) = &apos;Final Review Sales&apos;,
+			TEXT( StageName ) = &apos;Sales Engineering Final Review&apos;
+		),
+		OR(
+			RecordType.DeveloperName = &quot;Carrier_Sales_Post_Install_Changes_Simple&quot;,
+			RecordType.DeveloperName = &quot;Enterprise_Simple&quot;,
+			RecordType.DeveloperName = &apos;Enterprise_Non_Complex&apos;,
+			RecordType.DeveloperName = &quot;Carrier_Sales_Simple&quot;,
+			RecordType.DeveloperName = &apos;Carrier_Sales_Non_Complex&apos;
+		),
+		Approved__c = False,
+ 	 	NOT(ISPICKVAL(Opportunity_Type__c, &quot;Disconnect&quot;))
+	),
+	AND(
+		OR(
+			TEXT( StageName ) = &apos;Closed Won&apos;,
+			TEXT( StageName ) = &apos;Approval&apos;
+		),
+		RecordType.DeveloperName = &apos;Internal_Project&apos;,
+		Approved__c = False
+	),
+	AND(
+		OR(
+			TEXT( StageName ) = &apos;Service Order Pending&apos;,
+ 			TEXT( StageName ) = &apos;Customer Executed&apos;,
+			TEXT( StageName ) = &apos;Counter Signature&apos;,
+			TEXT( StageName ) = &apos;Closed Won&apos;
+		),
+		OR(
+			RecordType.DeveloperName = &apos;Enterprise_Complex&apos;,
+			RecordType.DeveloperName = &apos;Enterprise_Post_Install_Changes&apos;,
+			RecordType.DeveloperName = &apos;Carrier_Sales_Complex&apos;,
+			RecordType.DeveloperName = &apos;Carrier_Sales_Post_Install_Changes_Complex&apos;
+		),
+		Approved__c = False,
+ 	 	NOT(ISPICKVAL(Opportunity_Type__c, &quot;Disconnect&quot;))
+	)
+
+)
+&amp;&amp;
+ NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;))</errorConditionFormula>
+    <errorDisplayField>StageName</errorDisplayField>
+    <errorMessage>Your opportunity requires approval. Please ensure that you submit this for approval prior to moving the stage forward.</errorMessage>
+</ValidationRule>

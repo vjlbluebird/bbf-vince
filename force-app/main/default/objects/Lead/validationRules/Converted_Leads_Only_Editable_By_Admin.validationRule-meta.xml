@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Converted_Leads_Only_Editable_By_Admin</fullName>
+    <active>true</active>
+    <description>Converted leads are only editable by System Administrator profile.</description>
+    <errorConditionFormula>AND(
+  $Profile.Name != &apos;System Administrator&apos;,
+  PRIORVALUE(IsConverted)
+)</errorConditionFormula>
+    <errorMessage>Leads that have been converted or marked Unqualified can only be edited by System Administrators.</errorMessage>
+</ValidationRule>

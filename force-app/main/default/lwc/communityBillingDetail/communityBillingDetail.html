@@ -1,0 +1,48 @@
+<template>
+    <article class="slds-card billingCard">
+        <template if:true={isLoading}>
+            <div class="slds-spinner_container">
+                <lightning-spinner alternative-text="Loading" size="large" variant="brand"></lightning-spinner>
+            </div>
+        </template>
+
+        <template if:true={isAdminTestMode}>
+            <div class="admin-banner">
+                {adminMessage}
+            </div>
+        </template>
+
+        <template if:true={hasNoData}>
+            <div class="slds-card__body slds-card__body_inner billingCardContents">
+                <div class="slds-grid slds-grid_vertical">
+                    <div class="slds-col slds-align_absolute-center balance">
+                        <span class="empty-message">
+                            {emptyMessage}
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </template>
+
+        <template if:true={hasData}>
+            <div class="table-wrapper">
+                <div class="slds-card__body slds-card__body_inner billingCardContents-table">
+                    <div class="table-title">
+                        {tableTitle}
+                    </div>
+                    <lightning-datatable
+                        key-field="recordId"
+                        data={data}
+                        columns={columns}
+                        hide-checkbox-column>
+                    </lightning-datatable>
+                </div>
+            </div>
+        </template>
+
+        <div class="contactInfo">
+            If you have any billing-related questions, please contact Customer Care at
+            <a href="tel:8552583247">855-258-3247</a>.
+        </div>
+    </article>
+</template>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ZITO_Off_Net</fullName>
+    <columns>NAME</columns>
+    <columns>Off_Net_Service_Status__c</columns>
+    <columns>Account__c</columns>
+    <columns>Vendor_BAN__c</columns>
+    <columns>Service__c</columns>
+    <columns>BBF_Circuit_ID__c</columns>
+    <columns>Off_Net_Circuit_ID__c</columns>
+    <columns>Service_Type__c</columns>
+    <columns>Product__c</columns>
+    <columns>COGS_MRC__c</columns>
+    <columns>Term__c</columns>
+    <columns>A_Loc__c</columns>
+    <columns>Z_Loc__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Zloc_COGS_Provider__c</field>
+        <operation>contains</operation>
+        <value>ZITO,EMPIRE</value>
+    </filters>
+    <filters>
+        <field>Off_Net_Service_Status__c</field>
+        <operation>notEqual</operation>
+        <value>Disco</value>
+    </filters>
+    <label>ZITO Off Net</label>
+</ListView>

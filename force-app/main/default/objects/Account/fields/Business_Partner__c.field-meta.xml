@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Partner__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Our Original &quot;Agents&quot; all signed Business Partner Agreements. None of these were what is known as a Master Agent. If either a Business Partner or a Master Agent is specified on an opportunity, then the &quot;agent used&quot; flag is turned on and commissions are paid at a reduced rate for that opportunity.</inlineHelpText>
+    <label>Business Partner</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

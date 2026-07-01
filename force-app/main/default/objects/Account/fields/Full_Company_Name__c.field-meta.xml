@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Full_Company_Name__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter full company name used in any contracts, documentation, etc.</inlineHelpText>
+    <label>Full Company Name</label>
+    <length>85</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

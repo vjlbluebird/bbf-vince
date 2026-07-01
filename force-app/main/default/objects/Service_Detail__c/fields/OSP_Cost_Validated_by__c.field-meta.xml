@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OSP_Cost_Validated_by__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>OSP Cost Validated by</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Service_Details</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,76 @@
+<template>
+    <lightning-card title="Service Details">
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading"></lightning-spinner>
+        </template>
+
+        <template if:true={service}>
+            <div class="slds-p-around_medium">
+                <div class="slds-grid slds-wrap slds-gutters">
+                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2">
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">Service Number</label>
+                            <div class="slds-truncate">{service.name}</div>
+                        </div>
+
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">Status</label>
+                            <div class="slds-truncate">{service.status}</div>
+                        </div>
+
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">Circuit ID</label>
+                            <div class="slds-truncate">{service.circuitCode}</div>
+                        </div>
+
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">Address A</label>
+                            <div class="slds-truncate">{service.Aaddress}</div>
+                        </div>
+
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">Address Z</label>
+                            <div class="slds-truncate">{service.Zaddress}</div>
+                        </div>
+
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">PO Number</label>
+                            <div class="slds-truncate">{service.poNumber}</div>
+                        </div>
+                    </div>
+
+                    <div class="slds-col slds-size_1-of-1 slds-large-size_1-of-2">
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">Account Name</label>
+                            <div class="slds-truncate">{service.accountName}</div>
+                        </div>
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">Due Date</label>
+                            <div class="slds-truncate">{service.dueDateString}</div>
+                        </div>
+
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">Product</label>
+                            <div class="slds-truncate">{service.pageLabel}</div>
+                        </div>
+
+                        <div class="detail-field">
+                            <label class="slds-form-element__label">
+                                For further details or questions about your service, please contact your Account Manager:
+                            </label>
+                            <div class="slds-truncate"><b>{service.accountManager}</b></div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </template>
+        <template if:false={service}>
+            <template if:false={isLoading}>
+                <div class="slds-p-around_medium slds-text-align_center slds-text-title_bold">
+                    No Service Details Were Found
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+</template>

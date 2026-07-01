@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Convert_Lead_Only_If_Ready</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISCHANGED(Status),
+ISPICKVAL(Status, &quot;Converted&quot;),
+NOT(Ready_for_Conversion__c)
+)</errorConditionFormula>
+    <errorMessage>Lead must be marked &quot;Ready for Conversion&quot; before converting.</errorMessage>
+</ValidationRule>

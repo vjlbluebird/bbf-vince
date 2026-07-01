@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Posting_Group__c</fullName>
+    <label>Customer Posting Group</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>COLO</fullName>
+                <default>false</default>
+                <label>COLO</label>
+            </value>
+            <value>
+                <fullName>ENTERPRISE</fullName>
+                <default>false</default>
+                <label>ENTERPRISE</label>
+            </value>
+            <value>
+                <fullName>ENTERPRISE - USAC-RH</fullName>
+                <default>false</default>
+                <label>ENTERPRISE - USAC-RH</label>
+            </value>
+            <value>
+                <fullName>ENTERPRISE - USAC-SL</fullName>
+                <default>false</default>
+                <label>ENTERPRISE - USAC-SL</label>
+            </value>
+            <value>
+                <fullName>MINER</fullName>
+                <default>false</default>
+                <label>MINER</label>
+            </value>
+            <value>
+                <fullName>WHOLESALE</fullName>
+                <default>false</default>
+                <label>WHOLESALE</label>
+            </value>
+            <value>
+                <fullName>WIRELESS</fullName>
+                <default>false</default>
+                <label>WIRELESS</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

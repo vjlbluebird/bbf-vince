@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MyAccounts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>ACCOUNT.LAST_ACTIVITY</columns>
+    <columns>ACCOUNT.EMPLOYEES</columns>
+    <columns>Billing_Account_Numbers__c</columns>
+    <columns>ACCOUNT.INDUSTRY</columns>
+    <columns>ACCOUNT_SOURCE</columns>
+    <columns>ACCOUNT.ADDRESS1_CITY</columns>
+    <columns>ACCOUNT.ADDRESS1_ZIP</columns>
+    <columns>Billing_Account__c</columns>
+    <columns>Protected_Account__c</columns>
+    <columns>Strategic_Account__c</columns>
+    <filterScope>Mine</filterScope>
+    <label>My Accounts</label>
+</ListView>

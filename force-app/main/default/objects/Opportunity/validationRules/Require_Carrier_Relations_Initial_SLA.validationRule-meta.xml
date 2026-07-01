@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Carrier_Relations_Initial_SLA</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISCHANGED(StageName),
+    NOT(ISPICKVAL(StageName, &quot;Closed Lost&quot;)),
+    NOT($RecordType.DeveloperName = &quot;Internal_Project&quot;),
+    NOT(ISPICKVAL(StageName, &quot;Pre-Qualified&quot;)),
+    NOT(ISPICKVAL(StageName, &quot;Qualified&quot;)),
+    NOT(ISPICKVAL(StageName, &quot;Sales Engineering Review&quot;)),
+    NOT(ISPICKVAL(Opportunity_Type__c, &quot;Disconnect&quot;)),
+    INCLUDES(Service_Access_Build__c, &quot;Off-Net&quot;),
+    NOT(
+        ISPICKVAL(Carrier_Relations_Initial_Review_Status__c, &quot;Complete&quot;)
+    )
+)</errorConditionFormula>
+    <errorMessage>Carrier Relations Initial Review must be completed prior to Advancing Stage.</errorMessage>
+</ValidationRule>

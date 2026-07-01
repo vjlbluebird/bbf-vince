@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Due_Date_Modification_Reason__c</fullName>
+    <label>Due Date Modification Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>OSP-Rock delays</fullName>
+                <default>false</default>
+                <label>OSP-Rock delays</label>
+            </value>
+            <value>
+                <fullName>ExcludeCust- Cust pushed NTP Date</fullName>
+                <default>false</default>
+                <label>ExcludeCust- Cust pushed NTP Date</label>
+            </value>
+            <value>
+                <fullName>Exclude Customer - Site not ready</fullName>
+                <default>false</default>
+                <label>Exclude Customer - Site not ready</label>
+            </value>
+            <value>
+                <fullName>OSP - Permit Delay</fullName>
+                <default>false</default>
+                <label>OSP - Permit Delay</label>
+            </value>
+            <value>
+                <fullName>Exclude Cust - Cust put site on hold</fullName>
+                <default>false</default>
+                <label>Exclude Cust - Cust put site on hold</label>
+            </value>
+            <value>
+                <fullName>Exclude Customer - Tower owner approval delays</fullName>
+                <default>false</default>
+                <label>Exclude Customer - Tower owner approval delays</label>
+            </value>
+            <value>
+                <fullName>Exclude Cust - Cust pushed DD</fullName>
+                <default>false</default>
+                <label>Exclude Cust - Cust pushed DD</label>
+            </value>
+            <value>
+                <fullName>OSP - Delay due to rock</fullName>
+                <default>false</default>
+                <label>OSP - Delay due to rock</label>
+            </value>
+            <value>
+                <fullName>Exclude Weather Delay</fullName>
+                <default>false</default>
+                <label>Exclude Weather Delay</label>
+            </value>
+            <value>
+                <fullName>OffNet - Offnet provide delay and date push</fullName>
+                <default>false</default>
+                <label>OffNet - Offnet provide delay and date push</label>
+            </value>
+            <value>
+                <fullName>OSP - Redesign required</fullName>
+                <default>false</default>
+                <label>OSP - Redesign required</label>
+            </value>
+            <value>
+                <fullName>SE- Redesign requirements needed post sale</fullName>
+                <default>false</default>
+                <label>SE- Redesign requirements needed post sale</label>
+            </value>
+            <value>
+                <fullName>OSP - Peoria Issues</fullName>
+                <default>false</default>
+                <label>OSP - Peoria Issues</label>
+            </value>
+            <value>
+                <fullName>OSP- Redesign requirements needed post sale</fullName>
+                <default>false</default>
+                <label>OSP- Redesign requirements needed post sale</label>
+            </value>
+            <value>
+                <fullName>Exclude Cust- Redesign requirements needed post sale</fullName>
+                <default>false</default>
+                <label>Exclude Cust- Redesign requirements needed post sale</label>
+            </value>
+            <value>
+                <fullName>Eng- Redesign requirements needed post sale</fullName>
+                <default>false</default>
+                <label>Eng- Redesign requirements needed post sale</label>
+            </value>
+            <value>
+                <fullName>Exclude - Uniti Fiber lease</fullName>
+                <default>false</default>
+                <label>Exclude - Uniti Fiber lease</label>
+            </value>
+            <value>
+                <fullName>Exclude - Large Project</fullName>
+                <default>false</default>
+                <label>Exclude - Large Project</label>
+            </value>
+            <value>
+                <fullName>Exclude - City/County/State shutdown construction</fullName>
+                <default>false</default>
+                <label>Exclude - City/County/State shutdown construction</label>
+            </value>
+            <value>
+                <fullName>Railroad Delay</fullName>
+                <default>false</default>
+                <label>Railroad Delay</label>
+            </value>
+            <value>
+                <fullName>Manual Entry Error</fullName>
+                <default>false</default>
+                <label>Manual Entry Error</label>
+            </value>
+            <value>
+                <fullName>Engineering workload</fullName>
+                <default>false</default>
+                <label>Engineering workload</label>
+            </value>
+            <value>
+                <fullName>Equipment delay</fullName>
+                <default>false</default>
+                <label>Equipment delay</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>True Speed/RFC testing delay</fullName>
+                <default>false</default>
+                <label>True Speed/RFC testing delay</label>
+            </value>
+            <value>
+                <fullName>Exclude - Miner customer</fullName>
+                <default>false</default>
+                <label>Exclude - Miner customer</label>
+            </value>
+            <value>
+                <fullName>Scheduling ‚Äì Ring Coordination</fullName>
+                <default>false</default>
+                <label>Scheduling ‚Äì Ring Coordination</label>
+            </value>
+            <value>
+                <fullName>Installation Delays/Issues</fullName>
+                <default>false</default>
+                <label>Installation Delays/Issues</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
